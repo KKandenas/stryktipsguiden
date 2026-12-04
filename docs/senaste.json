@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-03T18:09:29Z",
+ "genererad": "2026-12-04T18:16:33Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -7427,6 +7427,16 @@
      "p": 20
     },
     {
+     "lag": "Tottenham",
+     "s": 13,
+     "v": 5,
+     "o": 4,
+     "f": 4,
+     "gm": 15,
+     "im": 12,
+     "p": 19
+    },
+    {
      "lag": "Chelsea",
      "s": 13,
      "v": 6,
@@ -7454,16 +7464,6 @@
      "f": 3,
      "gm": 17,
      "im": 14,
-     "p": 18
-    },
-    {
-     "lag": "Tottenham",
-     "s": 12,
-     "v": 5,
-     "o": 3,
-     "f": 4,
-     "gm": 14,
-     "im": 11,
      "p": 18
     },
     {
@@ -7507,6 +7507,16 @@
      "p": 13
     },
     {
+     "lag": "Fulham",
+     "s": 13,
+     "v": 2,
+     "o": 6,
+     "f": 5,
+     "gm": 13,
+     "im": 16,
+     "p": 12
+    },
+    {
      "lag": "Ipswich",
      "s": 13,
      "v": 3,
@@ -7515,16 +7525,6 @@
      "gm": 17,
      "im": 26,
      "p": 12
-    },
-    {
-     "lag": "Fulham",
-     "s": 12,
-     "v": 2,
-     "o": 5,
-     "f": 5,
-     "gm": 12,
-     "im": 15,
-     "p": 11
     },
     {
      "lag": "Sunderland",
@@ -7659,6 +7659,16 @@
      "p": 11
     },
     {
+     "lag": "Tottenham",
+     "s": 7,
+     "v": 3,
+     "o": 2,
+     "f": 2,
+     "gm": 10,
+     "im": 7,
+     "p": 11
+    },
+    {
      "lag": "Everton",
      "s": 6,
      "v": 3,
@@ -7667,16 +7677,6 @@
      "gm": 9,
      "im": 6,
      "p": 11
-    },
-    {
-     "lag": "Tottenham",
-     "s": 6,
-     "v": 3,
-     "o": 1,
-     "f": 2,
-     "gm": 9,
-     "im": 6,
-     "p": 10
     },
     {
      "lag": "Newcastle",
@@ -7872,13 +7872,13 @@
     },
     {
      "lag": "Fulham",
-     "s": 6,
+     "s": 7,
      "v": 1,
-     "o": 3,
+     "o": 4,
      "f": 2,
-     "gm": 4,
-     "im": 5,
-     "p": 6
+     "gm": 5,
+     "im": 6,
+     "p": 7
     },
     {
      "lag": "Chelsea",
@@ -7961,7 +7961,7 @@
      "p": 2
     }
    ],
-   "till": "2026-12-02"
+   "till": "2026-12-03"
   },
   "England/Championship": {
    "totalt": [
@@ -10942,33 +10942,53 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 19,
-   "misslyckade": 3,
+   "lyckade": 33,
+   "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 19
+    "gemini-3.6-flash": 14,
+    "gemini-3.1-flash-lite": 16,
+    "gemini-3.5-flash-lite": 3
    },
    "tokens": {
+    "gemini-3.6-flash": {
+     "in": 105676,
+     "ut": 5926
+    },
+    "gemini-3.1-flash-lite": {
+     "in": 93870,
+     "ut": 25247
+    },
     "gemini-3.5-flash-lite": {
-     "in": 77580,
-     "ut": 12050
+     "in": 4826,
+     "ut": 1185
     }
    },
-   "stoppad": null,
-   "tid": "2026-12-03T18:09:29Z"
+   "stoppad": "tidsbudgeten (15 min) tog slut",
+   "tid": "2026-12-04T18:16:33Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-03",
+   "datum": "2026-12-04",
    "modeller": {
+    "gemini-3.6-flash": {
+     "anrop": 14,
+     "in": 105676,
+     "ut": 5926
+    },
+    "gemini-3.1-flash-lite": {
+     "anrop": 16,
+     "in": 93870,
+     "ut": 25247
+    },
     "gemini-3.5-flash-lite": {
-     "anrop": 19,
-     "in": 77580,
-     "ut": 12050
+     "anrop": 3,
+     "in": 4826,
+     "ut": 1185
     }
    }
   },
   "odds": {
-   "kvar": 488,
-   "tid": "2026-12-03T18:01:23Z"
+   "kvar": 482,
+   "tid": "2026-12-04T18:01:23Z"
   }
  },
  "tipsare_form": [
