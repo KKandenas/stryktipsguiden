@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-04T18:16:33Z",
+ "genererad": "2026-12-05T09:39:37Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -10942,53 +10942,63 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 33,
+   "lyckade": 47,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.6-flash": 14,
-    "gemini-3.1-flash-lite": 16,
-    "gemini-3.5-flash-lite": 3
+    "gemini-3.5-flash-lite": 7,
+    "gemini-3.1-flash-lite": 18,
+    "gemini-3.6-flash": 4,
+    "gemini-3.8-flash": 18
    },
    "tokens": {
-    "gemini-3.6-flash": {
-     "in": 105676,
-     "ut": 5926
+    "gemini-3.5-flash-lite": {
+     "in": 61075,
+     "ut": 5550
     },
     "gemini-3.1-flash-lite": {
-     "in": 93870,
-     "ut": 25247
+     "in": 95285,
+     "ut": 23808
     },
-    "gemini-3.5-flash-lite": {
-     "in": 4826,
-     "ut": 1185
+    "gemini-3.6-flash": {
+     "in": 20880,
+     "ut": 1969
+    },
+    "gemini-3.8-flash": {
+     "in": 96031,
+     "ut": 11316
     }
    },
-   "stoppad": "tidsbudgeten (15 min) tog slut",
-   "tid": "2026-12-04T18:16:33Z"
+   "stoppad": null,
+   "tid": "2026-12-05T09:39:37Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-04",
+   "datum": "2026-12-05",
    "modeller": {
-    "gemini-3.6-flash": {
-     "anrop": 14,
-     "in": 105676,
-     "ut": 5926
+    "gemini-3.5-flash-lite": {
+     "anrop": 7,
+     "in": 61075,
+     "ut": 5550
     },
     "gemini-3.1-flash-lite": {
-     "anrop": 16,
-     "in": 93870,
-     "ut": 25247
+     "anrop": 18,
+     "in": 95285,
+     "ut": 23808
     },
-    "gemini-3.5-flash-lite": {
-     "anrop": 3,
-     "in": 4826,
-     "ut": 1185
+    "gemini-3.6-flash": {
+     "anrop": 4,
+     "in": 20880,
+     "ut": 1969
+    },
+    "gemini-3.8-flash": {
+     "anrop": 18,
+     "in": 96031,
+     "ut": 11316
     }
    }
   },
   "odds": {
-   "kvar": 482,
-   "tid": "2026-12-04T18:01:23Z"
+   "kvar": 476,
+   "tid": "2026-12-05T09:31:03Z"
   }
  },
  "tipsare_form": [
