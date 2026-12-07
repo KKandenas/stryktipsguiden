@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-05T22:31:52Z",
+ "genererad": "2026-12-07T20:03:19Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -7513,6 +7513,16 @@
   "England/Championship": {
    "totalt": [
     {
+     "lag": "Southampton",
+     "s": 18,
+     "v": 10,
+     "o": 5,
+     "f": 3,
+     "gm": 34,
+     "im": 16,
+     "p": 35
+    },
+    {
      "lag": "Middlesbrough",
      "s": 18,
      "v": 10,
@@ -7561,17 +7571,6 @@
      "gm": 32,
      "im": 19,
      "p": 32
-    },
-    {
-     "lag": "Southampton",
-     "s": 18,
-     "v": 10,
-     "o": 5,
-     "f": 3,
-     "gm": 34,
-     "im": 16,
-     "p": 31,
-     "avdrag": 4
     },
     {
      "lag": "Swansea",
@@ -10489,53 +10488,33 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 8,
+   "lyckade": 1,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 4,
-    "gemini-3.1-flash-lite": 4
+    "gemini-3.1-flash-lite": 1
    },
    "tokens": {
-    "gemini-3.5-flash-lite": {
-     "in": 4716,
-     "ut": 1891
-    },
     "gemini-3.1-flash-lite": {
-     "in": 3810,
-     "ut": 2345
+     "in": 2453,
+     "ut": 919
     }
    },
    "stoppad": null,
-   "tid": "2026-12-05T20:02:09Z"
+   "tid": "2026-12-07T20:03:19Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-05",
+   "datum": "2026-12-07",
    "modeller": {
-    "gemini-3.5-flash-lite": {
-     "anrop": 24,
-     "in": 98516,
-     "ut": 11300
-    },
     "gemini-3.1-flash-lite": {
-     "anrop": 27,
-     "in": 110425,
-     "ut": 28601
-    },
-    "gemini-3.6-flash": {
-     "anrop": 5,
-     "in": 21814,
-     "ut": 2218
-    },
-    "gemini-3.8-flash": {
-     "anrop": 18,
-     "in": 96031,
-     "ut": 11316
+     "anrop": 1,
+     "in": 2453,
+     "ut": 919
     }
    }
   },
   "odds": {
-   "kvar": 446,
-   "tid": "2026-12-05T14:31:15Z"
+   "kvar": 440,
+   "tid": "2026-12-07T20:01:19Z"
   }
  },
  "tipsare_form": [
