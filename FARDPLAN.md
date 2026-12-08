@@ -47,11 +47,13 @@ som talar för dem.
   analysen (bara 31 oktober, 13 matcher): 1,000 mot 1,002. För tidigt att säga något; inga ändringar.
 
 ### Vecka 43–48 (oktober–november): inkörning
-- [ ] Titta på driftstatusen efter varje helg. Upprepade AI-avbrott eller låga oddskrediter är signalen att
-  agera.
-- [ ] Rätta Lagkollens instruktioner (`pipeline/lagkoll.py`, `ai/extraktion.py`) om den misstolkar artiklar.
+Inkörningen är avslutad (8 december 2026). AI-avbrottet 6–11 november berodde på google-genai 3 och är åtgärdat;
+modellkedjan och tidsgränsen ändrades 18 november. Punkterna nedan gäller löpande.
+- Titta på driftstatusen efter varje helg, med AI-raden och kvotdygnet. Upprepade AI-avbrott eller låga
+  oddskrediter är signalen att agera.
+- Rätta Lagkollens instruktioner (`pipeline/lagkoll.py`, `ai/extraktion.py`) om den misstolkar artiklar.
 - [x] Vintertid från 25 oktober: lördag 31 oktober hämtades sista oddsen 15:31, 28 minuter före spelstopp 15:59.
-- [ ] Håll nere antalet manuella körningar, så att Geminis gratiskvot räcker till de schemalagda. Kommandot
+- Håll nere antalet manuella körningar, så att Geminis gratiskvot räcker till de schemalagda. Kommandot
   `tabeller` uppdaterar appen utan AI och utan oddskrediter.
 
 ### Matcher utanför kupongen (från 19 oktober 2026)
@@ -63,8 +65,13 @@ som talar för dem.
   och utanför (33 mot 16). FootballPredictions är ungefär jämn med favoriten när de avviker (2 mot 1 och 8 mot 7).
   Behålls. FootballPredictions vikt (0,20, mot 0,04 utan matcherna utanför) bygger nästan helt på 50 matcher
   utanför kupongen.
-- [ ] December, med den första avstämningen: kontrollera FootballPredictions vikt igen med fler matcher. Är den
+- [x] December, med den första avstämningen: kontrollera FootballPredictions vikt igen med fler matcher. Är den
   fortfarande runt 0,2 och tipsen står sig på kupongen är allt i ordning; sjunker den kraftigt var det slump.
+  **8 december 2026:** vikten har sjunkit till 0,11 (26 november) och 0,071 (träning 5 december). Utanför
+  kupongen (162 matcher) har favoriten rätt oftare när sajten avviker (27 mot 18); på kupongen 7 mot 5 för
+  sajten, men bara 16 matcher. Den tidiga vikten var alltså mest slump. Ingen åtgärd: modellen sänker vikten
+  själv. Sports Mole (vikt 0,03): favoriten rätt oftare när sajten avviker, på kupongen 12 mot 9 och utanför
+  71 mot 41.
 
 ### Vad experterna skriver om skrällar (från 25 oktober 2026)
 - [x] Steg 1: Tipsmedoss arkiv hämtat, 3 912 matcher från 303 omgångar (december 2020–oktober 2026).
@@ -81,10 +88,23 @@ som talar för dem.
   utan största vinsten, och att bara ta skrällar med varningstecken låg nära Oddsen. Inte infört.
 
 ### December–januari (efter 8–12 omgångar): första avstämningen
-- [ ] Lagkoll mot Oddsen på cirka 100–150 matcher. Det ger en fingervisning, inte ett beslut.
-- [ ] Skrällchans i verkligheten: gick skrällarna in ungefär som i backtestet, cirka 29 %?
-- [ ] Med experter: från 1 november 2026 skattas en tipsares vikt först efter 100 matcher och aldrig negativt.
+Gjord 8 december 2026 efter 8 avgjorda omgångar (4975–4982). Inget motiverar en ändring i appen.
+- [x] Lagkoll mot Oddsen på cirka 100–150 matcher. Det ger en fingervisning, inte ett beslut.
+  **Resultat:** mot slutoddsen 91 matcher, lika många rätt (46), logloss −0,3 % ± 1,4 % (två standardfel).
+  Mot oddsen när analysen gjordes 65 matcher, 36 mot 35 rätt, +0,9 % ± 1,6 %. De tre första omgångarna låg på
+  plus, de två senaste svagt på minus. Lagkoll byter favorit i 2–4 matcher av 91. Skrällrisken säger inget
+  utöver oddsen än ("låg": favoriten vann inte i 20 mot väntade 22,6; "medel": 10 mot 9,0). Alla analyser är
+  gjorda under de sista 12 timmarna före avspark, så tidiga och sena nyheter går inte att jämföra med det
+  underlaget. Fingervisning: varken bättre eller sämre än Oddsen.
+- [x] Skrällchans i verkligheten: gick skrällarna in ungefär som i backtestet, cirka 29 %?
+  **Resultat:** frysta kuponger, 11 skrällchanser i 8 omgångar (tre omgångar hade ingen): 3 gick in (27 %).
+  Chansen sa 29 % och folket 22 %. Stämmer med backtestet, men osäkerheten är stor med så få skrällar.
+- [x] Med experter: från 1 november 2026 skattas en tipsares vikt först efter 100 matcher och aldrig negativt.
   Kring årsskiftet når de nya sajterna 100 matcher: rimliga vikter, eller svänger de fortfarande?
+  **Resultat:** hurbra.se och bettingstugan.se (104 matcher) har fått vikt 0, även för sina system: de
+  tillför inget utöver oddsen, och vikterna svänger inte. När de avviker med ett enkelt tecken har favoriten
+  oftare rätt (bettingstugan 1 mot 6). Övriga sajter har 78–91 matcher (gamblingcabin 30, dagensbastaspel 7);
+  inget tyder på högre vikt. Ses över igen i mars–april.
 
 ### Mars–april 2027 (ungefär en halv säsong): beslut om Lagkoll
 - [ ] Med cirka 300 jämförbara matcher: behåll Lagkoll som eget förslag, väg in den i Oddsen eller ta bort den.
