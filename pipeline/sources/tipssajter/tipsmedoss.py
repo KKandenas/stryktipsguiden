@@ -29,10 +29,11 @@ class Tipsmedoss(Tipssajt):
         except HamtningsFel as e:
             log.warning("tipsmedoss.com: %s", e)
             return []
+        # Sajten skriver ensiffriga dagar utan nolla ("-5-12-"); båda skrivsätten godtas.
         monster = (r'href="(https://tipsmedoss\.com/\d{4}/stryktipsforslag/stryktipset-'
-                   f"{dag.day:02d}-{dag.month:02d}" r'[^"]*)"')
+                   f"0?{dag.day}-0?{dag.month}" r'-[^"]*)"')
         lankar = re.findall(monster, lista)
         if not lankar:
-            log.info("tipsmedoss.com: ingen artikel för %02d-%02d än", dag.day, dag.month)
+            log.info("tipsmedoss.com: ingen artikel för %d/%d än", dag.day, dag.month)
             return []
         return [Artikel(lankar[0], f"Tipsmedoss: Stryktipset {dag.day}/{dag.month}")]

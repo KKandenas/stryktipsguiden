@@ -321,6 +321,26 @@ def test_nya_svenska_sajter_hittar_veckans_artikel(monkeypatch):
     for s in (rekatochklart.Rekatochklart(), dagensbastaspel.Dagensbastaspel(), tipsmedoss.Tipsmedoss()):
         assert s.hitta_artiklar([], sp2) == []
 
+
+def test_ensiffrig_dag_utan_nolla_hittas(monkeypatch):
+    """Rekatochklart och Tipsmedoss skriver 5 december som "5-12", inte "05-12" (missades 7/11 och 5/12 2026)."""
+    from pipeline.sources.tipssajter import rekatochklart, tipsmedoss
+    sidor = {
+        rekatochklart.LISTA: '<a href="/tips/stryktipset/stryktipset-tips-15-12/">fel vecka</a>'
+                             '<a href="/tips/stryktipset/stryktipset-tips-5-12/">rätt</a>',
+        tipsmedoss.LISTA: '<a href="https://tipsmedoss.com/2026/stryktipsforslag/stryktipset-15-12-analys/">fel</a>'
+                          '<a href="https://tipsmedoss.com/2026/stryktipsforslag/stryktipset-5-12-analys-spelforslag/">x</a>',
+    }
+    for modul in (rekatochklart, tipsmedoss):
+        monkeypatch.setattr(modul, "hamta_sida", lambda url, **_: sidor.get(url, ""))
+    sp = "2026-12-05T14:59:00Z"
+    assert rekatochklart.Rekatochklart().hitta_artiklar([], sp)[0].url.endswith("/stryktipset-tips-5-12/")
+    assert tipsmedoss.Tipsmedoss().hitta_artiklar([], sp)[0].url.endswith("/stryktipset-5-12-analys-spelforslag/")
+    # Ensiffrig månad: 2 januari som "2-1" eller "02-01", men inte "2-12"
+    sidor[tipsmedoss.LISTA] = ('<a href="https://tipsmedoss.com/2026/stryktipsforslag/stryktipset-2-12-analys/">fel</a>'
+                               '<a href="https://tipsmedoss.com/2027/stryktipsforslag/stryktipset-02-01-analys/">x</a>')
+    assert tipsmedoss.Tipsmedoss().hitta_artiklar([], "2027-01-02T14:59:00Z")[0].url.endswith("stryktipset-02-01-analys/")
+
 # ---------- experternas system ----------
 
 def test_system_tolkas_och_sparas_som_egen_kalla(conn, monkeypatch):

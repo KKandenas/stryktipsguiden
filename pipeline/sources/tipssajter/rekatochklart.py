@@ -26,7 +26,8 @@ class Rekatochklart(Tipssajt):
 
     def hitta_artiklar(self, matcher, spelstopp) -> List[Artikel]:
         dag = parse_iso(spelstopp).astimezone(STOCKHOLM)
-        slug = f"stryktipset-tips-{dag.day:02d}-{dag.month:02d}"
+        # Sajten skriver ensiffriga dagar utan nolla ("-5-12"); båda skrivsätten godtas.
+        slug = f"stryktipset-tips-0?{dag.day}-0?{dag.month}"
         try:
             lista = hamta_sida(LISTA, max_alder_h=3)
         except HamtningsFel as e:
@@ -34,7 +35,7 @@ class Rekatochklart(Tipssajt):
             return []
         lankar = re.findall(r'href="((?:https://www\.rekatochklart\.com)?/tips/stryktipset/' + slug + r'/?)"', lista)
         if not lankar:
-            log.info("rekatochklart.com: ingen artikel för %s än", slug)
+            log.info("rekatochklart.com: ingen artikel för %d/%d än", dag.day, dag.month)
             return []
         url = lankar[0] if lankar[0].startswith("http") else BAS + lankar[0]
         return [Artikel(url, f"Rekatochklart: Stryktipset tips {dag.day}/{dag.month}")]
