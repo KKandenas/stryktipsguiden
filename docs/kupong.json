@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-09T18:03:33Z",
+ "genererad": "2026-12-10T18:09:58Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -11,7 +11,7 @@
   "spelstopp": "2026-12-12T14:59:00Z",
   "status": "oppen",
   "frusen": null,
-  "omsattning": 1290486.0,
+  "omsattning": 2118982.0,
   "radpris": 1,
   "utdelning": null,
   "vinnare": null
@@ -25,69 +25,69 @@
    "land": "England",
    "avspark": "2026-12-12T17:30:00Z",
    "chans": {
-    "1": 0.6064,
-    "X": 0.2059,
-    "2": 0.1877
+    "1": 0.6027,
+    "X": 0.2069,
+    "2": 0.1903
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 56.0,
-    "X": 23.0,
-    "2": 21.0
+    "1": 57.0,
+    "X": 24.0,
+    "2": 19.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": 0.0464,
-    "X": -0.0241,
-    "2": -0.0223
+    "1": 0.0327,
+    "X": -0.0331,
+    "2": 0.0003
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.6018,
-    "X": 0.2069,
-    "2": 0.1913
+    "1": 0.655,
+    "X": 0.1845,
+    "2": 0.1606
    },
    "varde_tips": {
-    "1": 0.0418,
-    "X": -0.0231,
-    "2": -0.0187
+    "1": 0.085,
+    "X": -0.0555,
+    "2": -0.0294
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.55,
-     "X": 4.57,
-     "2": 5.04
+     "1": 1.56,
+     "X": 4.55,
+     "2": 4.96
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.59,
-      "X": 4.72,
-      "2": 5.17
+      "1": 1.6,
+      "X": 4.7,
+      "2": 5.09
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.56,
+      "1": 1.58,
       "X": 4.9,
-      "2": 5.75
+      "2": 5.4
      },
      {
       "bolag": "betsson",
       "1": 1.56,
-      "X": 4.59,
-      "2": 5.18
+      "X": 4.55,
+      "2": 5.23
      },
      {
       "bolag": "nordicbet",
       "1": 1.55,
-      "X": 4.6,
-      "2": 5.2
+      "X": 4.55,
+      "2": 5.25
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.65,
+      "1": 1.66,
       "X": 4.8,
       "2": 5.2
      },
@@ -117,26 +117,55 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 1.47,
-      "X": 4.5,
-      "2": 4.33
+      "1": 1.5,
+      "X": 4.4,
+      "2": 4.2
      },
      {
       "bolag": "betanysports",
       "1": 1.58,
-      "X": 4.65,
-      "2": 5.06
+      "X": 4.63,
+      "2": 5.02
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.51,
-      "X": 4.4,
-      "2": 4.8
+      "1": 1.5,
+      "X": 4.55,
+      "2": 4.95
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Manchester City är tydlig favorit enligt oddsen. Svenska folket streckar 1 något i underkant jämfört med oddsen, vilket gör favoriten till ett intressant val.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1X",
+     "text": "Man City har haft det svårt i ligan på sista tiden och kommer från en förlust i Champions League. Chelsea är utvilade och i fin form.",
+     "system": "1X",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "1",
+     "text": "Man City har visat upp en stark form trots en knapp förlust mot Barcelona och är starka på hemmaplan. Chelsea har haft stora problem på bortaplan den senaste tiden.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "1",
+     "text": "Man City har ett starkt inbördes hemmafacit och tippas vinna en målrik och oviss tillställning. Chelsea kommer visserligen med stärkt självförtroende efter segern mot Liverpool men har haft det svårt på bortaplan.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1X",
+     "text": "City är svåra att lita på mentalt för tillfället och bristande inställning kan leda till poängtapp. Chelsea har fördelen av att inte spela ute i Europa.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Manchester City är favoriter till 60 % på oddsen. Svenska folket streckar ganska jämnt med oddsen, även om tipsarna varnar för att City kan tappa poäng.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -248,8 +277,41 @@
    },
    "lagnytt": {
     "hemma": {
-     "franvaro": [],
-     "sammanhang": [],
+     "franvaro": [
+      {
+       "nyckelspelare": true,
+       "orsak": "skada/form",
+       "spelare": "Erling Haaland",
+       "status": "osaker",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "muscle injury",
+       "spelare": "Mateo Kovacic",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Tränas nu av Enzo Maresca som tidigare stötte på motgångar men har ett bra hemmafacit.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Kommer från förlust mot Barcelona i Champions League och har haft det trögt i ligan.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har vunnit fem matcher på hemmaplan den här säsongen.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
      "tranarbyte": {
       "lag": "Manchester United",
       "avgaende": "Michael Carrick",
@@ -260,8 +322,60 @@
      }
     },
     "borta": {
-     "franvaro": [],
-     "sammanhang": [],
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "knee",
+       "spelare": "Reece James",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "back",
+       "spelare": "Jorrel Hato",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "thigh",
+       "spelare": "Aaron Anselmino",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "thigh",
+       "spelare": "Joao Pedro",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "hamstring",
+       "spelare": "Maxence Lacroix",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Kommer från en stark 3-0-seger mot Liverpool efter en svacka.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har förlorat fyra av sina senaste fem bortamatcher i ligan.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
      "tranarbyte": null
     }
    },
@@ -276,32 +390,32 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.5273,
-    "X": 0.248,
-    "2": 0.2247
+    "1": 0.526,
+    "X": 0.2482,
+    "2": 0.2258
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 58.0,
-    "X": 24.0,
+    "1": 59.0,
+    "X": 23.0,
     "2": 18.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0527,
-    "X": 0.008,
-    "2": 0.0447
+    "1": -0.064,
+    "X": 0.0182,
+    "2": 0.0458
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5248,
-    "X": 0.2476,
-    "2": 0.2277
+    "1": 0.5687,
+    "X": 0.2168,
+    "2": 0.2145
    },
    "varde_tips": {
-    "1": -0.0552,
-    "X": 0.0076,
-    "2": 0.0477
+    "1": -0.0213,
+    "X": -0.0132,
+    "2": 0.0345
    },
    "odds": {
     "antal_bolag": 44,
@@ -309,14 +423,14 @@
     "snitt": {
      "1": 1.79,
      "X": 3.8,
-     "2": 4.19
+     "2": 4.18
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.83,
-      "X": 3.93,
-      "2": 4.35
+      "1": 1.84,
+      "X": 3.9,
+      "2": 4.28
      },
      {
       "bolag": "svenskaspel",
@@ -338,9 +452,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.86,
+      "1": 1.89,
       "X": 4.0,
-      "2": 4.5
+      "2": 4.4
      },
      {
       "bolag": "williamhill",
@@ -370,24 +484,46 @@
       "bolag": "betano_uk",
       "1": 1.7,
       "X": 3.75,
-      "2": 3.75
+      "2": 3.7
      },
      {
       "bolag": "betanysports",
-      "1": 1.82,
-      "X": 3.85,
-      "2": 4.25
+      "1": 1.83,
+      "X": 3.84,
+      "2": 4.19
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.73,
-      "X": 3.68,
-      "2": 4.0
+      "1": 1.72,
+      "X": 3.78,
+      "2": 4.1
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Liverpool är knapp favorit men streckas något högt. Värde finns att hämta i att gardera med krysset eller tvåan.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1",
+     "text": "Liverpool förlorade mot Porto i veckan men väntas studsa tillbaka. Leeds kommer från en knapp seger men har haft det tufft mot topplag.",
+     "system": "1",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "1",
+     "text": "Liverpool har visat förbättrade takter på hemmaplan nyligen och ställs mot ett Leeds som har ett negativt facit på Anfield.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "12",
+     "text": "Liverpool har svag form efter förluster mot både Chelsea och Porto. Leeds har jättebra form och goda chanser att störa.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Liverpool är oddsfavoriter med 53 %, men svenska folket överstreckar ettan till 59 %. Tipsarna delar på sig mellan ettan och tvåan.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -497,7 +633,154 @@
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": true,
+       "orsak": "bänkades senast",
+       "spelare": "Dominik Szoboszlai",
+       "status": "borta",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": true,
+       "orsak": "Injury",
+       "spelare": "V. van Dijk",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "bänkades senast",
+       "spelare": "Alexander Isak",
+       "status": "borta",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "bänkades senast",
+       "spelare": "Victor Munoz",
+       "status": "borta",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Red Card",
+       "spelare": "B. Barcola",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee Injury",
+       "spelare": "C. Bradley",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Achilles Tendon Injury",
+       "spelare": "H. Ekitike",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Heel Injury",
+       "spelare": "R. Gravenberch",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee Injury",
+       "spelare": "G. Leoni",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Yellow Cards",
+       "spelare": "A. Mac Allister",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Tappade ledning mot Porto i Champions League i onsdags.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Kommer från en tung 3-0-förlust mot Chelsea men har haft starka hemmamatcher mot Manchester United och Sunderland.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "avgjorde senast",
+       "spelare": "Dominic Calvert-Lewin",
+       "status": "borta",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Muscle Injury",
+       "spelare": "D. James",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee Injury - ACL",
+       "spelare": "M. Joseph",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Calf Injury",
+       "spelare": "N. Okafor",
+       "status": "osaker",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Krigade till sig en sen seger senast men förlorade klart mot Man City dessförinnan.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Besegrade Ipswich med 2-1 senast men har fem förluster på de sju senaste mötena med Liverpool på Anfield.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -509,53 +792,53 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.2736,
-    "X": 0.2616,
-    "2": 0.4649
+    "1": 0.2733,
+    "X": 0.2626,
+    "2": 0.4641
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 32.0,
-    "X": 26.0,
-    "2": 42.0
+    "1": 29.0,
+    "X": 25.0,
+    "2": 46.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0464,
-    "X": 0.0016,
-    "2": 0.0449
+    "1": -0.0167,
+    "X": 0.0126,
+    "2": 0.0041
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.2775,
-    "X": 0.2608,
-    "2": 0.4617
+    "1": 0.2375,
+    "X": 0.2404,
+    "2": 0.5221
    },
    "varde_tips": {
-    "1": -0.0425,
-    "X": 0.0008,
-    "2": 0.0417
+    "1": -0.0525,
+    "X": -0.0096,
+    "2": 0.0621
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 3.43,
-     "X": 3.62,
-     "2": 2.03
+     "1": 3.44,
+     "X": 3.6,
+     "2": 2.04
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 3.6,
-      "X": 3.65,
-      "2": 2.09
+      "1": 3.64,
+      "X": 3.64,
+      "2": 2.08
      },
      {
       "bolag": "svenskaspel",
-      "1": 3.45,
-      "X": 3.9,
-      "2": 2.1
+      "1": 3.4,
+      "X": 3.85,
+      "2": 2.14
      },
      {
       "bolag": "betsson",
@@ -601,9 +884,9 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 3.0,
+      "1": 3.1,
       "X": 3.7,
-      "2": 1.87
+      "2": 1.85
      },
      {
       "bolag": "betanysports",
@@ -613,14 +896,43 @@
      },
      {
       "bolag": "betclic_fr",
-      "1": 3.35,
-      "X": 3.53,
-      "2": 1.93
+      "1": 3.42,
+      "X": 3.55,
+      "2": 1.94
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Newcastle är favorit och understreckad av svenska folket. Det ger spelvärde på 2 i en match där krysset ser ut att vara streckat i balans.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "2",
+     "text": "Ipswich kämpar i botten och har bara tagit en poäng på de fem senaste matcherna. Newcastle har gjort en stark höst och gästar med god form trots derbyförlust.",
+     "system": "2",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "2",
+     "text": "Ipswich har varit ur form under en längre tid och har inte vunnit på de åtta senaste ligamatcherna. Newcastle har visat fina takter på sistone och gästerna hålls som favoriter.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "2",
+     "text": "Ipswich har haft det svårt defensivt och radat upp svaga resultat, medan Newcastle är starkare på bortaplan och har tillräckligt med offensiv kvalitet för att vinna.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "X2",
+     "text": "Newcastle föll mot Sunderland senast men ställs nu mot ett svagt Ipswich. Gästerna ska kunna plocka poäng här.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Newcastle är klara favoriter till 46 % och streckas exakt likadant. Tipsarna är i stort eniga om tvåan eller krysset.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -730,7 +1042,108 @@
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "hamstring injury",
+       "spelare": "Exequiel Palacios",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "knee problem",
+       "spelare": "Darnell Furlong",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Läckande backlinje och har släppt in mål i många matcher i rad.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har bara tagit en poäng på de 5 senaste matcherna och kämpar för att hålla sig kvar.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har inte vunnit de senaste åtta ligamatcherna och förlorade senast mot Leeds.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "suspended",
+       "spelare": "Amar Dedic",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "hamstring",
+       "spelare": "Tino Livramento",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "thigh",
+       "spelare": "Ewen Jaouen",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Illness",
+       "spelare": "S. Steur",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "illness",
+       "spelare": "Yoane Wissa",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Har varit starka på bortaplan på sistone men förlorade derbyt mot Sunderland senast.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Kommer från derbyförlust mot Sunderland efter tidig utvisning.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Kommer från en knapp förlust mot Sunderland i derbyt men har i övrigt visat upp fint spel.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -742,71 +1155,71 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.3142,
-    "X": 0.2717,
-    "2": 0.4141
+    "1": 0.3105,
+    "X": 0.2722,
+    "2": 0.4173
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 36.0,
-    "X": 27.0,
-    "2": 37.0
+    "1": 32.0,
+    "X": 28.0,
+    "2": 40.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0458,
-    "X": 0.0017,
-    "2": 0.0441
+    "1": -0.0095,
+    "X": -0.0078,
+    "2": 0.0173
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3172,
-    "X": 0.2704,
-    "2": 0.4123
+    "1": 0.2664,
+    "X": 0.2302,
+    "2": 0.5034
    },
    "varde_tips": {
-    "1": -0.0428,
-    "X": 0.0004,
-    "2": 0.0423
+    "1": -0.0536,
+    "X": -0.0498,
+    "2": 0.1034
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.99,
-     "X": 3.48,
-     "2": 2.28
+     "1": 3.03,
+     "X": 3.47,
+     "2": 2.27
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 3.13,
       "X": 3.56,
-      "2": 2.32
+      "2": 2.33
      },
      {
       "bolag": "svenskaspel",
       "1": 3.05,
       "X": 3.65,
-      "2": 2.38
+      "2": 2.4
      },
      {
       "bolag": "betsson",
-      "1": 3.04,
-      "X": 3.51,
-      "2": 2.28
+      "1": 3.05,
+      "X": 3.43,
+      "2": 2.31
      },
      {
       "bolag": "nordicbet",
       "1": 3.05,
-      "X": 3.5,
-      "2": 2.28
+      "X": 3.4,
+      "2": 2.32
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 3.25,
+      "1": 3.35,
       "X": 3.6,
-      "2": 2.36
+      "2": 2.32
      },
      {
       "bolag": "williamhill",
@@ -846,14 +1259,36 @@
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.87,
-      "X": 3.4,
-      "2": 2.18
+      "1": 2.97,
+      "X": 3.42,
+      "2": 2.17
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Brentford är knappa oddsfavoriter, men streckas lägre än chansen. Det ger ett visst spelvärde på 2.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1X",
+     "text": "Båda lagen kryssar ofta och möts i västra London där en delad pott ligger nära till hands. Brentford har svårt på bortagräs men målar ofta.",
+     "system": "1X",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "2",
+     "text": "Brentford är i fin form med starka resultat i ryggen och ställs mot ett kämpande Fulham som inte vunnit på de sex senaste ligamatcherna.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "2",
+     "text": "Brentford är knappa favoriter och har kryssat mot både City och Arsenal nyligen. Fulham har bara vunnit två av fjorton matcher.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Brentford är knappa favoriter på oddsen med 42 %, medan svenska folket streckar Fulham något högre. Flera tipsare tror på tvåan.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -963,7 +1398,152 @@
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee Injury",
+       "spelare": "J. Andersen",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Yellow Cards",
+       "spelare": "C. Bassey",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Groin Injury",
+       "spelare": "O. Bobb",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Ankle Injury",
+       "spelare": "J. King",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Achilles Tendon Injury",
+       "spelare": "B. Lecomte",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Injury",
+       "spelare": "E. Smith Rowe",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Muscle Injury",
+       "spelare": "H. Larsson",
+       "status": "osaker",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Hamstring Injury",
+       "spelare": "R. Sessegnon",
+       "status": "osaker",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Har inte vunnit på de sex senaste ligamatcherna.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee Injury",
+       "spelare": "N. Collins",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Surgery",
+       "spelare": "K. Furo",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Hip Injury",
+       "spelare": "R. Henry",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Hamstring Injury",
+       "spelare": "A. Hickey",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Injury",
+       "spelare": "A. Milambo",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Foot Injury",
+       "spelare": "C. Wilson",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Injury",
+       "spelare": "J. Schuster",
+       "status": "osaker",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Har gjort starka insatser mot topplag som Arsenal och Manchester City.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -975,77 +1555,77 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.4488,
-    "X": 0.2719,
-    "2": 0.2792
+    "1": 0.4327,
+    "X": 0.2767,
+    "2": 0.2906
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 59.0,
-    "X": 22.0,
-    "2": 19.0
+    "1": 61.0,
+    "X": 21.0,
+    "2": 18.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.1412,
-    "X": 0.0519,
-    "2": 0.0892
+    "1": -0.1773,
+    "X": 0.0667,
+    "2": 0.1106
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4484,
-    "X": 0.2706,
-    "2": 0.281
+    "1": 0.4482,
+    "X": 0.2676,
+    "2": 0.2842
    },
    "varde_tips": {
-    "1": -0.1416,
-    "X": 0.0506,
-    "2": 0.091
+    "1": -0.1618,
+    "X": 0.0576,
+    "2": 0.1042
    },
    "odds": {
-    "antal_bolag": 39,
+    "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.06,
-     "X": 3.4,
-     "2": 3.33
+     "1": 2.14,
+     "X": 3.36,
+     "2": 3.2
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.12,
-      "X": 3.52,
-      "2": 3.42
+      "1": 2.22,
+      "X": 3.43,
+      "2": 3.28
      },
      {
       "bolag": "svenskaspel",
-      "1": 2.06,
-      "X": 3.55,
-      "2": 3.75
+      "1": 2.12,
+      "X": 3.5,
+      "2": 3.6
      },
      {
       "bolag": "betsson",
-      "1": 2.12,
-      "X": 3.35,
-      "2": 3.4
+      "1": 2.28,
+      "X": 3.3,
+      "2": 3.15
      },
      {
       "bolag": "nordicbet",
-      "1": 2.12,
-      "X": 3.38,
-      "2": 3.44
+      "1": 2.28,
+      "X": 3.31,
+      "2": 3.16
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.14,
-      "X": 3.6,
-      "2": 3.4
+      "1": 2.28,
+      "X": 3.5,
+      "2": 3.3
      },
      {
       "bolag": "williamhill",
-      "1": 2.1,
-      "X": 3.3,
-      "2": 3.3
+      "1": 2.15,
+      "X": 3.25,
+      "2": 3.1
      },
      {
       "bolag": "marathonbet",
@@ -1055,42 +1635,64 @@
      },
      {
       "bolag": "sport888",
-      "1": 2.1,
-      "X": 3.3,
-      "2": 3.3
+      "1": 2.15,
+      "X": 3.25,
+      "2": 3.1
      },
      {
       "bolag": "betano_uk",
-      "1": 2.0,
-      "X": 3.4,
-      "2": 3.0
+      "1": 2.05,
+      "X": 3.3,
+      "2": 2.9
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.97,
-      "X": 3.17,
-      "2": 3.15
+      "1": 2.08,
+      "X": 3.22,
+      "2": 3.03
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.14,
-      "X": 3.6,
-      "2": 3.4
+      "1": 2.28,
+      "X": 3.5,
+      "2": 3.3
      },
      {
-      "bolag": "betfred_uk",
-      "1": 2.1,
-      "X": 3.4,
-      "2": 3.1
+      "bolag": "betfair_sb_uk",
+      "1": 2.25,
+      "X": 3.5,
+      "2": 3.2
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Blackburn är klar oddsfavorit men blir hårt betrodd på kupongen. X och 2 är kraftigt understreckade och bjuder på fint spelvärde.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1X2",
+     "text": "Blackburn är ojämna men har Andri Guðjohnsen i form. Derby slåtts för överlevnad och kommer med en 3-0-seger i ryggen.",
+     "system": "1X2",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "1",
+     "text": "Blackburn har stark form på hemmaplan och jagar playoff-platser. Derby har haft stora svårigheter på bortaplan under säsongen.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1X2",
+     "text": "Derby är nästjumbo men har tagit poäng i tre raka omgångar och krossade Bristol senast. Blackburn är formsvaga och streckas högt.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Blackburn är knappa oddsfavoriter till 43 %, men streckas massivt av svenska folket till 61 %. Tipsarna rekommenderar helgardering.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
-     "plats": 11,
+     "plats": 12,
      "antal_lag": 24,
      "spelade": 20,
      "vunna": 8,
@@ -1102,16 +1704,16 @@
      "form": "DLWWDW"
     },
     "borta": {
-     "plats": 24,
+     "plats": 23,
      "antal_lag": 24,
-     "spelade": 19,
-     "vunna": 2,
+     "spelade": 20,
+     "vunna": 3,
      "oavgjorda": 6,
      "forlorade": 11,
-     "gjorda": 15,
+     "gjorda": 18,
      "inslappta": 36,
-     "poang": 12,
-     "form": "DDLLWL"
+     "poang": 15,
+     "form": "WDDLLW"
     },
     "kalla": "BBC Sport"
    },
@@ -1121,6 +1723,13 @@
     "borta": "Derby",
     "senaste": {
      "hemma": [
+      {
+       "datum": "2026-12-08",
+       "mot": "Norwich",
+       "plats": "h",
+       "gjorda": 2,
+       "insl": 2
+      },
       {
        "datum": "2026-12-05",
        "mot": "Bolton",
@@ -1148,16 +1757,16 @@
        "plats": "b",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "West Ham",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-09",
+       "mot": "Bristol City",
+       "plats": "h",
+       "gjorda": 3,
+       "insl": 0
+      },
       {
        "datum": "2026-12-05",
        "mot": "Middlesbrough",
@@ -1185,21 +1794,55 @@
        "plats": "b",
        "gjorda": 0,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-06",
-       "mot": "Bolton",
-       "plats": "h",
-       "gjorda": 3,
-       "insl": 1
       }
      ]
     }
    },
    "lagnytt": {
     "hemma": {
-     "franvaro": [],
-     "sammanhang": [],
+     "franvaro": [
+      {
+       "nyckelspelare": true,
+       "orsak": "avstängning",
+       "spelare": "Sam Morsy",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada/osäker",
+       "spelare": "Tom Atcheson",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "rotation",
+       "spelare": "Matty Litherland",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Tränas för närvarande av interimtränaren Damien Johnson.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Oförutsägbara i sina prestationer med en mittenplacering efter 20 omgångar.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Laget är formsvagt och streckas över 60 procent.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
      "tranarbyte": {
       "lag": "Blackburn Rovers",
       "avgaende": "Tony Mowbray",
@@ -1210,8 +1853,65 @@
      }
     },
     "borta": {
-     "franvaro": [],
-     "sammanhang": [],
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "David Ozoh",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Charlie Taylor",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Craig Forsyth",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Sondre Langas",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "lång skadefrånvaro",
+       "spelare": "Patrick Agyemang",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Kommer från en seger mot Bristol City men har haft svårt på bortaplan.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Kämpar för överlevnad och vann med 3-0 mot Bristol City i veckan.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Är nästjumbo men har poäng i tre raka omgångar efter 3-0 mot Bristol och 1-1 mot Middlesbrough.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
      "tranarbyte": null
     }
    },
@@ -1226,77 +1926,77 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.3116,
-    "X": 0.2377,
-    "2": 0.4506
+    "1": 0.3312,
+    "X": 0.2398,
+    "2": 0.4291
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 36.0,
+    "1": 33.0,
     "X": 25.0,
-    "2": 39.0
+    "2": 42.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0484,
-    "X": -0.0123,
-    "2": 0.0606
+    "1": 0.0012,
+    "X": -0.0102,
+    "2": 0.0091
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3148,
-    "X": 0.2376,
-    "2": 0.4477
+    "1": 0.3719,
+    "X": 0.2452,
+    "2": 0.3829
    },
    "varde_tips": {
-    "1": -0.0452,
-    "X": -0.0124,
-    "2": 0.0577
+    "1": 0.0419,
+    "X": -0.0048,
+    "2": -0.0371
    },
    "odds": {
     "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.97,
-     "X": 3.89,
-     "2": 2.04
+     "1": 2.81,
+     "X": 3.87,
+     "2": 2.16
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 3.07,
-      "X": 3.87,
-      "2": 2.16
+      "1": 2.89,
+      "X": 3.82,
+      "2": 2.27
      },
      {
       "bolag": "svenskaspel",
-      "1": 3.25,
-      "X": 4.1,
-      "2": 2.07
+      "1": 3.0,
+      "X": 4.0,
+      "2": 2.23
      },
      {
       "bolag": "betsson",
-      "1": 2.95,
+      "1": 2.85,
       "X": 3.85,
-      "2": 2.15
+      "2": 2.22
      },
      {
       "bolag": "nordicbet",
-      "1": 2.96,
+      "1": 2.86,
       "X": 3.86,
-      "2": 2.17
+      "2": 2.22
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.96,
-      "X": 4.1,
-      "2": 2.14
+      "1": 2.9,
+      "X": 4.2,
+      "2": 2.3
      },
      {
       "bolag": "williamhill",
-      "1": 2.9,
-      "X": 3.75,
-      "2": 2.1
+      "1": 2.8,
+      "X": 3.7,
+      "2": 2.2
      },
      {
       "bolag": "coolbet",
@@ -1306,38 +2006,67 @@
      },
      {
       "bolag": "marathonbet",
-      "1": 2.97,
+      "1": 2.82,
       "X": 3.98,
-      "2": 2.05
+      "2": 2.13
      },
      {
       "bolag": "sport888",
-      "1": 2.9,
-      "X": 3.75,
-      "2": 2.1
+      "1": 2.8,
+      "X": 3.7,
+      "2": 2.2
      },
      {
       "bolag": "betano_uk",
-      "1": 2.55,
+      "1": 2.45,
       "X": 3.9,
-      "2": 1.93
+      "2": 2.0
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.9,
-      "X": 3.7,
-      "2": 1.91
+      "1": 2.68,
+      "X": 3.75,
+      "2": 2.08
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.96,
-      "X": 4.1,
-      "2": 2.14
+      "1": 2.9,
+      "X": 4.2,
+      "2": 2.3
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Southampton är favorit enligt oddsen. Eftersom svenska folket streckar 1 något högt jämfört med oddsen blir 2 ett intressant tecken med spelvärde.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1X",
+     "text": "Cardiff har bara en hemmaförlust hittills och anförs av målfarlige Jack Moylan. Southampton kommer från ett svagt resultat men är ett hot.",
+     "system": "1X",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "1",
+     "text": "Cardiff är starka på hemmaplan och har imponerat där på sista tiden. Southampton har det svårt på bortaplan och saknar dessutom skadade anfallaren Lewis Dobbin.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "X",
+     "text": "Cardiff har stark hemmaform medan Southampton kämpar med spelet på bortaplan. En underhållande match kan slutligen gynna hemmalaget mest, men ett oavgjort resultat är troligt.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1X",
+     "text": "Southampton har bara vunnit två av sina sju senaste matcher och har svagt bortafacit. Cardiff och krysset blir en okej lösning.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Southampton hålls som knappa favoriter till 43 %, vilket stämmer väl överens med strecken. Tipsarna lutar främst åt 1X.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -1355,14 +2084,14 @@
     "borta": {
      "plats": 7,
      "antal_lag": 24,
-     "spelade": 19,
+     "spelade": 20,
      "vunna": 10,
-     "oavgjorda": 5,
+     "oavgjorda": 6,
      "forlorade": 4,
-     "gjorda": 35,
-     "inslappta": 20,
-     "poang": 31,
-     "form": "LWDWLD"
+     "gjorda": 36,
+     "inslappta": 21,
+     "poang": 32,
+     "form": "DLWDWL"
     },
     "kalla": "BBC Sport"
    },
@@ -1372,6 +2101,13 @@
     "borta": "Southampton",
     "senaste": {
      "hemma": [
+      {
+       "datum": "2026-12-08",
+       "mot": "West Brom",
+       "plats": "b",
+       "gjorda": 1,
+       "insl": 1
+      },
       {
        "datum": "2026-12-05",
        "mot": "Lincoln",
@@ -1399,16 +2135,16 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Burnley",
-       "plats": "h",
-       "gjorda": 5,
-       "insl": 4
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-09",
+       "mot": "Burnley",
+       "plats": "h",
+       "gjorda": 1,
+       "insl": 1
+      },
       {
        "datum": "2026-12-05",
        "mot": "Wolves",
@@ -1436,18 +2172,80 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 0
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Preston",
-       "plats": "b",
-       "gjorda": 0,
-       "insl": 1
       }
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "Jumpers Knee",
+       "spelare": "C. Chambers",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Cardiff är sex poäng ovanför nedflyttningsstrecket och har tagit 19 poäng på 10 hemmamatcher.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Bara Preston har vunnit i Wales hittills och laget har ett hårt publiktryck i ryggen.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Imponerar på hemmaplan och tog nyligen en poäng borta mot WBA.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "muscle injury",
+       "spelare": "Lewis Dobbin",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "broken foot",
+       "spelare": "Flynn Downes",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Southampton ligger på sjunde plats i ligan och har endast vunnit två av tio bortamatcher under säsongen.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har haft svårt på bortaplan på sista tiden och kryssade senast mot Burnley.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har vunnit två av sina sju senaste matcher och har svagt bortafacit med endast två segrar på tio matcher.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -1459,40 +2257,40 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.2888,
-    "X": 0.2736,
-    "2": 0.4375
+    "1": 0.2908,
+    "X": 0.2729,
+    "2": 0.4363
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 35.0,
-    "X": 27.0,
-    "2": 38.0
+    "1": 33.0,
+    "X": 26.0,
+    "2": 41.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0612,
-    "X": 0.0036,
-    "2": 0.0575
+    "1": -0.0392,
+    "X": 0.0129,
+    "2": 0.0263
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.2924,
-    "X": 0.2724,
-    "2": 0.4351
+    "1": 0.2803,
+    "X": 0.2797,
+    "2": 0.44
    },
    "varde_tips": {
-    "1": -0.0576,
-    "X": 0.0024,
-    "2": 0.0551
+    "1": -0.0497,
+    "X": 0.0197,
+    "2": 0.03
    },
    "odds": {
-    "antal_bolag": 39,
+    "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 3.21,
-     "X": 3.38,
-     "2": 2.12
+     "1": 3.2,
+     "X": 3.4,
+     "2": 2.13
     },
     "bolag": [
      {
@@ -1505,7 +2303,7 @@
       "bolag": "svenskaspel",
       "1": 3.4,
       "X": 3.5,
-      "2": 2.23
+      "2": 2.2
      },
      {
       "bolag": "betsson",
@@ -1521,9 +2319,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 3.35,
+      "1": 3.3,
       "X": 3.6,
-      "2": 2.18
+      "2": 2.24
      },
      {
       "bolag": "williamhill",
@@ -1557,20 +2355,49 @@
      },
      {
       "bolag": "betclic_fr",
-      "1": 3.0,
-      "X": 3.2,
-      "2": 2.02
+      "1": 3.05,
+      "X": 3.25,
+      "2": 2.05
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 3.35,
+      "1": 3.3,
       "X": 3.6,
-      "2": 2.18
+      "2": 2.24
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Swansea är oddsfavorit, men streckas nästan i nivå med hemmaspelande Charlton. Det finns därmed spelvärde i 2.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "12",
+     "text": "Charlton är starka hemma på The Valley men svaga borta. Swansea har en enorm målskörd och vill studsa tillbaka efter förlusten mot Bolton.",
+     "system": "12",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "X",
+     "text": "Charlton har varit starka på hemmaplan men kommer från en förlust mot Wrexham. Swansea har spelat målsnåla matcher men har offensiva kvalitéer.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "2",
+     "text": "Charlton är starka på hemmaplan men har haft det tufft mot slutet. Swansea bedöms som för starka i anfallet och tippas ta sektionen.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "12",
+     "text": "Swansea har tappat fart och förlorat sju matcher trots topplaceringen. Charlton är starka på hemmaplan.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Swansea är knappa favoriter till 44 % och spelvärda då de är något understreckade. Tipsarna är oense men flera tror på tvåan.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -1606,6 +2433,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-08",
+       "mot": "Wrexham",
+       "plats": "b",
+       "gjorda": 0,
+       "insl": 2
+      },
+      {
        "datum": "2026-12-05",
        "mot": "Birmingham",
        "plats": "h",
@@ -1632,16 +2466,16 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Sheffield United",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-08",
+       "mot": "Bolton",
+       "plats": "h",
+       "gjorda": 1,
+       "insl": 2
+      },
       {
        "datum": "2026-12-05",
        "mot": "Bristol City",
@@ -1669,26 +2503,115 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Birmingham",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 2
       }
      ]
     }
    },
    "lagnytt": {
     "hemma": {
-     "franvaro": [],
-     "sammanhang": [],
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "knee injury",
+       "spelare": "Collins Sichenje",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "muscular problem",
+       "spelare": "Nathaniel Chalobah",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "fitness issue",
+       "spelare": "Will Mannion",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Inactive",
+       "spelare": "H. Knibbs",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Charlton har tre raka hemmasegrar men förlorade borta mot Wrexham senast.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Förlust mot Wrexham i senaste omgången men starka hemma.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
      "tranarbyte": null
     },
     "borta": {
-     "franvaro": [],
-     "sammanhang": [],
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "ankle injury",
+       "spelare": "Adam Idah",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "hamstring injury",
+       "spelare": "Moussa Yeo",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "muscle",
+       "spelare": "Goncalo Franco",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "knee",
+       "spelare": "Cameron Burgess",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Rest",
+       "spelare": "B. Manuel",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Swansea leds av nyförvärvet till tränare Freyr Alexandersson och jagar en Premier League-plats.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Involverade i målrika matcher på sistone.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
      "tranarbyte": {
       "lag": "Swansea City",
       "avgaende": "Vítor Matos",
@@ -1710,40 +2633,40 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.319,
-    "X": 0.2862,
-    "2": 0.3948
+    "1": 0.3224,
+    "X": 0.2856,
+    "2": 0.392
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 37.0,
+    "1": 35.0,
     "X": 28.0,
-    "2": 35.0
+    "2": 37.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.051,
-    "X": 0.0062,
-    "2": 0.0448
+    "1": -0.0276,
+    "X": 0.0056,
+    "2": 0.022
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3219,
-    "X": 0.2845,
-    "2": 0.3936
+    "1": 0.4075,
+    "X": 0.2493,
+    "2": 0.3433
    },
    "varde_tips": {
-    "1": -0.0481,
-    "X": 0.0045,
-    "2": 0.0436
+    "1": 0.0575,
+    "X": -0.0307,
+    "2": -0.0267
    },
    "odds": {
-    "antal_bolag": 39,
+    "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.89,
-     "X": 3.24,
-     "2": 2.34
+     "1": 2.88,
+     "X": 3.26,
+     "2": 2.37
     },
     "bolag": [
      {
@@ -1754,9 +2677,9 @@
      },
      {
       "bolag": "svenskaspel",
-      "1": 2.95,
+      "1": 3.0,
       "X": 3.45,
-      "2": 2.45
+      "2": 2.48
      },
      {
       "bolag": "betsson",
@@ -1772,9 +2695,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 3.0,
-      "X": 3.2,
-      "2": 2.42
+      "1": 3.05,
+      "X": 3.4,
+      "2": 2.54
      },
      {
       "bolag": "williamhill",
@@ -1802,39 +2725,61 @@
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.85,
-      "X": 3.1,
-      "2": 2.15
+      "1": 2.8,
+      "X": 3.15,
+      "2": 2.25
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 3.0,
-      "X": 3.2,
-      "2": 2.42
+      "1": 3.05,
+      "X": 3.4,
+      "2": 2.54
      },
      {
-      "bolag": "betfred_uk",
-      "1": 2.88,
-      "X": 3.2,
-      "2": 2.3
+      "bolag": "betfair_sb_uk",
+      "1": 3.0,
+      "X": 3.3,
+      "2": 2.4
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Match i obalans där Portsmouth är streckade som favoriter trots att oddsen håller Birmingham som knappa favoriter. 2 är här tecknet med bäst värde.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "X2",
+     "text": "Portsmouth har en lång skadelista med tio A-lagsspelare borta. Birmingham är tabellfemma och har August Priske i form anfallet.",
+     "system": "X2",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "1",
+     "text": "Portsmouth vann senast mot Preston och har visat fin hemmaform med fyra segrar på de senaste sex hemmamatcherna. Birmingham har problem med defensiven och har släppt in tre mål i sina tre senaste ligamatcher.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1",
+     "text": "Birmingham har släppt in nio mål på de tre senaste matcherna och har bara en seger på de fem sista. Portsmouth spikas till låg procent.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Birmingham är knappa favoriter till 39 % på oddsen, men svenska folket streckar Portsmouth som knappa knappa knappa knappa favoriter. Tipsarna går skilda vägar.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
-     "plats": 15,
+     "plats": 11,
      "antal_lag": 24,
-     "spelade": 19,
-     "vunna": 7,
+     "spelade": 20,
+     "vunna": 8,
      "oavgjorda": 5,
      "forlorade": 7,
-     "gjorda": 22,
+     "gjorda": 23,
      "inslappta": 22,
-     "poang": 26,
-     "form": "LLWDLW"
+     "poang": 29,
+     "form": "WLLWDL"
     },
     "borta": {
      "plats": 5,
@@ -1856,6 +2801,13 @@
     "borta": "Birmingham",
     "senaste": {
      "hemma": [
+      {
+       "datum": "2026-12-09",
+       "mot": "Preston",
+       "plats": "b",
+       "gjorda": 1,
+       "insl": 0
+      },
       {
        "datum": "2026-12-05",
        "mot": "West Brom",
@@ -1883,16 +2835,16 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Stoke",
-       "plats": "h",
-       "gjorda": 1,
-       "insl": 2
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-08",
+       "mot": "Watford",
+       "plats": "h",
+       "gjorda": 3,
+       "insl": 3
+      },
       {
        "datum": "2026-12-05",
        "mot": "Charlton",
@@ -1920,18 +2872,81 @@
        "plats": "b",
        "gjorda": 0,
        "insl": 1
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Swansea",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 1
       }
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": true,
+       "orsak": "skador",
+       "spelare": "10 A-lagsspelare",
+       "status": "borta",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Jumpers Knee",
+       "spelare": "C. Ogilvie",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Tränaren John Mousinho har en mycket lång skadelista.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "Red Card",
+       "spelare": "J. Beadle",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Inactive",
+       "spelare": "E. Laird",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Achilles Tendon Problems",
+       "spelare": "M. Leonard",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Tabellfemman som inte fått resultaten med sig på sistone men förlitar sig på August Priske.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har släppt in nio mål på de tre senaste matcherna och har en seger på de fem senaste.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -1943,52 +2958,52 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.5162,
-    "X": 0.2502,
-    "2": 0.2336
+    "1": 0.5195,
+    "X": 0.2501,
+    "2": 0.2303
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 57.0,
-    "X": 23.0,
-    "2": 20.0
+    "1": 60.0,
+    "X": 22.0,
+    "2": 18.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0538,
-    "X": 0.0202,
-    "2": 0.0336
+    "1": -0.0805,
+    "X": 0.0301,
+    "2": 0.0503
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.514,
-    "X": 0.2496,
-    "2": 0.2364
+    "1": 0.6044,
+    "X": 0.2045,
+    "2": 0.1911
    },
    "varde_tips": {
-    "1": -0.056,
-    "X": 0.0196,
-    "2": 0.0364
+    "1": 0.0044,
+    "X": -0.0155,
+    "2": 0.0111
    },
    "odds": {
     "antal_bolag": 38,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.8,
-     "X": 3.7,
-     "2": 3.95
+     "1": 1.79,
+     "X": 3.71,
+     "2": 4.01
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.83,
-      "X": 3.75,
-      "2": 4.18
+      "1": 1.81,
+      "X": 3.78,
+      "2": 4.26
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.9,
-      "X": 3.8,
+      "1": 1.88,
+      "X": 3.85,
       "2": 4.1
      },
      {
@@ -2005,15 +3020,15 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.85,
+      "1": 1.86,
       "X": 4.0,
       "2": 4.5
      },
      {
       "bolag": "williamhill",
-      "1": 1.75,
-      "X": 3.6,
-      "2": 3.9
+      "1": 1.73,
+      "X": 3.5,
+      "2": 4.0
      },
      {
       "bolag": "marathonbet",
@@ -2023,38 +3038,60 @@
      },
      {
       "bolag": "sport888",
-      "1": 1.83,
-      "X": 3.6,
-      "2": 3.9
+      "1": 1.8,
+      "X": 3.5,
+      "2": 4.0
      },
      {
       "bolag": "betano_uk",
-      "1": 1.75,
+      "1": 1.73,
       "X": 3.6,
-      "2": 3.5
+      "2": 3.6
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.72,
-      "X": 3.53,
-      "2": 3.63
+      "1": 1.73,
+      "X": 3.58,
+      "2": 3.83
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.85,
+      "1": 1.86,
       "X": 4.0,
       "2": 4.5
      },
      {
       "bolag": "betfred_uk",
-      "1": 1.8,
+      "1": 1.73,
       "X": 3.6,
-      "2": 3.75
+      "2": 4.0
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Sheffield U är favorit, men streckas något högre än den statistiska chansen. Värdet ligger därför främst i att gardera upp med X och 2.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1",
+     "text": "Sheffield United är starka på Bramall Lane under Chris Wilder. Burnley saknar avstängde mittbacken Japhet Tanganga.",
+     "system": "1X",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "1",
+     "text": "Sheffield United har gjort sin hemmaarena till en veritabell fästning och är obegrade i sina senaste fem ligamatcher. Burnley har det svårt defensivt på bortaplan.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1",
+     "text": "Sheffield United har fyra raka kryss men har stött på tufft motstånd utan att förlora. De har större stabilitet än Burnley.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Sheffield United är klara favoriter till 52 %, men överstreckas av svenska folket till 60 %. Samtliga tipsare tror på ettan.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -2072,14 +3109,14 @@
     "borta": {
      "plats": 22,
      "antal_lag": 24,
-     "spelade": 19,
+     "spelade": 20,
      "vunna": 2,
-     "oavgjorda": 9,
+     "oavgjorda": 10,
      "forlorade": 8,
-     "gjorda": 26,
-     "inslappta": 36,
-     "poang": 15,
-     "form": "DWLDLD"
+     "gjorda": 27,
+     "inslappta": 37,
+     "poang": 16,
+     "form": "DDWLDL"
     },
     "kalla": "BBC Sport"
    },
@@ -2089,6 +3126,13 @@
     "borta": "Burnley",
     "senaste": {
      "hemma": [
+      {
+       "datum": "2026-12-08",
+       "mot": "Millwall",
+       "plats": "b",
+       "gjorda": 2,
+       "insl": 2
+      },
       {
        "datum": "2026-12-04",
        "mot": "West Ham",
@@ -2116,16 +3160,16 @@
        "plats": "h",
        "gjorda": 4,
        "insl": 0
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Charlton",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 2
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-09",
+       "mot": "Southampton",
+       "plats": "b",
+       "gjorda": 1,
+       "insl": 1
+      },
       {
        "datum": "2026-12-06",
        "mot": "Preston",
@@ -2153,18 +3197,97 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Cardiff",
-       "plats": "b",
-       "gjorda": 4,
-       "insl": 5
       }
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Doherty",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "One",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Seriki",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Rothwell",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Starka på hemmaplan under Chris Wilder med två raka kryss mot topplag.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har fyra raka kryss men har stött på tufft motstånd utan att förlora.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": true,
+       "orsak": "avstängning",
+       "spelare": "Japhet Tanganga",
+       "status": "borta",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "knock",
+       "spelare": "Kyle Walker",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "knock",
+       "spelare": "Andreas Houtondji",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Krigade till sig en poäng i sista sekund i onsdags.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -2176,40 +3299,40 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.6677,
-    "X": 0.1934,
-    "2": 0.1389
+    "1": 0.667,
+    "X": 0.1947,
+    "2": 0.1383
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 65.0,
-    "X": 19.0,
-    "2": 16.0
+    "1": 69.0,
+    "X": 17.0,
+    "2": 14.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": 0.0177,
-    "X": 0.0034,
-    "2": -0.0211
+    "1": -0.023,
+    "X": 0.0247,
+    "2": -0.0017
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.662,
-    "X": 0.195,
-    "2": 0.1431
+    "1": 0.6592,
+    "X": 0.2083,
+    "2": 0.1325
    },
    "varde_tips": {
-    "1": 0.012,
-    "X": 0.005,
-    "2": -0.0169
+    "1": -0.0308,
+    "X": 0.0383,
+    "2": -0.0075
    },
    "odds": {
-    "antal_bolag": 38,
+    "antal_bolag": 39,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.39,
-     "X": 4.78,
-     "2": 6.66
+     "1": 1.4,
+     "X": 4.77,
+     "2": 6.72
     },
     "bolag": [
      {
@@ -2222,7 +3345,7 @@
       "bolag": "svenskaspel",
       "1": 1.45,
       "X": 4.9,
-      "2": 7.0
+      "2": 7.5
      },
      {
       "bolag": "betsson",
@@ -2238,7 +3361,7 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.44,
+      "1": 1.45,
       "X": 5.1,
       "2": 7.2
      },
@@ -2268,30 +3391,52 @@
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.34,
-      "X": 4.45,
-      "2": 5.9
+      "1": 1.36,
+      "X": 4.5,
+      "2": 6.1
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.44,
+      "1": 1.45,
       "X": 5.1,
       "2": 7.2
      },
      {
-      "bolag": "betfred_uk",
-      "1": 1.36,
-      "X": 4.6,
-      "2": 7.0
+      "bolag": "betfair_sb_uk",
+      "1": 1.4,
+      "X": 5.0,
+      "2": 7.5
      }
     ]
    },
-   "tips": [],
-   "kommentar": "West Ham är stor favorit och streckas nästan exakt i enlighet med oddsen. En stabil favorit att utgå från.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1",
+     "text": "West Ham saknar Jarrod Bowen men har Mavropanos i toppslag. Bristol City läcker in mål och har svårt defensivt.",
+     "system": "1",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "X",
+     "text": "Neither side arrives in particularly convincing form and both will be eager to find momentum. We expect a closely contested encounter to end in a low-scoring draw.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1X",
+     "text": "West Ham har bara en vinst på de nio senaste omgångarna och överskattas av svenska folket. Krysset måste med.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "West Ham är stora favoriter till 67 % och streckas i princip likadant. Tipsarna varnar dock för svag form och lyfter krysset.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
-     "plats": 12,
+     "plats": 13,
      "antal_lag": 24,
      "spelade": 20,
      "vunna": 7,
@@ -2303,16 +3448,16 @@
      "form": "LDWLDL"
     },
     "borta": {
-     "plats": 19,
+     "plats": 20,
      "antal_lag": 24,
-     "spelade": 19,
+     "spelade": 20,
      "vunna": 5,
      "oavgjorda": 4,
-     "forlorade": 10,
+     "forlorade": 11,
      "gjorda": 19,
-     "inslappta": 32,
+     "inslappta": 35,
      "poang": 19,
-     "form": "LLDLLL"
+     "form": "LLLDLL"
     },
     "kalla": "BBC Sport"
    },
@@ -2322,6 +3467,13 @@
     "borta": "Bristol City",
     "senaste": {
      "hemma": [
+      {
+       "datum": "2026-12-08",
+       "mot": "Middlesbrough",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 2
+      },
       {
        "datum": "2026-12-04",
        "mot": "Sheffield United",
@@ -2349,16 +3501,16 @@
        "plats": "h",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Blackburn",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 2
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-09",
+       "mot": "Derby",
+       "plats": "b",
+       "gjorda": 0,
+       "insl": 3
+      },
       {
        "datum": "2026-12-05",
        "mot": "Swansea",
@@ -2386,18 +3538,90 @@
        "plats": "b",
        "gjorda": 0,
        "insl": 2
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Norwich",
-       "plats": "h",
-       "gjorda": 0,
-       "insl": 5
       }
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": true,
+       "orsak": "injury",
+       "spelare": "Jarrod Bowen",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Edson Alvarez",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Kyle Walker-Peters",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "West Ham are struggling for consistency under new manager Scott Parker.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har ambitionen att ta sig tillbaka till Premier League och har seriens vassaste trupp.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har en vinst på de nio senaste omgångarna men blir ändå hårt streckade.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Luke McNally",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Bristol City are adjusting to life under interim manager Louis Carey after parting company with Michael Skubala.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Formlöst lag som läcker in mål och har problem med backlinjen.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": {
+      "lag": "Bristol City",
+      "avgaende": "Michael Skubala",
+      "satt": "Sacked",
+      "ledigt": "10 December 2026",
+      "tilltradande": "",
+      "tilltradde": ""
+     }
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -2409,40 +3633,40 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.6387,
-    "X": 0.2098,
-    "2": 0.1515
+    "1": 0.6411,
+    "X": 0.2089,
+    "2": 0.15
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 67.0,
-    "X": 17.0,
-    "2": 16.0
+    "1": 72.0,
+    "X": 15.0,
+    "2": 13.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0313,
-    "X": 0.0398,
-    "2": -0.0085
+    "1": -0.0789,
+    "X": 0.0589,
+    "2": 0.02
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.6336,
-    "X": 0.2108,
-    "2": 0.1556
+    "1": 0.7263,
+    "X": 0.1579,
+    "2": 0.1158
    },
    "varde_tips": {
-    "1": -0.0364,
-    "X": 0.0408,
-    "2": -0.0044
+    "1": 0.0063,
+    "X": 0.0079,
+    "2": -0.0142
    },
    "odds": {
     "antal_bolag": 41,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 1.46,
-     "X": 4.4,
-     "2": 6.07
+     "X": 4.44,
+     "2": 6.16
     },
     "bolag": [
      {
@@ -2453,8 +3677,8 @@
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.54,
-      "X": 4.5,
+      "1": 1.52,
+      "X": 4.6,
       "2": 6.4
      },
      {
@@ -2471,8 +3695,8 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.46,
-      "X": 4.7,
+      "1": 1.49,
+      "X": 4.8,
       "2": 7.0
      },
      {
@@ -2508,19 +3732,48 @@
      {
       "bolag": "betclic_fr",
       "1": 1.41,
-      "X": 4.1,
-      "2": 5.4
+      "X": 4.15,
+      "2": 5.75
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.46,
-      "X": 4.7,
+      "1": 1.49,
+      "X": 4.8,
       "2": 7.0
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Wolverhampton är klar favorit. Svenska folket streckar 1 något högt, vilket gör krysset till ett intressant tecken med spelvärde.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1",
+     "text": "Wolverhampton storsatsar och har en fantastisk mentalitet. Millwall tappade en 2-0-ledning senast men vill revanschera sig.",
+     "system": "12",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "footballpredictions.com",
+     "tecken": "1",
+     "text": "Wolves har hittat toppform och toppar ligan med fyra segrar på de senaste fem matcherna. Millwall har det svårt på bortaplan och har förlorat fyra av sina senaste fem bortamatcher.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "sportsmole.co.uk",
+     "tecken": "1",
+     "text": "Tabellledaren Wolves har en stark svit utan förluster och är urstarka hemma på Molineux. Millwall har ryckt upp sig något på sistone men pressen kvarstår på tränaren Alex Neil.",
+     "system": null,
+     "system_rader": null
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1",
+     "text": "Wolverhampton är i bäst form i Championship med sju vinster på de nio senaste matcherna. Ett befogat storfavoritskap.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Wolverhampton är klara favoriter till 64 %, men överstreckas kraftigt till 72 %. Alla tipsare är dock eniga om ettan.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -2556,6 +3809,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-08",
+       "mot": "QPR",
+       "plats": "b",
+       "gjorda": 1,
+       "insl": 0
+      },
+      {
        "datum": "2026-12-05",
        "mot": "Southampton",
        "plats": "h",
@@ -2582,16 +3842,16 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 1
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "Wrexham",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-08",
+       "mot": "Sheffield United",
+       "plats": "h",
+       "gjorda": 2,
+       "insl": 2
+      },
       {
        "datum": "2026-12-05",
        "mot": "Watford",
@@ -2619,18 +3879,93 @@
        "plats": "h",
        "gjorda": 0,
        "insl": 1
-      },
-      {
-       "datum": "2026-11-07",
-       "mot": "West Brom",
-       "plats": "b",
-       "gjorda": 0,
-       "insl": 3
       }
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "knee injury",
+       "spelare": "Raul Jimenez",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "hamstring issue",
+       "spelare": "Jordan James",
+       "status": "osaker",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Topplag i Championship som jagar ännu en seger för att förlänga sin fina form.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Storsatsar på direktuppflyttning och besegrade QPR senast efter mål av Ladislav Krejci.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Ledande lag i ligan som har gjort Molineux till en fortress.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Serien bästa lag för tillfället med raden 7-2-0 på de nio senaste.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "injury",
+       "spelare": "Daniel Kelly",
+       "status": "borta",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Jumpers Knee",
+       "spelare": "M. Luongo",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "sammanhang": [
+      {
+       "text": "Har rört sig bort från nedflyttningsstrecket efter en lite bättre period.",
+       "kalla": "sportsmole.co.uk",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Tappade en 2-0-ledning till oavgjort i tisdags.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Svaga bortastatistik med fyra förluster på de senaste fem bortamatcherna.",
+       "kalla": "footballpredictions.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -2642,47 +3977,47 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.4856,
-    "X": 0.2577,
-    "2": 0.2567
+    "1": 0.4851,
+    "X": 0.2574,
+    "2": 0.2575
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 48.0,
+    "1": 50.0,
     "X": 28.0,
-    "2": 24.0
+    "2": 22.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": 0.0056,
-    "X": -0.0223,
-    "2": 0.0167
+    "1": -0.0149,
+    "X": -0.0226,
+    "2": 0.0375
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4842,
-    "X": 0.2569,
-    "2": 0.2589
+    "1": 0.4664,
+    "X": 0.2651,
+    "2": 0.2685
    },
    "varde_tips": {
-    "1": 0.0042,
-    "X": -0.0231,
-    "2": 0.0189
+    "1": -0.0336,
+    "X": -0.0149,
+    "2": 0.0485
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.91,
-     "X": 3.59,
-     "2": 3.6
+     "1": 1.92,
+     "X": 3.61,
+     "2": 3.59
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.93,
-      "X": 3.74,
-      "2": 3.73
+      "X": 3.76,
+      "2": 3.72
      },
      {
       "bolag": "svenskaspel",
@@ -2704,9 +4039,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.93,
+      "1": 2.0,
       "X": 3.75,
-      "2": 3.85
+      "2": 3.9
      },
      {
       "bolag": "williamhill",
@@ -2740,9 +4075,9 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.93,
+      "1": 2.0,
       "X": 3.75,
-      "2": 3.85
+      "2": 3.9
      },
      {
       "bolag": "betfair_sb_uk",
@@ -2752,8 +4087,23 @@
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Milton Keynes Dons är knapp favorit. Streckfördelningen ligger nära oddsen, vilket gör att matchen bör garderas om möjligt.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "X2",
+     "text": "MK Dons har tre raka kryss bakom sig. Cambridge har två raka vinster och stark form på bortaplan.",
+     "system": "X2",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "X2",
+     "text": "Milton har bara vunnit 5 av 17 matcher och streckas för högt på hemmaplan. Cambridge är formstarkare och ligger högre upp i tabellen.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Milton Keynes Dons är knappa favoriter till 49 %, medan gästande Cambridge är lite värdefulla på tvåan. Tipsarna gillar X2.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -2863,7 +4213,40 @@
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [],
+     "sammanhang": [
+      {
+       "text": "Har tre raka kryss och mållöst senast hemma mot ett svagare lag.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Har totalt sett bara vunnit 5 av 17 matcher.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [],
+     "sammanhang": [
+      {
+       "text": "Tränas av Neil Harris och har två raka vinster samt endast en bortaförlust på hela säsongen.",
+       "kalla": "bettingstugan.se",
+       "tid": "2026-12-10T18:01:28Z"
+      },
+      {
+       "text": "Både formstarkare och högre upp i tabellen än motståndaren.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   },
@@ -2875,39 +4258,39 @@
    "land": "England",
    "avspark": "2026-12-12T15:00:00Z",
    "chans": {
-    "1": 0.3896,
-    "X": 0.266,
-    "2": 0.3444
+    "1": 0.3892,
+    "X": 0.2654,
+    "2": 0.3454
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 40.0,
-    "X": 30.0,
+    "1": 39.0,
+    "X": 31.0,
     "2": 30.0
    },
-   "streck_tid": "2026-12-09T18:01:15Z",
+   "streck_tid": "2026-12-10T18:00:34Z",
    "varde": {
-    "1": -0.0104,
-    "X": -0.034,
-    "2": 0.0444
+    "1": -0.0008,
+    "X": -0.0446,
+    "2": 0.0454
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3908,
-    "X": 0.2648,
-    "2": 0.3445
+    "1": 0.3996,
+    "X": 0.2705,
+    "2": 0.33
    },
    "varde_tips": {
-    "1": -0.0092,
-    "X": -0.0352,
-    "2": 0.0445
+    "1": 0.0096,
+    "X": -0.0395,
+    "2": 0.03
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 2.38,
-     "X": 3.48,
+     "X": 3.49,
      "2": 2.68
     },
     "bolag": [
@@ -2937,9 +4320,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.42,
-      "X": 3.6,
-      "2": 2.92
+      "1": 2.48,
+      "X": 3.65,
+      "2": 2.84
      },
      {
       "bolag": "williamhill",
@@ -2973,9 +4356,9 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.42,
-      "X": 3.6,
-      "2": 2.92
+      "1": 2.48,
+      "X": 3.65,
+      "2": 2.84
      },
      {
       "bolag": "betfair_sb_uk",
@@ -2985,8 +4368,23 @@
      }
     ]
    },
-   "tips": [],
-   "kommentar": "Notts County är knappa favoriter. Eftersom 2 är understreckad jämfört med oddsen finns här ett visst spelvärde för den som söker skräll.",
+   "tips": [
+    {
+     "kalla": "bettingstugan.se",
+     "tecken": "1X2",
+     "text": "Båda lagen kommer från två raka kryss och har variat i sina prestationer. Ett fullspäckat spelschema med cuper gör matchen helt oviss.",
+     "system": "1X2",
+     "system_rader": 2304
+    },
+    {
+     "kalla": "tipsmedoss.com",
+     "tecken": "1X",
+     "text": "Plymouth är jätteformsvaga med fem raka matcher utan vinst. Notts County är starka på hemmaplan och förlorar sällan.",
+     "system": null,
+     "system_rader": null
+    }
+   ],
+   "kommentar": "Notts County är knappa favoriter till 39 % i en öppen match. Plymouth är något understreckade, medan tipsarna tvekar mellan ettan och garderingar.",
    "lagkoll": null,
    "tabell": {
     "hemma": {
@@ -3096,7 +4494,24 @@
      ]
     }
    },
-   "lagnytt": null,
+   "lagnytt": {
+    "hemma": {
+     "franvaro": [],
+     "sammanhang": [],
+     "tranarbyte": null
+    },
+    "borta": {
+     "franvaro": [],
+     "sammanhang": [
+      {
+       "text": "Jätteformsvaga med poängtapp i fem raka omgångar och nollade i tre av dem.",
+       "kalla": "tipsmedoss.com",
+       "tid": "2026-12-10T18:01:28Z"
+      }
+     ],
+     "tranarbyte": null
+    }
+   },
    "resultat": null,
    "mal": null
   }
@@ -3715,256 +5130,256 @@
    "totalt": [
     {
      "lag": "Wolves",
-     "s": 19,
-     "v": 11,
-     "o": 5,
-     "f": 3,
-     "gm": 35,
-     "im": 20,
-     "p": 38
-    },
-    {
-     "lag": "West Brom",
-     "s": 19,
-     "v": 11,
-     "o": 5,
-     "f": 3,
-     "gm": 31,
-     "im": 18,
-     "p": 38
-    },
-    {
-     "lag": "Stoke",
-     "s": 19,
+     "s": 20,
      "v": 12,
-     "o": 2,
-     "f": 5,
-     "gm": 28,
+     "o": 5,
+     "f": 3,
+     "gm": 36,
      "im": 20,
-     "p": 38
+     "p": 41
     },
     {
      "lag": "Middlesbrough",
-     "s": 19,
-     "v": 10,
+     "s": 20,
+     "v": 11,
      "o": 6,
      "f": 3,
-     "gm": 35,
+     "gm": 37,
      "im": 23,
-     "p": 36
+     "p": 39
     },
     {
-     "lag": "Swansea",
-     "s": 19,
-     "v": 10,
-     "o": 3,
-     "f": 6,
+     "lag": "West Brom",
+     "s": 20,
+     "v": 11,
+     "o": 6,
+     "f": 3,
      "gm": 32,
+     "im": 19,
+     "p": 39
+    },
+    {
+     "lag": "Stoke",
+     "s": 20,
+     "v": 12,
+     "o": 2,
+     "f": 6,
+     "gm": 28,
+     "im": 22,
+     "p": 38
+    },
+    {
+     "lag": "Birmingham",
+     "s": 20,
+     "v": 9,
+     "o": 6,
+     "f": 5,
+     "gm": 36,
      "im": 24,
      "p": 33
     },
     {
-     "lag": "Birmingham",
-     "s": 19,
-     "v": 9,
-     "o": 5,
-     "f": 5,
+     "lag": "Swansea",
+     "s": 20,
+     "v": 10,
+     "o": 3,
+     "f": 7,
      "gm": 33,
-     "im": 21,
-     "p": 32
+     "im": 26,
+     "p": 33
     },
     {
      "lag": "Southampton",
-     "s": 19,
+     "s": 20,
      "v": 10,
-     "o": 5,
+     "o": 6,
      "f": 4,
-     "gm": 35,
-     "im": 20,
-     "p": 31,
+     "gm": 36,
+     "im": 21,
+     "p": 32,
      "avdrag": 4
     },
     {
-     "lag": "QPR",
-     "s": 19,
+     "lag": "Sheffield United",
+     "s": 20,
      "v": 7,
      "o": 8,
-     "f": 4,
+     "f": 5,
+     "gm": 30,
+     "im": 24,
+     "p": 29
+    },
+    {
+     "lag": "QPR",
+     "s": 20,
+     "v": 7,
+     "o": 8,
+     "f": 5,
      "gm": 27,
-     "im": 21,
+     "im": 22,
+     "p": 29
+    },
+    {
+     "lag": "Wrexham",
+     "s": 20,
+     "v": 7,
+     "o": 8,
+     "f": 5,
+     "gm": 24,
+     "im": 22,
+     "p": 29
+    },
+    {
+     "lag": "Portsmouth",
+     "s": 20,
+     "v": 8,
+     "o": 5,
+     "f": 7,
+     "gm": 23,
+     "im": 22,
+     "p": 29
+    },
+    {
+     "lag": "Blackburn",
+     "s": 20,
+     "v": 8,
+     "o": 5,
+     "f": 7,
+     "gm": 29,
+     "im": 30,
      "p": 29
     },
     {
      "lag": "West Ham",
-     "s": 19,
+     "s": 20,
      "v": 7,
      "o": 7,
-     "f": 5,
+     "f": 6,
      "gm": 40,
-     "im": 26,
-     "p": 28
-    },
-    {
-     "lag": "Sheffield United",
-     "s": 19,
-     "v": 7,
-     "o": 7,
-     "f": 5,
-     "gm": 28,
-     "im": 22,
-     "p": 28
-    },
-    {
-     "lag": "Blackburn",
-     "s": 19,
-     "v": 8,
-     "o": 4,
-     "f": 7,
-     "gm": 27,
      "im": 28,
      "p": 28
     },
     {
      "lag": "Norwich",
-     "s": 19,
+     "s": 20,
      "v": 8,
-     "o": 3,
+     "o": 4,
      "f": 8,
-     "gm": 37,
-     "im": 28,
-     "p": 27
-    },
-    {
-     "lag": "Portsmouth",
-     "s": 19,
-     "v": 7,
-     "o": 5,
-     "f": 7,
-     "gm": 22,
-     "im": 22,
-     "p": 26
-    },
-    {
-     "lag": "Wrexham",
-     "s": 19,
-     "v": 6,
-     "o": 8,
-     "f": 5,
-     "gm": 22,
-     "im": 22,
-     "p": 26
+     "gm": 39,
+     "im": 30,
+     "p": 28
     },
     {
      "lag": "Bolton",
-     "s": 19,
-     "v": 7,
+     "s": 20,
+     "v": 8,
      "o": 3,
      "f": 9,
-     "gm": 29,
-     "im": 36,
-     "p": 24
+     "gm": 31,
+     "im": 37,
+     "p": 27
     },
     {
      "lag": "Charlton",
-     "s": 19,
+     "s": 20,
      "v": 6,
      "o": 5,
-     "f": 8,
+     "f": 9,
      "gm": 20,
-     "im": 27,
+     "im": 29,
      "p": 23
     },
     {
      "lag": "Millwall",
-     "s": 19,
+     "s": 20,
      "v": 6,
-     "o": 3,
+     "o": 4,
      "f": 10,
-     "gm": 26,
-     "im": 32,
-     "p": 21
+     "gm": 28,
+     "im": 34,
+     "p": 22
     },
     {
      "lag": "Cardiff",
-     "s": 19,
+     "s": 20,
      "v": 5,
-     "o": 6,
+     "o": 7,
      "f": 8,
-     "gm": 31,
-     "im": 38,
-     "p": 21
+     "gm": 32,
+     "im": 39,
+     "p": 22
+    },
+    {
+     "lag": "Lincoln",
+     "s": 20,
+     "v": 5,
+     "o": 4,
+     "f": 11,
+     "gm": 19,
+     "im": 34,
+     "p": 19
     },
     {
      "lag": "Bristol City",
-     "s": 19,
+     "s": 20,
      "v": 5,
      "o": 4,
-     "f": 10,
+     "f": 11,
      "gm": 19,
-     "im": 32,
+     "im": 35,
      "p": 19
     },
     {
      "lag": "Watford",
-     "s": 19,
+     "s": 20,
      "v": 4,
-     "o": 4,
-     "f": 11,
-     "gm": 14,
-     "im": 30,
-     "p": 16
-    },
-    {
-     "lag": "Lincoln",
-     "s": 19,
-     "v": 4,
-     "o": 4,
+     "o": 5,
      "f": 11,
      "gm": 17,
-     "im": 34,
-     "p": 16
+     "im": 33,
+     "p": 17
     },
     {
      "lag": "Burnley",
-     "s": 19,
+     "s": 20,
      "v": 2,
-     "o": 9,
+     "o": 10,
      "f": 8,
-     "gm": 26,
+     "gm": 27,
+     "im": 37,
+     "p": 16
+    },
+    {
+     "lag": "Derby",
+     "s": 20,
+     "v": 3,
+     "o": 6,
+     "f": 11,
+     "gm": 18,
      "im": 36,
      "p": 15
     },
     {
      "lag": "Preston",
-     "s": 19,
+     "s": 20,
      "v": 3,
      "o": 5,
-     "f": 11,
+     "f": 12,
      "gm": 20,
-     "im": 33,
+     "im": 34,
      "p": 14
-    },
-    {
-     "lag": "Derby",
-     "s": 19,
-     "v": 2,
-     "o": 6,
-     "f": 11,
-     "gm": 15,
-     "im": 36,
-     "p": 12
     }
    ],
    "hemma": [
     {
      "lag": "Southampton",
-     "s": 9,
+     "s": 10,
      "v": 8,
-     "o": 1,
+     "o": 2,
      "f": 0,
-     "gm": 24,
-     "im": 5,
-     "p": 25
+     "gm": 25,
+     "im": 6,
+     "p": 26
     },
     {
      "lag": "Middlesbrough",
@@ -3997,6 +5412,16 @@
      "p": 22
     },
     {
+     "lag": "West Brom",
+     "s": 10,
+     "v": 5,
+     "o": 4,
+     "f": 1,
+     "gm": 15,
+     "im": 8,
+     "p": 19
+    },
+    {
      "lag": "Cardiff",
      "s": 10,
      "v": 5,
@@ -4007,33 +5432,33 @@
      "p": 19
     },
     {
-     "lag": "Swansea",
-     "s": 9,
-     "v": 5,
-     "o": 3,
-     "f": 1,
-     "gm": 16,
-     "im": 5,
-     "p": 18
+     "lag": "Blackburn",
+     "s": 10,
+     "v": 6,
+     "o": 1,
+     "f": 3,
+     "gm": 17,
+     "im": 12,
+     "p": 19
     },
     {
-     "lag": "West Brom",
-     "s": 9,
+     "lag": "Swansea",
+     "s": 10,
      "v": 5,
      "o": 3,
-     "f": 1,
-     "gm": 14,
+     "f": 2,
+     "gm": 17,
      "im": 7,
      "p": 18
     },
     {
-     "lag": "Blackburn",
-     "s": 9,
-     "v": 6,
-     "o": 0,
-     "f": 3,
-     "gm": 15,
-     "im": 10,
+     "lag": "Wrexham",
+     "s": 10,
+     "v": 5,
+     "o": 3,
+     "f": 2,
+     "gm": 16,
+     "im": 9,
      "p": 18
     },
     {
@@ -4048,22 +5473,22 @@
     },
     {
      "lag": "Birmingham",
-     "s": 9,
+     "s": 10,
      "v": 4,
-     "o": 4,
+     "o": 5,
      "f": 1,
-     "gm": 21,
-     "im": 12,
-     "p": 16
+     "gm": 24,
+     "im": 15,
+     "p": 17
     },
     {
      "lag": "QPR",
-     "s": 9,
+     "s": 10,
      "v": 4,
      "o": 4,
-     "f": 1,
+     "f": 2,
      "gm": 17,
-     "im": 8,
+     "im": 9,
      "p": 16
     },
     {
@@ -4087,23 +5512,13 @@
      "p": 16
     },
     {
-     "lag": "Wrexham",
-     "s": 9,
-     "v": 4,
-     "o": 3,
-     "f": 2,
-     "gm": 14,
-     "im": 9,
-     "p": 15
-    },
-    {
      "lag": "West Ham",
-     "s": 9,
+     "s": 10,
      "v": 4,
      "o": 2,
-     "f": 3,
+     "f": 4,
      "gm": 20,
-     "im": 12,
+     "im": 14,
      "p": 14
     },
     {
@@ -4128,13 +5543,13 @@
     },
     {
      "lag": "Millwall",
-     "s": 9,
+     "s": 10,
      "v": 3,
-     "o": 2,
+     "o": 3,
      "f": 4,
-     "gm": 15,
-     "im": 11,
-     "p": 11
+     "gm": 17,
+     "im": 13,
+     "p": 12
     },
     {
      "lag": "Bolton",
@@ -4147,13 +5562,33 @@
      "p": 10
     },
     {
+     "lag": "Derby",
+     "s": 10,
+     "v": 2,
+     "o": 3,
+     "f": 5,
+     "gm": 10,
+     "im": 15,
+     "p": 9
+    },
+    {
+     "lag": "Lincoln",
+     "s": 10,
+     "v": 2,
+     "o": 3,
+     "f": 5,
+     "gm": 10,
+     "im": 17,
+     "p": 9
+    },
+    {
      "lag": "Preston",
-     "s": 9,
+     "s": 10,
      "v": 2,
      "o": 2,
-     "f": 5,
+     "f": 6,
      "gm": 9,
-     "im": 14,
+     "im": 15,
      "p": 8
     },
     {
@@ -4175,26 +5610,6 @@
      "gm": 7,
      "im": 18,
      "p": 7
-    },
-    {
-     "lag": "Derby",
-     "s": 9,
-     "v": 1,
-     "o": 3,
-     "f": 5,
-     "gm": 7,
-     "im": 15,
-     "p": 6
-    },
-    {
-     "lag": "Lincoln",
-     "s": 9,
-     "v": 1,
-     "o": 3,
-     "f": 5,
-     "gm": 8,
-     "im": 17,
-     "p": 6
     }
    ],
    "borta": [
@@ -4209,6 +5624,26 @@
      "p": 20
     },
     {
+     "lag": "Wolves",
+     "s": 10,
+     "v": 5,
+     "o": 3,
+     "f": 2,
+     "gm": 14,
+     "im": 11,
+     "p": 18
+    },
+    {
+     "lag": "Bolton",
+     "s": 10,
+     "v": 5,
+     "o": 2,
+     "f": 3,
+     "gm": 17,
+     "im": 17,
+     "p": 17
+    },
+    {
      "lag": "Birmingham",
      "s": 10,
      "v": 5,
@@ -4220,22 +5655,22 @@
     },
     {
      "lag": "Stoke",
-     "s": 9,
+     "s": 10,
      "v": 5,
      "o": 1,
-     "f": 3,
+     "f": 4,
      "gm": 12,
-     "im": 13,
+     "im": 15,
      "p": 16
     },
     {
-     "lag": "Wolves",
-     "s": 9,
+     "lag": "Middlesbrough",
+     "s": 10,
      "v": 4,
      "o": 3,
-     "f": 2,
-     "gm": 13,
-     "im": 11,
+     "f": 3,
+     "gm": 15,
+     "im": 12,
      "p": 15
     },
     {
@@ -4249,6 +5684,16 @@
      "p": 15
     },
     {
+     "lag": "Norwich",
+     "s": 10,
+     "v": 4,
+     "o": 2,
+     "f": 4,
+     "gm": 22,
+     "im": 15,
+     "p": 14
+    },
+    {
      "lag": "West Ham",
      "s": 10,
      "v": 3,
@@ -4259,23 +5704,23 @@
      "p": 14
     },
     {
-     "lag": "Bolton",
-     "s": 9,
-     "v": 4,
-     "o": 2,
+     "lag": "Portsmouth",
+     "s": 10,
+     "v": 3,
+     "o": 4,
      "f": 3,
-     "gm": 15,
-     "im": 16,
-     "p": 14
+     "gm": 8,
+     "im": 7,
+     "p": 13
     },
     {
-     "lag": "Norwich",
-     "s": 9,
-     "v": 4,
-     "o": 1,
-     "f": 4,
-     "gm": 20,
-     "im": 13,
+     "lag": "Sheffield United",
+     "s": 10,
+     "v": 3,
+     "o": 4,
+     "f": 3,
+     "gm": 15,
+     "im": 15,
      "p": 13
     },
     {
@@ -4289,33 +5734,13 @@
      "p": 13
     },
     {
-     "lag": "Middlesbrough",
-     "s": 9,
-     "v": 3,
-     "o": 3,
-     "f": 3,
-     "gm": 13,
-     "im": 12,
-     "p": 12
-    },
-    {
-     "lag": "Sheffield United",
-     "s": 9,
-     "v": 3,
-     "o": 3,
-     "f": 3,
-     "gm": 13,
-     "im": 13,
-     "p": 12
-    },
-    {
      "lag": "Bristol City",
-     "s": 9,
+     "s": 10,
      "v": 3,
      "o": 3,
-     "f": 3,
+     "f": 4,
      "gm": 12,
-     "im": 14,
+     "im": 17,
      "p": 12
     },
     {
@@ -4327,16 +5752,6 @@
      "gm": 8,
      "im": 13,
      "p": 11
-    },
-    {
-     "lag": "Portsmouth",
-     "s": 9,
-     "v": 2,
-     "o": 4,
-     "f": 3,
-     "gm": 7,
-     "im": 7,
-     "p": 10
     },
     {
      "lag": "Southampton",
@@ -4380,13 +5795,13 @@
     },
     {
      "lag": "Burnley",
-     "s": 9,
+     "s": 10,
      "v": 2,
-     "o": 2,
+     "o": 3,
      "f": 5,
-     "gm": 15,
-     "im": 21,
-     "p": 8
+     "gm": 16,
+     "im": 22,
+     "p": 9
     },
     {
      "lag": "Preston",
@@ -4410,36 +5825,36 @@
     },
     {
      "lag": "Charlton",
-     "s": 9,
+     "s": 10,
      "v": 1,
      "o": 2,
-     "f": 6,
+     "f": 7,
      "gm": 7,
-     "im": 19,
+     "im": 21,
      "p": 5
     },
     {
      "lag": "Cardiff",
-     "s": 9,
+     "s": 10,
      "v": 0,
-     "o": 2,
+     "o": 3,
      "f": 7,
-     "gm": 7,
-     "im": 19,
-     "p": 2
+     "gm": 8,
+     "im": 20,
+     "p": 3
     },
     {
      "lag": "Watford",
-     "s": 9,
+     "s": 10,
      "v": 0,
-     "o": 2,
+     "o": 3,
      "f": 7,
-     "gm": 4,
-     "im": 18,
-     "p": 2
+     "gm": 7,
+     "im": 21,
+     "p": 3
     }
    ],
-   "till": "2026-12-06"
+   "till": "2026-12-09"
   },
   "England/League One": {
    "totalt": [
@@ -6690,33 +8105,33 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 1,
-   "misslyckade": 0,
+   "lyckade": 19,
+   "misslyckade": 4,
    "modeller": {
-    "gemini-3.1-flash-lite": 1
+    "gemini-3.5-flash-lite": 19
    },
    "tokens": {
-    "gemini-3.1-flash-lite": {
-     "in": 2439,
-     "ut": 877
+    "gemini-3.5-flash-lite": {
+     "in": 78545,
+     "ut": 15051
     }
    },
    "stoppad": null,
-   "tid": "2026-12-09T18:03:33Z"
+   "tid": "2026-12-10T18:09:58Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-09",
+   "datum": "2026-12-10",
    "modeller": {
-    "gemini-3.1-flash-lite": {
-     "anrop": 1,
-     "in": 2439,
-     "ut": 877
+    "gemini-3.5-flash-lite": {
+     "anrop": 19,
+     "in": 78545,
+     "ut": 15051
     }
    }
   },
   "odds": {
-   "kvar": 434,
-   "tid": "2026-12-09T18:01:33Z"
+   "kvar": 428,
+   "tid": "2026-12-10T18:01:28Z"
   }
  },
  "tipsare_form": [
