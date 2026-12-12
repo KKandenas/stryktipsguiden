@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-12T18:31:38Z",
+ "genererad": "2026-12-12T20:02:01Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -9,12 +9,22 @@
   "id": 4983,
   "datum": "2026-12-12",
   "spelstopp": "2026-12-12T14:59:00Z",
-  "status": "stangd",
+  "status": "avgjord",
   "frusen": "2026-12-12T14:31:26Z",
   "omsattning": 26417567.0,
   "radpris": 1,
-  "utdelning": null,
-  "vinnare": null
+  "utdelning": {
+   "13": 312207.0,
+   "12": 3890.0,
+   "11": 232.0,
+   "10": 60.0
+  },
+  "vinnare": {
+   "13": 22,
+   "12": 662,
+   "11": 8844,
+   "10": 71235
+  }
  },
  "matcher": [
   {
@@ -537,8 +547,8 @@
      }
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "X",
+   "mal": "3-3"
   },
   {
    "nr": 2,
@@ -1144,8 +1154,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "X",
+   "mal": "0-0"
   },
   {
    "nr": 3,
@@ -1671,8 +1681,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "2",
+   "mal": "0-3"
   },
   {
    "nr": 4,
@@ -2287,8 +2297,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "2",
+   "mal": "0-2"
   },
   {
    "nr": 5,
@@ -2960,8 +2970,8 @@
      }
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "2",
+   "mal": "0-1"
   },
   {
    "nr": 6,
@@ -3489,8 +3499,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "1",
+   "mal": "4-1"
   },
   {
    "nr": 7,
@@ -4080,8 +4090,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "X",
+   "mal": "1-1"
   },
   {
    "nr": 8,
@@ -4668,8 +4678,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "2",
+   "mal": "0-1"
   },
   {
    "nr": 9,
@@ -5326,8 +5336,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "1",
+   "mal": "3-0"
   },
   {
    "nr": 10,
@@ -5857,8 +5867,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "1",
+   "mal": "2-0"
   },
   {
    "nr": 11,
@@ -6401,8 +6411,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "X",
+   "mal": "1-1"
   },
   {
    "nr": 12,
@@ -6866,8 +6876,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "1",
+   "mal": "4-1"
   },
   {
    "nr": 13,
@@ -7332,8 +7342,8 @@
      "tranarbyte": null
     }
    },
-   "resultat": null,
-   "mal": null
+   "resultat": "1",
+   "mal": "1-0"
   }
  ],
  "serietabeller": {
@@ -9412,90 +9422,90 @@
    {
     "version": "odds-v2",
     "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst",
-    "brier": 0.6076,
-    "logloss": 1.0139,
+    "brier": 0.6077,
+    "logloss": 1.014,
     "traff": 0.491,
-    "antal": 2886
+    "antal": 2899
    },
    {
     "version": "odds-v1",
     "beskrivning": "Snitt av bookmakerodds med marginalen borträknad",
-    "brier": 0.6076,
-    "logloss": 1.0139,
+    "brier": 0.6077,
+    "logloss": 1.014,
     "traff": 0.491,
-    "antal": 2886
+    "antal": 2899
    },
    {
     "version": "ensemble-v1",
     "beskrivning": "Odds, streck och tips viktade efter historisk träffsäkerhet",
-    "brier": 0.6089,
-    "logloss": 1.0159,
+    "brier": 0.609,
+    "logloss": 1.016,
     "traff": 0.488,
-    "antal": 2886
+    "antal": 2899
    },
    {
     "version": "tips-v1",
     "beskrivning": "Odds och tipsare, viktade efter hur ofta tipsarna haft rätt",
-    "brier": 0.6092,
-    "logloss": 1.0164,
+    "brier": 0.6095,
+    "logloss": 1.0168,
     "traff": 0.491,
-    "antal": 2886
+    "antal": 2899
    }
   ],
   "kallor": [
    {
     "namn": "Svenska folket",
-    "brier": 0.6135,
+    "brier": 0.6136,
     "traff": 0.5,
-    "antal": 4069
+    "antal": 4082
    },
    {
     "namn": "tipsmedoss.com",
-    "brier": 0.6426,
-    "traff": 0.718,
-    "antal": 78
-   },
-   {
-    "namn": "rekatochklart.com",
-    "brier": 0.6524,
-    "traff": 0.795,
-    "antal": 78
-   },
-   {
-    "namn": "footballpredictions.com",
-    "brier": 0.7127,
-    "traff": 0.568,
-    "antal": 74
-   },
-   {
-    "namn": "hurbra.se",
-    "brier": 0.7213,
-    "traff": 0.625,
-    "antal": 104
-   },
-   {
-    "namn": "tippat.se",
-    "brier": 0.738,
-    "traff": 0.527,
+    "brier": 0.6539,
+    "traff": 0.703,
     "antal": 91
    },
    {
+    "namn": "rekatochklart.com",
+    "brier": 0.6649,
+    "traff": 0.791,
+    "antal": 91
+   },
+   {
+    "namn": "footballpredictions.com",
+    "brier": 0.7106,
+    "traff": 0.565,
+    "antal": 85
+   },
+   {
+    "namn": "hurbra.se",
+    "brier": 0.7125,
+    "traff": 0.615,
+    "antal": 117
+   },
+   {
     "namn": "bettingstugan.se",
-    "brier": 0.7457,
-    "traff": 0.663,
+    "brier": 0.7397,
+    "traff": 0.658,
+    "antal": 117
+   },
+   {
+    "namn": "tippat.se",
+    "brier": 0.7475,
+    "traff": 0.519,
     "antal": 104
    },
    {
-    "namn": "sportsgambler.com",
-    "brier": 0.7541,
-    "traff": 0.548,
-    "antal": 84
+    "namn": "speltips.se",
+    "brier": 0.7593,
+    "traff": 0.615,
+    "antal": 91
    },
    {
-    "namn": "speltips.se",
-    "brier": 0.7679,
-    "traff": 0.603,
-    "antal": 78
+    "namn": "sportsgambler.com",
+    "brier": 0.7663,
+    "traff": 0.526,
+    "antal": 97
    },
    {
     "namn": "Tio tidningars tips",
@@ -9505,29 +9515,29 @@
    },
    {
     "namn": "sportsmole.co.uk",
-    "brier": 0.8341,
-    "traff": 0.447,
-    "antal": 85
+    "brier": 0.8767,
+    "traff": 0.417,
+    "antal": 96
    }
   ],
   "ligor": [
    {
     "liga": "Championship",
-    "brier": 0.6307,
+    "brier": 0.6308,
     "traff": 0.459,
-    "antal": 1120
+    "antal": 1127
    },
    {
     "liga": "Premier League",
-    "brier": 0.5843,
-    "traff": 0.525,
-    "antal": 854
+    "brier": 0.5848,
+    "traff": 0.524,
+    "antal": 858
    },
    {
     "liga": "League One",
-    "brier": 0.631,
-    "traff": 0.461,
-    "antal": 254
+    "brier": 0.6299,
+    "traff": 0.465,
+    "antal": 256
    },
    {
     "liga": "Allsvenskan",
@@ -9543,6 +9553,12 @@
    }
   ],
   "senaste": [
+   {
+    "omgang": 4983,
+    "datum": "2026-12-12",
+    "modell_ratt": 7,
+    "folket_ratt": 7
+   },
    {
     "omgang": 4982,
     "datum": "2026-12-05",
@@ -9596,18 +9612,12 @@
     "datum": "2026-10-10",
     "modell_ratt": 6,
     "folket_ratt": 8
-   },
-   {
-    "omgang": 4973,
-    "datum": "2026-10-03",
-    "modell_ratt": 8,
-    "folket_ratt": 9
    }
   ],
   "tipsare": [
    {
     "namn": "Tio tidningars tips",
-    "vikt": 0.006,
+    "vikt": 0.009,
     "skattad": true,
     "traff": 0.504,
     "antal": 3692,
@@ -9618,8 +9628,8 @@
     "namn": "speltips.se",
     "vikt": 0.1,
     "skattad": false,
-    "traff": 0.603,
-    "antal": 78,
+    "traff": 0.615,
+    "antal": 91,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9627,8 +9637,8 @@
     "namn": "hurbra.se",
     "vikt": 0.0,
     "skattad": true,
-    "traff": 0.625,
-    "antal": 104,
+    "traff": 0.615,
+    "antal": 117,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9636,17 +9646,17 @@
     "namn": "bettingstugan.se",
     "vikt": 0.0,
     "skattad": true,
-    "traff": 0.663,
-    "antal": 104,
+    "traff": 0.658,
+    "antal": 117,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
    {
     "namn": "tippat.se",
-    "vikt": 0.1,
-    "skattad": false,
-    "traff": 0.527,
-    "antal": 91,
+    "vikt": 0.001,
+    "skattad": true,
+    "traff": 0.519,
+    "antal": 104,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9663,35 +9673,35 @@
     "namn": "sportsgambler.com",
     "vikt": 0.1,
     "skattad": false,
-    "traff": 0.548,
-    "antal": 84,
+    "traff": 0.526,
+    "antal": 97,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
    {
     "namn": "sportsmole.co.uk",
-    "vikt": 0.03,
+    "vikt": 0.0,
     "skattad": true,
-    "traff": 0.447,
-    "antal": 85,
-    "utanfor_traff": 0.47,
-    "utanfor_antal": 413
+    "traff": 0.417,
+    "antal": 96,
+    "utanfor_traff": 0.46,
+    "utanfor_antal": 470
    },
    {
     "namn": "footballpredictions.com",
-    "vikt": 0.071,
+    "vikt": 0.086,
     "skattad": true,
-    "traff": 0.568,
-    "antal": 74,
-    "utanfor_traff": 0.494,
-    "utanfor_antal": 162
+    "traff": 0.565,
+    "antal": 85,
+    "utanfor_traff": 0.491,
+    "utanfor_antal": 163
    },
    {
     "namn": "rekatochklart.com",
     "vikt": 0.1,
     "skattad": false,
-    "traff": 0.795,
-    "antal": 78,
+    "traff": 0.791,
+    "antal": 91,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9708,8 +9718,8 @@
     "namn": "tipsmedoss.com",
     "vikt": 0.1,
     "skattad": false,
-    "traff": 0.718,
-    "antal": 78,
+    "traff": 0.703,
+    "antal": 91,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9735,17 +9745,17 @@
     "namn": "bettingstugan.se (system)",
     "vikt": 0.0,
     "skattad": true,
-    "traff": 0.692,
-    "antal": 104,
+    "traff": 0.684,
+    "antal": 117,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
    {
     "namn": "tippat.se (system)",
-    "vikt": 0.1,
-    "skattad": false,
-    "traff": 0.527,
-    "antal": 91,
+    "vikt": 0.001,
+    "skattad": true,
+    "traff": 0.519,
+    "antal": 104,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9789,8 +9799,8 @@
     "namn": "rekatochklart.com (system)",
     "vikt": 0.1,
     "skattad": false,
-    "traff": 0.846,
-    "antal": 26,
+    "traff": 0.821,
+    "antal": 39,
     "utanfor_traff": null,
     "utanfor_antal": 0
    },
@@ -9807,103 +9817,103 @@
     "namn": "tipsmedoss.com (system)",
     "vikt": 0.1,
     "skattad": false,
-    "traff": 0.795,
-    "antal": 39,
+    "traff": 0.75,
+    "antal": 52,
     "utanfor_traff": null,
     "utanfor_antal": 0
    }
   ],
-  "tips_oddsvikt": 0.972,
+  "tips_oddsvikt": 0.959,
   "per_ar": {
    "alla": {
     "modeller": [
      {
       "version": "odds-v2",
       "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst",
-      "brier": 0.6076,
-      "logloss": 1.0139,
+      "brier": 0.6077,
+      "logloss": 1.014,
       "traff": 0.491,
-      "antal": 2886
+      "antal": 2899
      },
      {
       "version": "odds-v1",
       "beskrivning": "Snitt av bookmakerodds med marginalen borträknad",
-      "brier": 0.6076,
-      "logloss": 1.0139,
+      "brier": 0.6077,
+      "logloss": 1.014,
       "traff": 0.491,
-      "antal": 2886
+      "antal": 2899
      },
      {
       "version": "ensemble-v1",
       "beskrivning": "Odds, streck och tips viktade efter historisk träffsäkerhet",
-      "brier": 0.6089,
-      "logloss": 1.0159,
+      "brier": 0.609,
+      "logloss": 1.016,
       "traff": 0.488,
-      "antal": 2886
+      "antal": 2899
      },
      {
       "version": "tips-v1",
       "beskrivning": "Odds och tipsare, viktade efter hur ofta tipsarna haft rätt",
-      "brier": 0.6092,
-      "logloss": 1.0164,
+      "brier": 0.6095,
+      "logloss": 1.0168,
       "traff": 0.491,
-      "antal": 2886
+      "antal": 2899
      }
     ],
     "kallor": [
      {
       "namn": "Svenska folket",
-      "brier": 0.6135,
+      "brier": 0.6136,
       "traff": 0.5,
-      "antal": 4069
+      "antal": 4082
      },
      {
       "namn": "tipsmedoss.com",
-      "brier": 0.6426,
-      "traff": 0.718,
-      "antal": 78
-     },
-     {
-      "namn": "rekatochklart.com",
-      "brier": 0.6524,
-      "traff": 0.795,
-      "antal": 78
-     },
-     {
-      "namn": "footballpredictions.com",
-      "brier": 0.7127,
-      "traff": 0.568,
-      "antal": 74
-     },
-     {
-      "namn": "hurbra.se",
-      "brier": 0.7213,
-      "traff": 0.625,
-      "antal": 104
-     },
-     {
-      "namn": "tippat.se",
-      "brier": 0.738,
-      "traff": 0.527,
+      "brier": 0.6539,
+      "traff": 0.703,
       "antal": 91
      },
      {
+      "namn": "rekatochklart.com",
+      "brier": 0.6649,
+      "traff": 0.791,
+      "antal": 91
+     },
+     {
+      "namn": "footballpredictions.com",
+      "brier": 0.7106,
+      "traff": 0.565,
+      "antal": 85
+     },
+     {
+      "namn": "hurbra.se",
+      "brier": 0.7125,
+      "traff": 0.615,
+      "antal": 117
+     },
+     {
       "namn": "bettingstugan.se",
-      "brier": 0.7457,
-      "traff": 0.663,
+      "brier": 0.7397,
+      "traff": 0.658,
+      "antal": 117
+     },
+     {
+      "namn": "tippat.se",
+      "brier": 0.7475,
+      "traff": 0.519,
       "antal": 104
      },
      {
-      "namn": "sportsgambler.com",
-      "brier": 0.7541,
-      "traff": 0.548,
-      "antal": 84
+      "namn": "speltips.se",
+      "brier": 0.7593,
+      "traff": 0.615,
+      "antal": 91
      },
      {
-      "namn": "speltips.se",
-      "brier": 0.7679,
-      "traff": 0.603,
-      "antal": 78
+      "namn": "sportsgambler.com",
+      "brier": 0.7663,
+      "traff": 0.526,
+      "antal": 97
      },
      {
       "namn": "Tio tidningars tips",
@@ -9913,29 +9923,29 @@
      },
      {
       "namn": "sportsmole.co.uk",
-      "brier": 0.8341,
-      "traff": 0.447,
-      "antal": 85
+      "brier": 0.8767,
+      "traff": 0.417,
+      "antal": 96
      }
     ],
     "ligor": [
      {
       "liga": "Championship",
-      "brier": 0.6307,
+      "brier": 0.6308,
       "traff": 0.459,
-      "antal": 1120
+      "antal": 1127
      },
      {
       "liga": "Premier League",
-      "brier": 0.5843,
-      "traff": 0.525,
-      "antal": 854
+      "brier": 0.5848,
+      "traff": 0.524,
+      "antal": 858
      },
      {
       "liga": "League One",
-      "brier": 0.631,
-      "traff": 0.461,
-      "antal": 254
+      "brier": 0.6299,
+      "traff": 0.465,
+      "antal": 256
      },
      {
       "liga": "Allsvenskan",
@@ -9956,13 +9966,13 @@
       "namn": "Med experter",
       "roll": "alternativ",
       "framat": false,
-      "antal": 2886,
+      "antal": 2899,
       "traff": 0.491,
       "traff_odds": 0.491,
-      "brier": 0.6092,
-      "brier_odds": 0.6076,
-      "skillnad": -0.0025,
-      "felmarginal": 0.0018,
+      "brier": 0.6095,
+      "brier_odds": 0.6077,
+      "skillnad": -0.0028,
+      "felmarginal": 0.0019,
       "slutsats": "sämre"
      },
      {
@@ -9970,11 +9980,11 @@
       "namn": "Sammanvägd modell",
       "roll": "skugga",
       "framat": false,
-      "antal": 2886,
+      "antal": 2899,
       "traff": 0.488,
       "traff_odds": 0.491,
-      "brier": 0.6089,
-      "brier_odds": 0.6076,
+      "brier": 0.609,
+      "brier_odds": 0.6077,
       "skillnad": -0.002,
       "felmarginal": 0.0012,
       "slutsats": "sämre"
@@ -9984,25 +9994,25 @@
       "namn": "Lagkoll",
       "roll": "skugga",
       "framat": true,
-      "antal": 91,
-      "traff": 0.505,
-      "traff_odds": 0.505,
-      "brier": 0.5948,
-      "brier_odds": 0.5923,
-      "skillnad": -0.0028,
-      "felmarginal": 0.0137,
-      "slutsats": "för lite data"
+      "antal": 104,
+      "traff": 0.51,
+      "traff_odds": 0.51,
+      "brier": 0.6001,
+      "brier_odds": 0.5976,
+      "skillnad": -0.0034,
+      "felmarginal": 0.013,
+      "slutsats": "ingen säker skillnad"
      },
      {
       "version": "Svenska folket",
       "namn": "Svenska folket",
       "roll": "referens",
       "framat": false,
-      "antal": 3393,
-      "traff": 0.495,
+      "antal": 3406,
+      "traff": 0.496,
       "traff_odds": 0.489,
-      "brier": 0.6184,
-      "brier_odds": 0.6078,
+      "brier": 0.6185,
+      "brier_odds": 0.6079,
       "skillnad": -0.0166,
       "felmarginal": 0.0067,
       "slutsats": "sämre"
@@ -10012,11 +10022,11 @@
       "namn": "Odds, oviktat snitt",
       "roll": "arkiv",
       "framat": false,
-      "antal": 3393,
+      "antal": 3406,
       "traff": 0.489,
       "traff_odds": 0.489,
-      "brier": 0.6078,
-      "brier_odds": 0.6078,
+      "brier": 0.6079,
+      "brier_odds": 0.6079,
       "skillnad": -0.0,
       "felmarginal": 0.0,
       "slutsats": "ingen säker skillnad"
@@ -10024,7 +10034,7 @@
     ],
     "skrall": {
      "antal": 666,
-     "omgangar": 261,
+     "omgangar": 262,
      "traff": 0.303,
      "chans": 0.267,
      "folket": 0.194
@@ -10035,96 +10045,96 @@
      {
       "version": "odds-v2",
       "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst",
-      "brier": 0.6071,
-      "logloss": 1.013,
+      "brier": 0.6072,
+      "logloss": 1.0132,
       "traff": 0.492,
-      "antal": 2691
+      "antal": 2704
      },
      {
       "version": "odds-v1",
       "beskrivning": "Snitt av bookmakerodds med marginalen borträknad",
-      "brier": 0.6071,
-      "logloss": 1.013,
+      "brier": 0.6072,
+      "logloss": 1.0132,
       "traff": 0.492,
-      "antal": 2691
+      "antal": 2704
      },
      {
       "version": "ensemble-v1",
       "beskrivning": "Odds, streck och tips viktade efter historisk träffsäkerhet",
-      "brier": 0.608,
-      "logloss": 1.0146,
-      "traff": 0.488,
-      "antal": 2691
+      "brier": 0.6081,
+      "logloss": 1.0147,
+      "traff": 0.489,
+      "antal": 2704
      },
      {
       "version": "tips-v1",
       "beskrivning": "Odds och tipsare, viktade efter hur ofta tipsarna haft rätt",
-      "brier": 0.6086,
-      "logloss": 1.0154,
-      "traff": 0.491,
-      "antal": 2691
+      "brier": 0.6089,
+      "logloss": 1.0158,
+      "traff": 0.49,
+      "antal": 2704
      }
     ],
     "kallor": [
      {
       "namn": "Svenska folket",
-      "brier": 0.6163,
+      "brier": 0.6164,
       "traff": 0.5,
-      "antal": 2691
+      "antal": 2704
      },
      {
       "namn": "tipsmedoss.com",
-      "brier": 0.6426,
-      "traff": 0.718,
-      "antal": 78
-     },
-     {
-      "namn": "rekatochklart.com",
-      "brier": 0.6524,
-      "traff": 0.795,
-      "antal": 78
-     },
-     {
-      "namn": "footballpredictions.com",
-      "brier": 0.7127,
-      "traff": 0.568,
-      "antal": 74
-     },
-     {
-      "namn": "hurbra.se",
-      "brier": 0.7213,
-      "traff": 0.625,
-      "antal": 104
-     },
-     {
-      "namn": "tippat.se",
-      "brier": 0.738,
-      "traff": 0.527,
+      "brier": 0.6539,
+      "traff": 0.703,
       "antal": 91
      },
      {
+      "namn": "rekatochklart.com",
+      "brier": 0.6649,
+      "traff": 0.791,
+      "antal": 91
+     },
+     {
+      "namn": "footballpredictions.com",
+      "brier": 0.7106,
+      "traff": 0.565,
+      "antal": 85
+     },
+     {
+      "namn": "hurbra.se",
+      "brier": 0.7125,
+      "traff": 0.615,
+      "antal": 117
+     },
+     {
       "namn": "bettingstugan.se",
-      "brier": 0.7457,
-      "traff": 0.663,
+      "brier": 0.7397,
+      "traff": 0.658,
+      "antal": 117
+     },
+     {
+      "namn": "tippat.se",
+      "brier": 0.7475,
+      "traff": 0.519,
       "antal": 104
      },
      {
+      "namn": "speltips.se",
+      "brier": 0.7593,
+      "traff": 0.615,
+      "antal": 91
+     },
+     {
       "namn": "sportsgambler.com",
-      "brier": 0.7541,
-      "traff": 0.548,
-      "antal": 84
+      "brier": 0.7663,
+      "traff": 0.526,
+      "antal": 97
      },
      {
       "namn": "gamblingcabin.se",
       "brier": 0.7669,
       "traff": 0.533,
       "antal": 30
-     },
-     {
-      "namn": "speltips.se",
-      "brier": 0.7679,
-      "traff": 0.603,
-      "antal": 78
      },
      {
       "namn": "Tio tidningars tips",
@@ -10134,29 +10144,29 @@
      },
      {
       "namn": "sportsmole.co.uk",
-      "brier": 0.8341,
-      "traff": 0.447,
-      "antal": 85
+      "brier": 0.8767,
+      "traff": 0.417,
+      "antal": 96
      }
     ],
     "ligor": [
      {
       "liga": "Championship",
-      "brier": 0.6304,
-      "traff": 0.465,
-      "antal": 865
+      "brier": 0.6305,
+      "traff": 0.464,
+      "antal": 872
      },
      {
       "liga": "Premier League",
-      "brier": 0.5884,
+      "brier": 0.589,
       "traff": 0.517,
-      "antal": 690
+      "antal": 694
      },
      {
       "liga": "League One",
-      "brier": 0.6287,
-      "traff": 0.465,
-      "antal": 215
+      "brier": 0.6274,
+      "traff": 0.47,
+      "antal": 217
      },
      {
       "liga": "Allsvenskan",
@@ -10183,13 +10193,13 @@
       "namn": "Med experter",
       "roll": "alternativ",
       "framat": false,
-      "antal": 2691,
-      "traff": 0.491,
+      "antal": 2704,
+      "traff": 0.49,
       "traff_odds": 0.492,
-      "brier": 0.6086,
-      "brier_odds": 0.6071,
-      "skillnad": -0.0023,
-      "felmarginal": 0.0019,
+      "brier": 0.6089,
+      "brier_odds": 0.6072,
+      "skillnad": -0.0026,
+      "felmarginal": 0.002,
       "slutsats": "sämre"
      },
      {
@@ -10197,11 +10207,11 @@
       "namn": "Sammanvägd modell",
       "roll": "skugga",
       "framat": false,
-      "antal": 2691,
-      "traff": 0.488,
+      "antal": 2704,
+      "traff": 0.489,
       "traff_odds": 0.492,
-      "brier": 0.608,
-      "brier_odds": 0.6071,
+      "brier": 0.6081,
+      "brier_odds": 0.6072,
       "skillnad": -0.0015,
       "felmarginal": 0.0012,
       "slutsats": "sämre"
@@ -10211,25 +10221,25 @@
       "namn": "Lagkoll",
       "roll": "skugga",
       "framat": true,
-      "antal": 91,
-      "traff": 0.505,
-      "traff_odds": 0.505,
-      "brier": 0.5948,
-      "brier_odds": 0.5923,
-      "skillnad": -0.0028,
-      "felmarginal": 0.0137,
-      "slutsats": "för lite data"
+      "antal": 104,
+      "traff": 0.51,
+      "traff_odds": 0.51,
+      "brier": 0.6001,
+      "brier_odds": 0.5976,
+      "skillnad": -0.0034,
+      "felmarginal": 0.013,
+      "slutsats": "ingen säker skillnad"
      },
      {
       "version": "Svenska folket",
       "namn": "Svenska folket",
       "roll": "referens",
       "framat": false,
-      "antal": 2691,
+      "antal": 2704,
       "traff": 0.5,
       "traff_odds": 0.492,
-      "brier": 0.6163,
-      "brier_odds": 0.6071,
+      "brier": 0.6164,
+      "brier_odds": 0.6072,
       "skillnad": -0.0144,
       "felmarginal": 0.0074,
       "slutsats": "sämre"
@@ -10239,11 +10249,11 @@
       "namn": "Odds, oviktat snitt",
       "roll": "arkiv",
       "framat": false,
-      "antal": 2691,
+      "antal": 2704,
       "traff": 0.492,
       "traff_odds": 0.492,
-      "brier": 0.6071,
-      "brier_odds": 0.6071,
+      "brier": 0.6072,
+      "brier_odds": 0.6072,
       "skillnad": -0.0,
       "felmarginal": 0.0,
       "slutsats": "ingen säker skillnad"
@@ -10251,7 +10261,7 @@
     ],
     "skrall": {
      "antal": 514,
-     "omgangar": 207,
+     "omgangar": 208,
      "traff": 0.304,
      "chans": 0.267,
      "folket": 0.194
@@ -10262,96 +10272,96 @@
      {
       "version": "odds-v2",
       "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst",
-      "brier": 0.608,
-      "logloss": 1.0142,
+      "brier": 0.6082,
+      "logloss": 1.0144,
       "traff": 0.488,
-      "antal": 2002
+      "antal": 2015
      },
      {
       "version": "odds-v1",
       "beskrivning": "Snitt av bookmakerodds med marginalen borträknad",
-      "brier": 0.608,
-      "logloss": 1.0142,
+      "brier": 0.6082,
+      "logloss": 1.0144,
       "traff": 0.488,
-      "antal": 2002
+      "antal": 2015
      },
      {
       "version": "ensemble-v1",
       "beskrivning": "Odds, streck och tips viktade efter historisk träffsäkerhet",
-      "brier": 0.6092,
-      "logloss": 1.0163,
+      "brier": 0.6094,
+      "logloss": 1.0165,
       "traff": 0.484,
-      "antal": 2002
+      "antal": 2015
      },
      {
       "version": "tips-v1",
       "beskrivning": "Odds och tipsare, viktade efter hur ofta tipsarna haft rätt",
-      "brier": 0.6099,
-      "logloss": 1.0172,
-      "traff": 0.487,
-      "antal": 2002
+      "brier": 0.6103,
+      "logloss": 1.0178,
+      "traff": 0.486,
+      "antal": 2015
      }
     ],
     "kallor": [
      {
       "namn": "Svenska folket",
-      "brier": 0.6185,
+      "brier": 0.6187,
       "traff": 0.497,
-      "antal": 2002
+      "antal": 2015
      },
      {
       "namn": "tipsmedoss.com",
-      "brier": 0.6426,
-      "traff": 0.718,
-      "antal": 78
-     },
-     {
-      "namn": "rekatochklart.com",
-      "brier": 0.6524,
-      "traff": 0.795,
-      "antal": 78
-     },
-     {
-      "namn": "footballpredictions.com",
-      "brier": 0.7127,
-      "traff": 0.568,
-      "antal": 74
-     },
-     {
-      "namn": "hurbra.se",
-      "brier": 0.7213,
-      "traff": 0.625,
-      "antal": 104
-     },
-     {
-      "namn": "tippat.se",
-      "brier": 0.738,
-      "traff": 0.527,
+      "brier": 0.6539,
+      "traff": 0.703,
       "antal": 91
      },
      {
+      "namn": "rekatochklart.com",
+      "brier": 0.6649,
+      "traff": 0.791,
+      "antal": 91
+     },
+     {
+      "namn": "footballpredictions.com",
+      "brier": 0.7106,
+      "traff": 0.565,
+      "antal": 85
+     },
+     {
+      "namn": "hurbra.se",
+      "brier": 0.7125,
+      "traff": 0.615,
+      "antal": 117
+     },
+     {
       "namn": "bettingstugan.se",
-      "brier": 0.7457,
-      "traff": 0.663,
+      "brier": 0.7397,
+      "traff": 0.658,
+      "antal": 117
+     },
+     {
+      "namn": "tippat.se",
+      "brier": 0.7475,
+      "traff": 0.519,
       "antal": 104
      },
      {
+      "namn": "speltips.se",
+      "brier": 0.7593,
+      "traff": 0.615,
+      "antal": 91
+     },
+     {
       "namn": "sportsgambler.com",
-      "brier": 0.7541,
-      "traff": 0.548,
-      "antal": 84
+      "brier": 0.7663,
+      "traff": 0.526,
+      "antal": 97
      },
      {
       "namn": "gamblingcabin.se",
       "brier": 0.7669,
       "traff": 0.533,
       "antal": 30
-     },
-     {
-      "namn": "speltips.se",
-      "brier": 0.7679,
-      "traff": 0.603,
-      "antal": 78
      },
      {
       "namn": "Tio tidningars tips",
@@ -10361,29 +10371,29 @@
      },
      {
       "namn": "sportsmole.co.uk",
-      "brier": 0.8341,
-      "traff": 0.447,
-      "antal": 85
+      "brier": 0.8767,
+      "traff": 0.417,
+      "antal": 96
      }
     ],
     "ligor": [
      {
       "liga": "Championship",
-      "brier": 0.635,
+      "brier": 0.6351,
       "traff": 0.466,
-      "antal": 618
+      "antal": 625
      },
      {
       "liga": "Premier League",
-      "brier": 0.5903,
+      "brier": 0.5911,
       "traff": 0.505,
-      "antal": 491
+      "antal": 495
      },
      {
       "liga": "League One",
-      "brier": 0.6328,
-      "traff": 0.46,
-      "antal": 200
+      "brier": 0.6314,
+      "traff": 0.465,
+      "antal": 202
      },
      {
       "liga": "Allsvenskan",
@@ -10410,13 +10420,13 @@
       "namn": "Med experter",
       "roll": "alternativ",
       "framat": false,
-      "antal": 2002,
-      "traff": 0.487,
+      "antal": 2015,
+      "traff": 0.486,
       "traff_odds": 0.488,
-      "brier": 0.6099,
-      "brier_odds": 0.608,
-      "skillnad": -0.003,
-      "felmarginal": 0.0025,
+      "brier": 0.6103,
+      "brier_odds": 0.6082,
+      "skillnad": -0.0033,
+      "felmarginal": 0.0027,
       "slutsats": "sämre"
      },
      {
@@ -10424,11 +10434,11 @@
       "namn": "Sammanvägd modell",
       "roll": "skugga",
       "framat": false,
-      "antal": 2002,
+      "antal": 2015,
       "traff": 0.484,
       "traff_odds": 0.488,
-      "brier": 0.6092,
-      "brier_odds": 0.608,
+      "brier": 0.6094,
+      "brier_odds": 0.6082,
       "skillnad": -0.002,
       "felmarginal": 0.0013,
       "slutsats": "sämre"
@@ -10438,27 +10448,27 @@
       "namn": "Lagkoll",
       "roll": "skugga",
       "framat": true,
-      "antal": 91,
-      "traff": 0.505,
-      "traff_odds": 0.505,
-      "brier": 0.5948,
-      "brier_odds": 0.5923,
-      "skillnad": -0.0028,
-      "felmarginal": 0.0137,
-      "slutsats": "för lite data"
+      "antal": 104,
+      "traff": 0.51,
+      "traff_odds": 0.51,
+      "brier": 0.6001,
+      "brier_odds": 0.5976,
+      "skillnad": -0.0034,
+      "felmarginal": 0.013,
+      "slutsats": "ingen säker skillnad"
      },
      {
       "version": "Svenska folket",
       "namn": "Svenska folket",
       "roll": "referens",
       "framat": false,
-      "antal": 2002,
+      "antal": 2015,
       "traff": 0.497,
       "traff_odds": 0.488,
-      "brier": 0.6185,
-      "brier_odds": 0.608,
+      "brier": 0.6187,
+      "brier_odds": 0.6082,
       "skillnad": -0.0167,
-      "felmarginal": 0.0087,
+      "felmarginal": 0.0086,
       "slutsats": "sämre"
      },
      {
@@ -10466,11 +10476,11 @@
       "namn": "Odds, oviktat snitt",
       "roll": "arkiv",
       "framat": false,
-      "antal": 2002,
+      "antal": 2015,
       "traff": 0.488,
       "traff_odds": 0.488,
-      "brier": 0.608,
-      "brier_odds": 0.608,
+      "brier": 0.6082,
+      "brier_odds": 0.6082,
       "skillnad": -0.0,
       "felmarginal": 0.0,
       "slutsats": "ingen säker skillnad"
@@ -10478,7 +10488,7 @@
     ],
     "skrall": {
      "antal": 374,
-     "omgangar": 154,
+     "omgangar": 155,
      "traff": 0.307,
      "chans": 0.265,
      "folket": 0.193
@@ -10489,96 +10499,96 @@
      {
       "version": "odds-v2",
       "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst",
-      "brier": 0.614,
-      "logloss": 1.0225,
-      "traff": 0.481,
-      "antal": 1313
+      "brier": 0.6142,
+      "logloss": 1.0227,
+      "traff": 0.482,
+      "antal": 1326
      },
      {
       "version": "odds-v1",
       "beskrivning": "Snitt av bookmakerodds med marginalen borträknad",
-      "brier": 0.614,
-      "logloss": 1.0225,
-      "traff": 0.481,
-      "antal": 1313
+      "brier": 0.6142,
+      "logloss": 1.0227,
+      "traff": 0.482,
+      "antal": 1326
      },
      {
       "version": "ensemble-v1",
       "beskrivning": "Odds, streck och tips viktade efter historisk träffsäkerhet",
-      "brier": 0.6148,
-      "logloss": 1.0238,
-      "traff": 0.479,
-      "antal": 1313
+      "brier": 0.6149,
+      "logloss": 1.0239,
+      "traff": 0.48,
+      "antal": 1326
      },
      {
       "version": "tips-v1",
       "beskrivning": "Odds och tipsare, viktade efter hur ofta tipsarna haft rätt",
-      "brier": 0.6162,
-      "logloss": 1.0258,
+      "brier": 0.6167,
+      "logloss": 1.0266,
       "traff": 0.479,
-      "antal": 1313
+      "antal": 1326
      }
     ],
     "kallor": [
      {
       "namn": "Svenska folket",
-      "brier": 0.6257,
-      "traff": 0.491,
-      "antal": 1313
+      "brier": 0.6259,
+      "traff": 0.492,
+      "antal": 1326
      },
      {
       "namn": "tipsmedoss.com",
-      "brier": 0.6426,
-      "traff": 0.718,
-      "antal": 78
-     },
-     {
-      "namn": "rekatochklart.com",
-      "brier": 0.6524,
-      "traff": 0.795,
-      "antal": 78
-     },
-     {
-      "namn": "footballpredictions.com",
-      "brier": 0.7127,
-      "traff": 0.568,
-      "antal": 74
-     },
-     {
-      "namn": "hurbra.se",
-      "brier": 0.7213,
-      "traff": 0.625,
-      "antal": 104
-     },
-     {
-      "namn": "tippat.se",
-      "brier": 0.738,
-      "traff": 0.527,
+      "brier": 0.6539,
+      "traff": 0.703,
       "antal": 91
      },
      {
+      "namn": "rekatochklart.com",
+      "brier": 0.6649,
+      "traff": 0.791,
+      "antal": 91
+     },
+     {
+      "namn": "footballpredictions.com",
+      "brier": 0.7106,
+      "traff": 0.565,
+      "antal": 85
+     },
+     {
+      "namn": "hurbra.se",
+      "brier": 0.7125,
+      "traff": 0.615,
+      "antal": 117
+     },
+     {
       "namn": "bettingstugan.se",
-      "brier": 0.7457,
-      "traff": 0.663,
+      "brier": 0.7397,
+      "traff": 0.658,
+      "antal": 117
+     },
+     {
+      "namn": "tippat.se",
+      "brier": 0.7475,
+      "traff": 0.519,
       "antal": 104
      },
      {
+      "namn": "speltips.se",
+      "brier": 0.7593,
+      "traff": 0.615,
+      "antal": 91
+     },
+     {
       "namn": "sportsgambler.com",
-      "brier": 0.7541,
-      "traff": 0.548,
-      "antal": 84
+      "brier": 0.7663,
+      "traff": 0.526,
+      "antal": 97
      },
      {
       "namn": "gamblingcabin.se",
       "brier": 0.7669,
       "traff": 0.533,
       "antal": 30
-     },
-     {
-      "namn": "speltips.se",
-      "brier": 0.7679,
-      "traff": 0.603,
-      "antal": 78
      },
      {
       "namn": "Tio tidningars tips",
@@ -10588,9 +10598,9 @@
      },
      {
       "namn": "sportsmole.co.uk",
-      "brier": 0.8341,
-      "traff": 0.447,
-      "antal": 85
+      "brier": 0.8767,
+      "traff": 0.417,
+      "antal": 96
      }
     ],
     "ligor": [
@@ -10598,19 +10608,19 @@
       "liga": "Championship",
       "brier": 0.6417,
       "traff": 0.452,
-      "antal": 396
+      "antal": 403
      },
      {
       "liga": "Premier League",
-      "brier": 0.6019,
+      "brier": 0.603,
       "traff": 0.5,
-      "antal": 306
+      "antal": 310
      },
      {
       "liga": "League One",
-      "brier": 0.6281,
-      "traff": 0.464,
-      "antal": 153
+      "brier": 0.6264,
+      "traff": 0.471,
+      "antal": 155
      },
      {
       "liga": "Allsvenskan",
@@ -10637,13 +10647,13 @@
       "namn": "Med experter",
       "roll": "alternativ",
       "framat": false,
-      "antal": 1313,
+      "antal": 1326,
       "traff": 0.479,
-      "traff_odds": 0.481,
-      "brier": 0.6162,
-      "brier_odds": 0.614,
-      "skillnad": -0.0033,
-      "felmarginal": 0.0037,
+      "traff_odds": 0.482,
+      "brier": 0.6167,
+      "brier_odds": 0.6142,
+      "skillnad": -0.0039,
+      "felmarginal": 0.0039,
       "slutsats": "ingen säker skillnad"
      },
      {
@@ -10651,11 +10661,11 @@
       "namn": "Sammanvägd modell",
       "roll": "skugga",
       "framat": false,
-      "antal": 1313,
-      "traff": 0.479,
-      "traff_odds": 0.481,
-      "brier": 0.6148,
-      "brier_odds": 0.614,
+      "antal": 1326,
+      "traff": 0.48,
+      "traff_odds": 0.482,
+      "brier": 0.6149,
+      "brier_odds": 0.6142,
       "skillnad": -0.0012,
       "felmarginal": 0.0014,
       "slutsats": "ingen säker skillnad"
@@ -10665,27 +10675,27 @@
       "namn": "Lagkoll",
       "roll": "skugga",
       "framat": true,
-      "antal": 91,
-      "traff": 0.505,
-      "traff_odds": 0.505,
-      "brier": 0.5948,
-      "brier_odds": 0.5923,
-      "skillnad": -0.0028,
-      "felmarginal": 0.0137,
-      "slutsats": "för lite data"
+      "antal": 104,
+      "traff": 0.51,
+      "traff_odds": 0.51,
+      "brier": 0.6001,
+      "brier_odds": 0.5976,
+      "skillnad": -0.0034,
+      "felmarginal": 0.013,
+      "slutsats": "ingen säker skillnad"
      },
      {
       "version": "Svenska folket",
       "namn": "Svenska folket",
       "roll": "referens",
       "framat": false,
-      "antal": 1313,
-      "traff": 0.491,
-      "traff_odds": 0.481,
-      "brier": 0.6257,
-      "brier_odds": 0.614,
+      "antal": 1326,
+      "traff": 0.492,
+      "traff_odds": 0.482,
+      "brier": 0.6259,
+      "brier_odds": 0.6142,
       "skillnad": -0.0192,
-      "felmarginal": 0.0108,
+      "felmarginal": 0.0107,
       "slutsats": "sämre"
      },
      {
@@ -10693,11 +10703,11 @@
       "namn": "Odds, oviktat snitt",
       "roll": "arkiv",
       "framat": false,
-      "antal": 1313,
-      "traff": 0.481,
-      "traff_odds": 0.481,
-      "brier": 0.614,
-      "brier_odds": 0.614,
+      "antal": 1326,
+      "traff": 0.482,
+      "traff_odds": 0.482,
+      "brier": 0.6142,
+      "brier_odds": 0.6142,
       "skillnad": -0.0,
       "felmarginal": 0.0,
       "slutsats": "ingen säker skillnad"
@@ -10705,7 +10715,7 @@
     ],
     "skrall": {
      "antal": 245,
-     "omgangar": 101,
+     "omgangar": 102,
      "traff": 0.347,
      "chans": 0.262,
      "folket": 0.19
@@ -10716,84 +10726,90 @@
      {
       "version": "odds-v2",
       "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst",
-      "brier": 0.6198,
-      "logloss": 1.031,
-      "traff": 0.468,
-      "antal": 637
+      "brier": 0.6201,
+      "logloss": 1.0312,
+      "traff": 0.469,
+      "antal": 650
      },
      {
       "version": "odds-v1",
       "beskrivning": "Snitt av bookmakerodds med marginalen borträknad",
-      "brier": 0.6198,
-      "logloss": 1.031,
-      "traff": 0.468,
-      "antal": 637
+      "brier": 0.6201,
+      "logloss": 1.0312,
+      "traff": 0.469,
+      "antal": 650
      },
      {
       "version": "ensemble-v1",
       "beskrivning": "Odds, streck och tips viktade efter historisk träffsäkerhet",
-      "brier": 0.6208,
-      "logloss": 1.0325,
-      "traff": 0.468,
-      "antal": 637
+      "brier": 0.621,
+      "logloss": 1.0327,
+      "traff": 0.469,
+      "antal": 650
      },
      {
       "version": "tips-v1",
       "beskrivning": "Odds och tipsare, viktade efter hur ofta tipsarna haft rätt",
-      "brier": 0.6242,
-      "logloss": 1.0377,
+      "brier": 0.6252,
+      "logloss": 1.0391,
       "traff": 0.466,
-      "antal": 637
+      "antal": 650
      }
     ],
     "kallor": [
      {
       "namn": "Svenska folket",
-      "brier": 0.6301,
-      "traff": 0.482,
-      "antal": 637
+      "brier": 0.6305,
+      "traff": 0.483,
+      "antal": 650
      },
      {
       "namn": "tipsmedoss.com",
-      "brier": 0.6426,
-      "traff": 0.718,
-      "antal": 78
-     },
-     {
-      "namn": "rekatochklart.com",
-      "brier": 0.6524,
-      "traff": 0.795,
-      "antal": 78
-     },
-     {
-      "namn": "footballpredictions.com",
-      "brier": 0.7127,
-      "traff": 0.568,
-      "antal": 74
-     },
-     {
-      "namn": "hurbra.se",
-      "brier": 0.7213,
-      "traff": 0.625,
-      "antal": 104
-     },
-     {
-      "namn": "tippat.se",
-      "brier": 0.738,
-      "traff": 0.527,
+      "brier": 0.6539,
+      "traff": 0.703,
       "antal": 91
      },
      {
+      "namn": "rekatochklart.com",
+      "brier": 0.6649,
+      "traff": 0.791,
+      "antal": 91
+     },
+     {
+      "namn": "footballpredictions.com",
+      "brier": 0.7106,
+      "traff": 0.565,
+      "antal": 85
+     },
+     {
+      "namn": "hurbra.se",
+      "brier": 0.7125,
+      "traff": 0.615,
+      "antal": 117
+     },
+     {
       "namn": "bettingstugan.se",
-      "brier": 0.7457,
-      "traff": 0.663,
+      "brier": 0.7397,
+      "traff": 0.658,
+      "antal": 117
+     },
+     {
+      "namn": "tippat.se",
+      "brier": 0.7475,
+      "traff": 0.519,
       "antal": 104
      },
      {
+      "namn": "speltips.se",
+      "brier": 0.7593,
+      "traff": 0.615,
+      "antal": 91
+     },
+     {
       "namn": "sportsgambler.com",
-      "brier": 0.7541,
-      "traff": 0.548,
-      "antal": 84
+      "brier": 0.7663,
+      "traff": 0.526,
+      "antal": 97
      },
      {
       "namn": "gamblingcabin.se",
@@ -10802,42 +10818,36 @@
       "antal": 30
      },
      {
-      "namn": "speltips.se",
-      "brier": 0.7679,
-      "traff": 0.603,
-      "antal": 78
-     },
-     {
-      "namn": "sportsmole.co.uk",
-      "brier": 0.8341,
-      "traff": 0.447,
-      "antal": 85
-     },
-     {
       "namn": "Tio tidningars tips",
       "brier": 0.8646,
       "traff": 0.462,
       "antal": 273
+     },
+     {
+      "namn": "sportsmole.co.uk",
+      "brier": 0.8767,
+      "traff": 0.417,
+      "antal": 96
      }
     ],
     "ligor": [
      {
       "liga": "Championship",
-      "brier": 0.6498,
+      "brier": 0.6496,
       "traff": 0.422,
-      "antal": 185
+      "antal": 192
      },
      {
       "liga": "Premier League",
-      "brier": 0.6381,
-      "traff": 0.428,
-      "antal": 138
+      "brier": 0.6396,
+      "traff": 0.43,
+      "antal": 142
      },
      {
       "liga": "League One",
-      "brier": 0.6298,
-      "traff": 0.444,
-      "antal": 81
+      "brier": 0.6265,
+      "traff": 0.458,
+      "antal": 83
      }
     ],
     "jamforelse": [
@@ -10846,13 +10856,13 @@
       "namn": "Med experter",
       "roll": "alternativ",
       "framat": false,
-      "antal": 637,
+      "antal": 650,
       "traff": 0.466,
-      "traff_odds": 0.468,
-      "brier": 0.6242,
-      "brier_odds": 0.6198,
-      "skillnad": -0.0065,
-      "felmarginal": 0.0074,
+      "traff_odds": 0.469,
+      "brier": 0.6252,
+      "brier_odds": 0.6201,
+      "skillnad": -0.0076,
+      "felmarginal": 0.0079,
       "slutsats": "ingen säker skillnad"
      },
      {
@@ -10860,12 +10870,12 @@
       "namn": "Sammanvägd modell",
       "roll": "skugga",
       "framat": false,
-      "antal": 637,
-      "traff": 0.468,
-      "traff_odds": 0.468,
-      "brier": 0.6208,
-      "brier_odds": 0.6198,
-      "skillnad": -0.0015,
+      "antal": 650,
+      "traff": 0.469,
+      "traff_odds": 0.469,
+      "brier": 0.621,
+      "brier_odds": 0.6201,
+      "skillnad": -0.0014,
       "felmarginal": 0.0019,
       "slutsats": "ingen säker skillnad"
      },
@@ -10874,27 +10884,27 @@
       "namn": "Lagkoll",
       "roll": "skugga",
       "framat": true,
-      "antal": 91,
-      "traff": 0.505,
-      "traff_odds": 0.505,
-      "brier": 0.5948,
-      "brier_odds": 0.5923,
-      "skillnad": -0.0028,
-      "felmarginal": 0.0137,
-      "slutsats": "för lite data"
+      "antal": 104,
+      "traff": 0.51,
+      "traff_odds": 0.51,
+      "brier": 0.6001,
+      "brier_odds": 0.5976,
+      "skillnad": -0.0034,
+      "felmarginal": 0.013,
+      "slutsats": "ingen säker skillnad"
      },
      {
       "version": "Svenska folket",
       "namn": "Svenska folket",
       "roll": "referens",
       "framat": false,
-      "antal": 637,
-      "traff": 0.482,
-      "traff_odds": 0.468,
-      "brier": 0.6301,
-      "brier_odds": 0.6198,
+      "antal": 650,
+      "traff": 0.483,
+      "traff_odds": 0.469,
+      "brier": 0.6305,
+      "brier_odds": 0.6201,
       "skillnad": -0.0166,
-      "felmarginal": 0.0152,
+      "felmarginal": 0.015,
       "slutsats": "sämre"
      },
      {
@@ -10902,11 +10912,11 @@
       "namn": "Odds, oviktat snitt",
       "roll": "arkiv",
       "framat": false,
-      "antal": 637,
-      "traff": 0.468,
-      "traff_odds": 0.468,
-      "brier": 0.6198,
-      "brier_odds": 0.6198,
+      "antal": 650,
+      "traff": 0.469,
+      "traff_odds": 0.469,
+      "brier": 0.6201,
+      "brier_odds": 0.6201,
       "skillnad": -0.0,
       "felmarginal": 0.0001,
       "slutsats": "ingen säker skillnad"
@@ -10914,7 +10924,7 @@
     ],
     "skrall": {
      "antal": 114,
-     "omgangar": 49,
+     "omgangar": 50,
      "traff": 0.316,
      "chans": 0.264,
      "folket": 0.192
@@ -10973,29 +10983,22 @@
   {
    "namn": "footballpredictions.com",
    "grupp": "England",
-   "poang": 0.524,
-   "antal": 62,
-   "period": "8v"
-  },
-  {
-   "namn": "tipsmedoss.com (system)",
-   "grupp": "England",
-   "poang": 0.521,
-   "antal": 32,
+   "poang": 0.527,
+   "antal": 73,
    "period": "8v"
   },
   {
    "namn": "tippat.se",
    "grupp": "England",
-   "poang": 0.507,
-   "antal": 71,
+   "poang": 0.5,
+   "antal": 84,
    "period": "8v"
   },
   {
    "namn": "tippat.se (system)",
    "grupp": "England",
-   "poang": 0.507,
-   "antal": 71,
+   "poang": 0.5,
+   "antal": 84,
    "period": "8v"
   },
   {
@@ -11006,38 +11009,38 @@
    "period": "alla"
   },
   {
-   "namn": "sportsmole.co.uk",
+   "namn": "tipsmedoss.com (system)",
    "grupp": "England",
-   "poang": 0.472,
-   "antal": 72,
+   "poang": 0.478,
+   "antal": 45,
    "period": "8v"
   },
   {
-   "namn": "rekatochklart.com (system)",
+   "namn": "sportsmole.co.uk",
    "grupp": "England",
-   "poang": 0.439,
-   "antal": 19,
+   "poang": 0.434,
+   "antal": 83,
    "period": "8v"
   },
   {
    "namn": "tipsmedoss.com",
    "grupp": "England",
-   "poang": 0.437,
-   "antal": 58,
-   "period": "8v"
-  },
-  {
-   "namn": "sportsgambler.com",
-   "grupp": "England",
-   "poang": 0.43,
-   "antal": 67,
+   "poang": 0.425,
+   "antal": 71,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se",
    "grupp": "England",
-   "poang": 0.423,
-   "antal": 84,
+   "poang": 0.419,
+   "antal": 97,
+   "period": "8v"
+  },
+  {
+   "namn": "sportsgambler.com",
+   "grupp": "England",
+   "poang": 0.417,
+   "antal": 80,
    "period": "8v"
   },
   {
@@ -11055,24 +11058,31 @@
    "period": "8v"
   },
   {
-   "namn": "rekatochklart.com",
+   "namn": "rekatochklart.com (system)",
    "grupp": "England",
-   "poang": 0.402,
-   "antal": 58,
+   "poang": 0.401,
+   "antal": 32,
    "period": "8v"
   },
   {
    "namn": "hurbra.se",
    "grupp": "England",
    "poang": 0.397,
-   "antal": 84,
+   "antal": 97,
+   "period": "8v"
+  },
+  {
+   "namn": "rekatochklart.com",
+   "grupp": "England",
+   "poang": 0.392,
+   "antal": 71,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se (system)",
    "grupp": "England",
-   "poang": 0.375,
-   "antal": 84,
+   "poang": 0.373,
+   "antal": 97,
    "period": "8v"
   },
   {
@@ -11085,8 +11095,8 @@
   {
    "namn": "speltips.se",
    "grupp": "England",
-   "poang": 0.351,
-   "antal": 58,
+   "poang": 0.364,
+   "antal": 71,
    "period": "8v"
   },
   {
@@ -11120,29 +11130,22 @@
   {
    "namn": "footballpredictions.com",
    "grupp": "alla",
-   "poang": 0.524,
-   "antal": 62,
+   "poang": 0.527,
+   "antal": 73,
    "period": "8v"
   },
   {
    "namn": "tippat.se",
    "grupp": "alla",
-   "poang": 0.513,
-   "antal": 78,
+   "poang": 0.505,
+   "antal": 91,
    "period": "8v"
   },
   {
    "namn": "tippat.se (system)",
    "grupp": "alla",
-   "poang": 0.513,
-   "antal": 78,
-   "period": "8v"
-  },
-  {
-   "namn": "tipsmedoss.com (system)",
-   "grupp": "alla",
-   "poang": 0.5,
-   "antal": 39,
+   "poang": 0.505,
+   "antal": 91,
    "period": "8v"
   },
   {
@@ -11153,45 +11156,45 @@
    "period": "alla"
   },
   {
-   "namn": "sportsmole.co.uk",
+   "namn": "tipsmedoss.com (system)",
    "grupp": "alla",
-   "poang": 0.472,
-   "antal": 72,
+   "poang": 0.468,
+   "antal": 52,
    "period": "8v"
   },
   {
-   "namn": "rekatochklart.com (system)",
+   "namn": "sportsmole.co.uk",
    "grupp": "alla",
-   "poang": 0.455,
-   "antal": 26,
+   "poang": 0.434,
+   "antal": 83,
    "period": "8v"
   },
   {
    "namn": "sportsgambler.com",
    "grupp": "alla",
-   "poang": 0.442,
-   "antal": 72,
-   "period": "8v"
-  },
-  {
-   "namn": "tipsmedoss.com",
-   "grupp": "alla",
-   "poang": 0.433,
-   "antal": 65,
+   "poang": 0.427,
+   "antal": 85,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se",
    "grupp": "alla",
-   "poang": 0.429,
-   "antal": 91,
+   "poang": 0.425,
+   "antal": 104,
    "period": "8v"
   },
   {
-   "namn": "rekatochklart.com",
+   "namn": "tipsmedoss.com",
    "grupp": "alla",
-   "poang": 0.413,
-   "antal": 65,
+   "poang": 0.423,
+   "antal": 78,
+   "period": "8v"
+  },
+  {
+   "namn": "rekatochklart.com (system)",
+   "grupp": "alla",
+   "poang": 0.419,
+   "antal": 39,
    "period": "8v"
   },
   {
@@ -11209,17 +11212,31 @@
    "period": "8v"
   },
   {
+   "namn": "rekatochklart.com",
+   "grupp": "alla",
+   "poang": 0.402,
+   "antal": 78,
+   "period": "8v"
+  },
+  {
    "namn": "hurbra.se",
    "grupp": "alla",
    "poang": 0.399,
-   "antal": 91,
+   "antal": 104,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se (system)",
    "grupp": "alla",
-   "poang": 0.39,
-   "antal": 91,
+   "poang": 0.386,
+   "antal": 104,
+   "period": "8v"
+  },
+  {
+   "namn": "speltips.se",
+   "grupp": "alla",
+   "poang": 0.372,
+   "antal": 78,
    "period": "8v"
   },
   {
@@ -11227,13 +11244,6 @@
    "grupp": "alla",
    "poang": 0.372,
    "antal": 39,
-   "period": "8v"
-  },
-  {
-   "namn": "speltips.se",
-   "grupp": "alla",
-   "poang": 0.362,
-   "antal": 65,
    "period": "8v"
   },
   {
