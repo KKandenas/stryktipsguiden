@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-16T18:03:59Z",
+ "genererad": "2026-12-17T18:08:43Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -6714,6 +6714,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-15",
+       "mot": "Barnsley",
+       "plats": "b",
+       "gjorda": 1,
+       "insl": 1
+      },
+      {
        "datum": "2026-12-12",
        "mot": "Cambridge",
        "plats": "h",
@@ -6740,13 +6747,6 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-11-14",
-       "mot": "Burton",
-       "plats": "h",
-       "gjorda": 6,
-       "insl": 2
       }
      ],
      "borta": [
@@ -7182,6 +7182,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-15",
+       "mot": "Peterboro",
+       "plats": "b",
+       "gjorda": 4,
+       "insl": 1
+      },
+      {
        "datum": "2026-12-12",
        "mot": "Plymouth",
        "plats": "h",
@@ -7208,13 +7215,6 @@
        "plats": "h",
        "gjorda": 0,
        "insl": 1
-      },
-      {
-       "datum": "2026-10-31",
-       "mot": "Mansfield",
-       "plats": "b",
-       "gjorda": 2,
-       "insl": 0
       }
      ],
      "borta": [
@@ -8700,12 +8700,12 @@
     },
     {
      "lag": "Oxford",
-     "s": 18,
+     "s": 19,
      "v": 10,
      "o": 7,
-     "f": 1,
+     "f": 2,
      "gm": 34,
-     "im": 19,
+     "im": 20,
      "p": 37
     },
     {
@@ -8760,13 +8760,13 @@
     },
     {
      "lag": "Milton Keynes Dons",
-     "s": 18,
+     "s": 19,
      "v": 6,
-     "o": 9,
+     "o": 10,
      "f": 3,
-     "gm": 34,
-     "im": 25,
-     "p": 27
+     "gm": 35,
+     "im": 26,
+     "p": 28
     },
     {
      "lag": "Sheffield Weds",
@@ -8829,6 +8829,16 @@
      "p": 22
     },
     {
+     "lag": "Notts County",
+     "s": 17,
+     "v": 5,
+     "o": 7,
+     "f": 5,
+     "gm": 19,
+     "im": 17,
+     "p": 22
+    },
+    {
      "lag": "Wigan",
      "s": 19,
      "v": 6,
@@ -8859,6 +8869,16 @@
      "p": 20
     },
     {
+     "lag": "Doncaster",
+     "s": 18,
+     "v": 5,
+     "o": 5,
+     "f": 8,
+     "gm": 22,
+     "im": 29,
+     "p": 20
+    },
+    {
      "lag": "AFC Wimbledon",
      "s": 18,
      "v": 5,
@@ -8869,33 +8889,13 @@
      "p": 20
     },
     {
-     "lag": "Notts County",
-     "s": 16,
-     "v": 4,
-     "o": 7,
-     "f": 5,
-     "gm": 15,
-     "im": 16,
-     "p": 19
-    },
-    {
-     "lag": "Doncaster",
-     "s": 17,
-     "v": 4,
-     "o": 5,
-     "f": 8,
-     "gm": 21,
-     "im": 29,
-     "p": 17
-    },
-    {
      "lag": "Peterboro",
-     "s": 18,
+     "s": 19,
      "v": 3,
      "o": 6,
-     "f": 9,
-     "gm": 16,
-     "im": 28,
+     "f": 10,
+     "gm": 17,
+     "im": 32,
      "p": 15
     },
     {
@@ -8920,13 +8920,13 @@
     },
     {
      "lag": "Barnsley",
-     "s": 18,
+     "s": 19,
      "v": 2,
-     "o": 5,
+     "o": 6,
      "f": 11,
-     "gm": 16,
-     "im": 33,
-     "p": 11
+     "gm": 17,
+     "im": 34,
+     "p": 12
     }
    ],
    "hemma": [
@@ -9091,6 +9091,16 @@
      "p": 12
     },
     {
+     "lag": "Doncaster",
+     "s": 9,
+     "v": 3,
+     "o": 3,
+     "f": 3,
+     "gm": 10,
+     "im": 10,
+     "p": 12
+    },
+    {
      "lag": "Plymouth",
      "s": 9,
      "v": 3,
@@ -9121,16 +9131,6 @@
      "p": 10
     },
     {
-     "lag": "Doncaster",
-     "s": 8,
-     "v": 2,
-     "o": 3,
-     "f": 3,
-     "gm": 9,
-     "im": 10,
-     "p": 9
-    },
-    {
      "lag": "Blackpool",
      "s": 9,
      "v": 2,
@@ -9141,24 +9141,24 @@
      "p": 9
     },
     {
-     "lag": "Peterboro",
+     "lag": "Barnsley",
      "s": 9,
      "v": 1,
      "o": 4,
      "f": 4,
-     "gm": 7,
-     "im": 12,
+     "gm": 10,
+     "im": 16,
      "p": 7
     },
     {
-     "lag": "Barnsley",
-     "s": 8,
+     "lag": "Peterboro",
+     "s": 10,
      "v": 1,
-     "o": 3,
-     "f": 4,
-     "gm": 9,
-     "im": 15,
-     "p": 6
+     "o": 4,
+     "f": 5,
+     "gm": 8,
+     "im": 16,
+     "p": 7
     },
     {
      "lag": "Bromley",
@@ -9234,12 +9234,12 @@
     },
     {
      "lag": "Oxford",
-     "s": 8,
+     "s": 9,
      "v": 3,
      "o": 4,
-     "f": 1,
+     "f": 2,
      "gm": 14,
-     "im": 10,
+     "im": 11,
      "p": 13
     },
     {
@@ -9293,6 +9293,16 @@
      "p": 11
     },
     {
+     "lag": "Notts County",
+     "s": 8,
+     "v": 2,
+     "o": 4,
+     "f": 2,
+     "gm": 10,
+     "im": 9,
+     "p": 10
+    },
+    {
      "lag": "Burton",
      "s": 9,
      "v": 3,
@@ -9313,6 +9323,16 @@
      "p": 9
     },
     {
+     "lag": "Milton Keynes Dons",
+     "s": 9,
+     "v": 1,
+     "o": 6,
+     "f": 2,
+     "gm": 10,
+     "im": 13,
+     "p": 9
+    },
+    {
      "lag": "Bromley",
      "s": 10,
      "v": 2,
@@ -9329,16 +9349,6 @@
      "o": 2,
      "f": 4,
      "gm": 10,
-     "im": 12,
-     "p": 8
-    },
-    {
-     "lag": "Milton Keynes Dons",
-     "s": 8,
-     "v": 1,
-     "o": 5,
-     "f": 2,
-     "gm": 9,
      "im": 12,
      "p": 8
     },
@@ -9373,16 +9383,6 @@
      "p": 8
     },
     {
-     "lag": "Notts County",
-     "s": 7,
-     "v": 1,
-     "o": 4,
-     "f": 2,
-     "gm": 6,
-     "im": 8,
-     "p": 7
-    },
-    {
      "lag": "Blackpool",
      "s": 9,
      "v": 1,
@@ -9413,7 +9413,7 @@
      "p": 5
     }
    ],
-   "till": "2026-12-12"
+   "till": "2026-12-15"
   }
  },
  "statistik": {
@@ -10935,43 +10935,63 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 3,
+   "lyckade": 23,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.1-flash-lite": 1,
-    "gemini-3.5-flash-lite": 2
+    "gemini-3.1-flash-lite": 17,
+    "gemini-3.8-flash": 1,
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.6-flash": 1
    },
    "tokens": {
     "gemini-3.1-flash-lite": {
-     "in": 4661,
-     "ut": 4094
+     "in": 65685,
+     "ut": 25100
+    },
+    "gemini-3.8-flash": {
+     "in": 2248,
+     "ut": 693
     },
     "gemini-3.5-flash-lite": {
-     "in": 8040,
-     "ut": 3217
+     "in": 20030,
+     "ut": 2293
+    },
+    "gemini-3.6-flash": {
+     "in": 5096,
+     "ut": 395
     }
    },
    "stoppad": null,
-   "tid": "2026-12-16T18:03:59Z"
+   "tid": "2026-12-17T18:08:43Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "modeller": {
     "gemini-3.1-flash-lite": {
+     "anrop": 17,
+     "in": 65685,
+     "ut": 25100
+    },
+    "gemini-3.8-flash": {
      "anrop": 1,
-     "in": 4661,
-     "ut": 4094
+     "in": 2248,
+     "ut": 693
     },
     "gemini-3.5-flash-lite": {
-     "anrop": 2,
-     "in": 8040,
-     "ut": 3217
+     "anrop": 4,
+     "in": 20030,
+     "ut": 2293
+    },
+    "gemini-3.6-flash": {
+     "anrop": 1,
+     "in": 5096,
+     "ut": 395
     }
    }
   },
   "odds": {
-   "kvar": 374,
-   "tid": "2026-12-16T18:01:36Z"
+   "kvar": 368,
+   "tid": "2026-12-17T18:01:26Z"
   }
  },
  "tipsare_form": [
