@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-19T13:02:22Z",
+ "genererad": "2026-12-19T14:01:44Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -10935,27 +10935,32 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 4,
+   "lyckade": 8,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 4
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.1-flash-lite": 4
    },
    "tokens": {
     "gemini-3.5-flash-lite": {
-     "in": 9950,
-     "ut": 1281
+     "in": 10904,
+     "ut": 1261
+    },
+    "gemini-3.1-flash-lite": {
+     "in": 4691,
+     "ut": 1535
     }
    },
    "stoppad": null,
-   "tid": "2026-12-19T13:02:22Z"
+   "tid": "2026-12-19T14:01:44Z"
   },
   "ai_dygn": {
    "datum": "2026-12-19",
    "modeller": {
     "gemini-3.1-flash-lite": {
-     "anrop": 36,
-     "in": 216621,
-     "ut": 48660
+     "anrop": 40,
+     "in": 221312,
+     "ut": 50195
     },
     "gemini-3.8-flash": {
      "anrop": 3,
@@ -10968,37 +10973,37 @@
      "ut": 730
     },
     "gemini-3.5-flash-lite": {
-     "anrop": 18,
-     "in": 50998,
-     "ut": 7389
+     "anrop": 22,
+     "in": 61902,
+     "ut": 8650
     }
    }
   },
   "odds": {
-   "kvar": 338,
-   "tid": "2026-12-19T13:01:32Z"
+   "kvar": 332,
+   "tid": "2026-12-19T14:01:27Z"
   }
  },
  "tipsare_form": [
   {
    "namn": "footballpredictions.com",
    "grupp": "England",
-   "poang": 0.527,
-   "antal": 73,
+   "poang": 0.556,
+   "antal": 63,
    "period": "8v"
   },
   {
    "namn": "tippat.se",
    "grupp": "England",
-   "poang": 0.5,
-   "antal": 84,
+   "poang": 0.514,
+   "antal": 72,
    "period": "8v"
   },
   {
    "namn": "tippat.se (system)",
    "grupp": "England",
-   "poang": 0.5,
-   "antal": 84,
+   "poang": 0.514,
+   "antal": 72,
    "period": "8v"
   },
   {
@@ -11016,45 +11021,31 @@
    "period": "8v"
   },
   {
-   "namn": "sportsmole.co.uk",
+   "namn": "tipsmedoss.com",
    "grupp": "England",
-   "poang": 0.434,
-   "antal": 83,
+   "poang": 0.463,
+   "antal": 59,
    "period": "8v"
   },
   {
-   "namn": "tipsmedoss.com",
+   "namn": "sportsgambler.com",
    "grupp": "England",
-   "poang": 0.425,
+   "poang": 0.453,
+   "antal": 68,
+   "period": "8v"
+  },
+  {
+   "namn": "sportsmole.co.uk",
+   "grupp": "England",
+   "poang": 0.451,
    "antal": 71,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se",
    "grupp": "England",
-   "poang": 0.419,
-   "antal": 97,
-   "period": "8v"
-  },
-  {
-   "namn": "sportsgambler.com",
-   "grupp": "England",
-   "poang": 0.417,
-   "antal": 80,
-   "period": "8v"
-  },
-  {
-   "namn": "gamblingcabin.se",
-   "grupp": "England",
-   "poang": 0.411,
-   "antal": 30,
-   "period": "8v"
-  },
-  {
-   "namn": "hurbra.se (system)",
-   "grupp": "England",
-   "poang": 0.409,
-   "antal": 84,
+   "poang": 0.406,
+   "antal": 85,
    "period": "8v"
   },
   {
@@ -11065,38 +11056,52 @@
    "period": "8v"
   },
   {
-   "namn": "hurbra.se",
+   "namn": "rekatochklart.com",
    "grupp": "England",
-   "poang": 0.397,
-   "antal": 97,
+   "poang": 0.395,
+   "antal": 59,
    "period": "8v"
   },
   {
-   "namn": "rekatochklart.com",
+   "namn": "hurbra.se (system)",
    "grupp": "England",
-   "poang": 0.392,
-   "antal": 71,
+   "poang": 0.389,
+   "antal": 72,
+   "period": "8v"
+  },
+  {
+   "namn": "hurbra.se",
+   "grupp": "England",
+   "poang": 0.378,
+   "antal": 85,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se (system)",
    "grupp": "England",
-   "poang": 0.373,
-   "antal": 97,
+   "poang": 0.365,
+   "antal": 85,
    "period": "8v"
   },
   {
-   "namn": "speltips.se (system)",
+   "namn": "gamblingcabin.se",
    "grupp": "England",
-   "poang": 0.372,
-   "antal": 39,
+   "poang": 0.364,
+   "antal": 27,
    "period": "8v"
   },
   {
    "namn": "speltips.se",
    "grupp": "England",
-   "poang": 0.364,
-   "antal": 71,
+   "poang": 0.333,
+   "antal": 59,
+   "period": "8v"
+  },
+  {
+   "namn": "speltips.se (system)",
+   "grupp": "England",
+   "poang": 0.29,
+   "antal": 27,
    "period": "8v"
   },
   {
@@ -11130,22 +11135,22 @@
   {
    "namn": "footballpredictions.com",
    "grupp": "alla",
-   "poang": 0.527,
-   "antal": 73,
+   "poang": 0.556,
+   "antal": 63,
    "period": "8v"
   },
   {
    "namn": "tippat.se",
    "grupp": "alla",
-   "poang": 0.505,
-   "antal": 91,
+   "poang": 0.519,
+   "antal": 79,
    "period": "8v"
   },
   {
    "namn": "tippat.se (system)",
    "grupp": "alla",
-   "poang": 0.505,
-   "antal": 91,
+   "poang": 0.519,
+   "antal": 79,
    "period": "8v"
   },
   {
@@ -11163,31 +11168,24 @@
    "period": "8v"
   },
   {
-   "namn": "sportsmole.co.uk",
-   "grupp": "alla",
-   "poang": 0.434,
-   "antal": 83,
-   "period": "8v"
-  },
-  {
    "namn": "sportsgambler.com",
    "grupp": "alla",
-   "poang": 0.427,
-   "antal": 85,
-   "period": "8v"
-  },
-  {
-   "namn": "bettingstugan.se",
-   "grupp": "alla",
-   "poang": 0.425,
-   "antal": 104,
+   "poang": 0.463,
+   "antal": 73,
    "period": "8v"
   },
   {
    "namn": "tipsmedoss.com",
    "grupp": "alla",
-   "poang": 0.423,
-   "antal": 78,
+   "poang": 0.457,
+   "antal": 66,
+   "period": "8v"
+  },
+  {
+   "namn": "sportsmole.co.uk",
+   "grupp": "alla",
+   "poang": 0.451,
+   "antal": 71,
    "period": "8v"
   },
   {
@@ -11198,52 +11196,59 @@
    "period": "8v"
   },
   {
-   "namn": "gamblingcabin.se",
+   "namn": "bettingstugan.se",
    "grupp": "alla",
-   "poang": 0.411,
-   "antal": 30,
-   "period": "8v"
-  },
-  {
-   "namn": "hurbra.se (system)",
-   "grupp": "alla",
-   "poang": 0.41,
-   "antal": 91,
+   "poang": 0.413,
+   "antal": 92,
    "period": "8v"
   },
   {
    "namn": "rekatochklart.com",
    "grupp": "alla",
-   "poang": 0.402,
-   "antal": 78,
+   "poang": 0.407,
+   "antal": 66,
+   "period": "8v"
+  },
+  {
+   "namn": "hurbra.se (system)",
+   "grupp": "alla",
+   "poang": 0.392,
+   "antal": 79,
    "period": "8v"
   },
   {
    "namn": "hurbra.se",
    "grupp": "alla",
-   "poang": 0.399,
-   "antal": 104,
+   "poang": 0.382,
+   "antal": 92,
    "period": "8v"
   },
   {
    "namn": "bettingstugan.se (system)",
    "grupp": "alla",
-   "poang": 0.386,
-   "antal": 104,
+   "poang": 0.38,
+   "antal": 92,
+   "period": "8v"
+  },
+  {
+   "namn": "gamblingcabin.se",
+   "grupp": "alla",
+   "poang": 0.364,
+   "antal": 27,
    "period": "8v"
   },
   {
    "namn": "speltips.se",
    "grupp": "alla",
-   "poang": 0.372,
-   "antal": 78,
+   "poang": 0.346,
+   "antal": 66,
    "period": "8v"
   },
   {
    "namn": "speltips.se (system)",
    "grupp": "alla",
-   "poang": 0.372,
-   "antal": 39,
+   "poang": 0.29,
+   "antal": 27,
    "period": "8v"
   },
   {
