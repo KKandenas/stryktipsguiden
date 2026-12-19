@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-19T11:31:24Z",
+ "genererad": "2026-12-19T13:02:22Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -10935,19 +10935,19 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 3,
+   "lyckade": 4,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 3
+    "gemini-3.5-flash-lite": 4
    },
    "tokens": {
     "gemini-3.5-flash-lite": {
-     "in": 7217,
-     "ut": 879
+     "in": 9950,
+     "ut": 1281
     }
    },
    "stoppad": null,
-   "tid": "2026-12-19T11:31:24Z"
+   "tid": "2026-12-19T13:02:22Z"
   },
   "ai_dygn": {
    "datum": "2026-12-19",
@@ -10968,15 +10968,15 @@
      "ut": 730
     },
     "gemini-3.5-flash-lite": {
-     "anrop": 14,
-     "in": 41048,
-     "ut": 6108
+     "anrop": 18,
+     "in": 50998,
+     "ut": 7389
     }
    }
   },
   "odds": {
-   "kvar": 344,
-   "tid": "2026-12-19T11:31:16Z"
+   "kvar": 338,
+   "tid": "2026-12-19T13:01:32Z"
   }
  },
  "tipsare_form": [

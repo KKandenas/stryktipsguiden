@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-19T11:31:24Z",
+ "genererad": "2026-12-19T13:02:22Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -11,7 +11,7 @@
   "spelstopp": "2026-12-19T14:59:00Z",
   "status": "oppen",
   "frusen": null,
-  "omsattning": 10967113.0,
+  "omsattning": 14151676.0,
   "radpris": 1,
   "utdelning": null,
   "vinnare": null
@@ -25,9 +25,9 @@
    "land": "England",
    "avspark": "2026-12-19T17:30:00Z",
    "chans": {
-    "1": 0.501,
-    "X": 0.2454,
-    "2": 0.2536
+    "1": 0.5035,
+    "X": 0.2446,
+    "2": 0.2519
    },
    "chans_kalla": "modell",
    "streck": {
@@ -37,41 +37,41 @@
    },
    "streck_tid": "2026-12-19T09:30:34Z",
    "varde": {
-    "1": -0.119,
-    "X": 0.0054,
-    "2": 0.1136
+    "1": -0.1165,
+    "X": 0.0046,
+    "2": 0.1119
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.6836,
-    "X": 0.1621,
-    "2": 0.1543
+    "1": 0.6856,
+    "X": 0.1613,
+    "2": 0.153
    },
    "varde_tips": {
-    "1": 0.0636,
-    "X": -0.0779,
-    "2": 0.0143
+    "1": 0.0656,
+    "X": -0.0787,
+    "2": 0.013
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.9,
-     "X": 3.88,
-     "2": 3.73
+     "1": 1.89,
+     "X": 3.89,
+     "2": 3.76
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.93,
-      "X": 3.91,
-      "2": 3.97
+      "X": 3.92,
+      "2": 3.95
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.96,
-      "X": 4.0,
-      "2": 3.8
+      "1": 1.91,
+      "X": 4.1,
+      "2": 3.95
      },
      {
       "bolag": "betsson",
@@ -207,7 +207,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Liverpool är oddsfavorit mot Tottenham, men svenska folket streckar ettan hela 12 procentenheter för högt. Flera tipsare varnar för Tottenhams skrällchans eller helgardering då Liverpool svajat på sistone.",
+   "kommentar": "Liverpool är knapp oddsfavorit med 50 % chans men streckas högt på 62 %. Flera tipsare gillar ettan tack vare hemmaspelet, men vissa varnar för skador och tar med krysset.",
    "lagkoll": {
     "chans": {
      "1": 0.53,
@@ -659,9 +659,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.7872,
-    "X": 0.1327,
-    "2": 0.0801
+    "1": 0.7833,
+    "X": 0.1335,
+    "2": 0.0832
    },
    "chans_kalla": "modell",
    "streck": {
@@ -671,35 +671,35 @@
    },
    "streck_tid": "2026-12-19T11:30:36Z",
    "varde": {
-    "1": 0.0372,
-    "X": -0.0373,
-    "2": 0.0001
+    "1": 0.0333,
+    "X": -0.0365,
+    "2": 0.0032
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.905,
-    "X": 0.0585,
-    "2": 0.0365
+    "1": 0.903,
+    "X": 0.059,
+    "2": 0.0379
    },
    "varde_tips": {
-    "1": 0.155,
-    "X": -0.1115,
-    "2": -0.0435
+    "1": 0.153,
+    "X": -0.111,
+    "2": -0.0421
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 1.21,
-     "X": 7.13,
-     "2": 11.79
+     "X": 7.1,
+     "2": 11.45
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.22,
-      "X": 7.62,
-      "2": 12.91
+      "1": 1.23,
+      "X": 7.49,
+      "2": 11.29
      },
      {
       "bolag": "svenskaspel",
@@ -709,33 +709,33 @@
      },
      {
       "bolag": "betsson",
-      "1": 1.22,
-      "X": 6.85,
-      "2": 11.99
+      "1": 1.21,
+      "X": 7.03,
+      "2": 12.45
      },
      {
       "bolag": "nordicbet",
-      "1": 1.22,
-      "X": 6.9,
-      "2": 12.0
+      "1": 1.21,
+      "X": 7.1,
+      "2": 12.5
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.24,
+      "1": 1.25,
       "X": 7.8,
-      "2": 14.0
+      "2": 12.5
      },
      {
       "bolag": "williamhill",
-      "1": 1.2,
+      "1": 1.22,
       "X": 6.5,
       "2": 11.0
      },
      {
       "bolag": "coolbet",
-      "1": 1.23,
-      "X": 7.6,
-      "2": 13.0
+      "1": 1.24,
+      "X": 7.55,
+      "2": 12.25
      },
      {
       "bolag": "marathonbet",
@@ -753,19 +753,19 @@
       "bolag": "betano_uk",
       "1": 1.17,
       "X": 6.5,
-      "2": 10.5
+      "2": 10.0
      },
      {
       "bolag": "betanysports",
-      "1": 1.21,
-      "X": 7.45,
-      "2": 11.95
+      "1": 1.22,
+      "X": 7.3,
+      "2": 11.1
      },
      {
       "bolag": "betclic_fr",
       "1": 1.2,
-      "X": 7.0,
-      "2": 11.75
+      "X": 7.25,
+      "2": 11.0
      }
     ]
    },
@@ -841,7 +841,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Manchester City är klara favoriter med 79 % chans mot Hull. Svenska folket ligger ganska rätt i streckningen, och flera tipsare spikar ettan.",
+   "kommentar": "Manchester City är omgångens jättefavorit till 78 % chans och spikas av de flesta. Oddsen ligger i fas med svenska folkets 75 % på 1.",
    "lagkoll": {
     "chans": {
      "1": 0.77,
@@ -1227,9 +1227,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.5109,
-    "X": 0.2713,
-    "2": 0.2178
+    "1": 0.5134,
+    "X": 0.2731,
+    "2": 0.2134
    },
    "chans_kalla": "modell",
    "streck": {
@@ -1239,35 +1239,35 @@
    },
    "streck_tid": "2026-12-19T10:30:34Z",
    "varde": {
-    "1": -0.1191,
-    "X": 0.0213,
-    "2": 0.0978
+    "1": -0.1166,
+    "X": 0.0231,
+    "2": 0.0934
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5502,
-    "X": 0.2595,
-    "2": 0.1902
+    "1": 0.5524,
+    "X": 0.261,
+    "2": 0.1865
    },
    "varde_tips": {
-    "1": -0.0798,
-    "X": 0.0095,
-    "2": 0.0702
+    "1": -0.0776,
+    "X": 0.011,
+    "2": 0.0665
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.86,
-     "X": 3.5,
-     "2": 4.35
+     "1": 1.85,
+     "X": 3.48,
+     "2": 4.43
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.91,
-      "X": 3.56,
-      "2": 4.53
+      "X": 3.49,
+      "2": 4.62
      },
      {
       "bolag": "svenskaspel",
@@ -1277,39 +1277,39 @@
      },
      {
       "bolag": "betsson",
-      "1": 1.87,
-      "X": 3.43,
-      "2": 4.41
+      "1": 1.85,
+      "X": 3.47,
+      "2": 4.45
      },
      {
       "bolag": "nordicbet",
-      "1": 1.88,
-      "X": 3.4,
-      "2": 4.4
+      "1": 1.85,
+      "X": 3.45,
+      "2": 4.45
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 1.92,
-      "X": 3.65,
-      "2": 4.7
+      "X": 3.6,
+      "2": 4.9
      },
      {
       "bolag": "williamhill",
       "1": 1.85,
-      "X": 3.4,
-      "2": 4.2
+      "X": 3.3,
+      "2": 4.33
      },
      {
       "bolag": "coolbet",
-      "1": 1.9,
-      "X": 3.57,
-      "2": 4.65
+      "1": 1.89,
+      "X": 3.62,
+      "2": 4.64
      },
      {
       "bolag": "marathonbet",
       "1": 1.88,
-      "X": 3.54,
-      "2": 4.4
+      "X": 3.5,
+      "2": 4.45
      },
      {
       "bolag": "sport888",
@@ -1321,19 +1321,19 @@
       "bolag": "betano_uk",
       "1": 1.77,
       "X": 3.4,
-      "2": 3.8
+      "2": 3.9
      },
      {
       "bolag": "betanysports",
-      "1": 1.89,
+      "1": 1.88,
       "X": 3.53,
-      "2": 4.46
+      "2": 4.56
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.84,
-      "X": 3.55,
-      "2": 4.3
+      "1": 1.81,
+      "X": 3.53,
+      "2": 4.45
      }
     ]
    },
@@ -1409,7 +1409,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Leeds är tydliga favoriter till 51 % chans, men folket streckar dem upp till 63 %. Flera tipsare varnar för det tunga favoritskapet och lyfter fram Fulhams bortastruktur.",
+   "kommentar": "Leeds är favoriter på oddsen med 51 % men streckas hårdare till 63 %. Flera experter väljer att gardera med krysset eller tvåan.",
    "lagkoll": {
     "chans": {
      "1": 0.49,
@@ -1837,9 +1837,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.6789,
-    "X": 0.1918,
-    "2": 0.1293
+    "1": 0.6775,
+    "X": 0.192,
+    "2": 0.1305
    },
    "chans_kalla": "modell",
    "streck": {
@@ -1849,28 +1849,28 @@
    },
    "streck_tid": "2026-12-19T11:30:36Z",
    "varde": {
-    "1": -0.0911,
-    "X": 0.0518,
-    "2": 0.0393
+    "1": -0.0925,
+    "X": 0.052,
+    "2": 0.0405
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.8085,
-    "X": 0.1132,
-    "2": 0.0784
+    "1": 0.8075,
+    "X": 0.1133,
+    "2": 0.0792
    },
    "varde_tips": {
-    "1": 0.0385,
-    "X": -0.0268,
-    "2": -0.0116
+    "1": 0.0375,
+    "X": -0.0267,
+    "2": -0.0108
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 1.4,
-     "X": 4.95,
-     "2": 7.3
+     "X": 4.94,
+     "2": 7.21
     },
     "bolag": [
      {
@@ -1881,9 +1881,9 @@
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.42,
+      "1": 1.43,
       "X": 5.25,
-      "2": 8.0
+      "2": 7.5
      },
      {
       "bolag": "betsson",
@@ -1941,9 +1941,9 @@
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.39,
-      "X": 4.95,
-      "2": 7.25
+      "1": 1.4,
+      "X": 4.85,
+      "2": 7.0
      }
     ]
    },
@@ -2027,13 +2027,13 @@
      "2": 0.12
     },
     "skrallrisk": "låg",
-    "motivering": "Bournemouth har fyra raka förluster men ställs mot ett formsvagt Coventry som kommer från en 0-6-förlust och har ligans sämsta bortafacit.",
+    "motivering": "Bournemouth är i en formsvacka men möter ett Coventry som är seriens sämsta bortalag och kommer från en 0-6-förlust.",
     "faktorer": [
      "Bournemouth har fyra raka förluster i alla tävlingar",
      "Coventry kommer från en 0-6-förlust mot Aston Villa",
-     "Coventry är seriens sämsta bortalag"
+     "Coventry har seriens sämsta bortafacit"
     ],
-    "tid": "2026-12-19T09:41:29Z",
+    "tid": "2026-12-19T13:02:18Z",
     "hemma": {
      "tabell": {
       "plats": 11,
@@ -2360,9 +2360,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.3668,
-    "X": 0.2766,
-    "2": 0.3566
+    "1": 0.3677,
+    "X": 0.2758,
+    "2": 0.3565
    },
    "chans_kalla": "modell",
    "streck": {
@@ -2372,27 +2372,27 @@
    },
    "streck_tid": "2026-12-18T17:59:38Z",
    "varde": {
-    "1": 0.0468,
-    "X": -0.0034,
-    "2": -0.0434
+    "1": 0.0477,
+    "X": -0.0042,
+    "2": -0.0435
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3344,
-    "X": 0.306,
-    "2": 0.3596
+    "1": 0.3352,
+    "X": 0.3052,
+    "2": 0.3595
    },
    "varde_tips": {
-    "1": 0.0144,
-    "X": 0.026,
-    "2": -0.0404
+    "1": 0.0152,
+    "X": 0.0252,
+    "2": -0.0405
    },
    "odds": {
     "antal_bolag": 41,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.55,
-     "X": 3.38,
+     "1": 2.54,
+     "X": 3.39,
      "2": 2.62
     },
     "bolag": [
@@ -2400,7 +2400,7 @@
       "bolag": "pinnacle",
       "1": 2.65,
       "X": 3.56,
-      "2": 2.69
+      "2": 2.68
      },
      {
       "bolag": "svenskaspel",
@@ -2410,27 +2410,27 @@
      },
      {
       "bolag": "betsson",
-      "1": 2.55,
+      "1": 2.6,
       "X": 3.4,
-      "2": 2.65
+      "2": 2.6
      },
      {
       "bolag": "nordicbet",
-      "1": 2.57,
+      "1": 2.62,
       "X": 3.4,
-      "2": 2.67
+      "2": 2.62
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 2.68,
-      "X": 3.55,
+      "X": 3.6,
       "2": 2.82
      },
      {
       "bolag": "williamhill",
-      "1": 2.62,
+      "1": 2.5,
       "X": 3.3,
-      "2": 2.5
+      "2": 2.62
      },
      {
       "bolag": "coolbet",
@@ -2446,9 +2446,9 @@
      },
      {
       "bolag": "sport888",
-      "1": 2.62,
+      "1": 2.5,
       "X": 3.3,
-      "2": 2.5
+      "2": 2.62
      },
      {
       "bolag": "betano_uk",
@@ -2464,8 +2464,8 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.7,
-      "X": 3.55,
+      "1": 2.68,
+      "X": 3.6,
       "2": 2.82
      }
     ]
@@ -3004,9 +3004,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.3988,
-    "X": 0.2877,
-    "2": 0.3135
+    "1": 0.4002,
+    "X": 0.2874,
+    "2": 0.3123
    },
    "chans_kalla": "modell",
    "streck": {
@@ -3016,35 +3016,35 @@
    },
    "streck_tid": "2026-12-19T10:30:34Z",
    "varde": {
-    "1": -0.1212,
-    "X": 0.0277,
-    "2": 0.0935
+    "1": -0.1198,
+    "X": 0.0274,
+    "2": 0.0923
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5068,
-    "X": 0.2408,
-    "2": 0.2524
+    "1": 0.5082,
+    "X": 0.2404,
+    "2": 0.2514
    },
    "varde_tips": {
-    "1": -0.0132,
-    "X": -0.0192,
-    "2": 0.0324
+    "1": -0.0118,
+    "X": -0.0196,
+    "2": 0.0314
    },
    "odds": {
     "antal_bolag": 41,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.35,
-     "X": 3.25,
-     "2": 2.98
+     "1": 2.34,
+     "X": 3.26,
+     "2": 2.99
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.43,
-      "X": 3.38,
-      "2": 3.1
+      "1": 2.44,
+      "X": 3.33,
+      "2": 3.12
      },
      {
       "bolag": "svenskaspel",
@@ -3066,9 +3066,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.48,
+      "1": 2.46,
       "X": 3.4,
-      "2": 3.2
+      "2": 3.25
      },
      {
       "bolag": "williamhill",
@@ -3078,8 +3078,8 @@
      },
      {
       "bolag": "coolbet",
-      "1": 2.4,
-      "X": 3.2,
+      "1": 2.35,
+      "X": 3.3,
       "2": 2.95
      },
      {
@@ -3108,9 +3108,9 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.48,
+      "1": 2.46,
       "X": 3.4,
-      "2": 3.2
+      "2": 3.25
      }
     ]
    },
@@ -3528,9 +3528,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.6682,
-    "X": 0.2045,
-    "2": 0.1273
+    "1": 0.6675,
+    "X": 0.2048,
+    "2": 0.1277
    },
    "chans_kalla": "modell",
    "streck": {
@@ -3540,20 +3540,20 @@
    },
    "streck_tid": "2026-12-19T10:30:34Z",
    "varde": {
-    "1": -0.0818,
-    "X": 0.0445,
-    "2": 0.0373
+    "1": -0.0825,
+    "X": 0.0448,
+    "2": 0.0377
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.799,
-    "X": 0.1276,
-    "2": 0.0733
+    "1": 0.7986,
+    "X": 0.1279,
+    "2": 0.0736
    },
    "varde_tips": {
-    "1": 0.049,
-    "X": -0.0324,
-    "2": -0.0167
+    "1": 0.0486,
+    "X": -0.0321,
+    "2": -0.0164
    },
    "odds": {
     "antal_bolag": 41,
@@ -3561,14 +3561,14 @@
     "snitt": {
      "1": 1.41,
      "X": 4.58,
-     "2": 7.31
+     "2": 7.29
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.43,
-      "X": 4.87,
-      "2": 7.74
+      "X": 4.85,
+      "2": 7.82
      },
      {
       "bolag": "svenskaspel",
@@ -3590,9 +3590,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.45,
+      "1": 1.46,
       "X": 4.8,
-      "2": 9.0
+      "2": 8.8
      },
      {
       "bolag": "williamhill",
@@ -3602,7 +3602,7 @@
      },
      {
       "bolag": "coolbet",
-      "1": 1.42,
+      "1": 1.43,
       "X": 4.75,
       "2": 7.25
      },
@@ -3632,9 +3632,9 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.45,
+      "1": 1.47,
       "X": 4.8,
-      "2": 9.0
+      "2": 8.8
      }
     ]
    },
@@ -4158,32 +4158,32 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.3019,
+    "1": 0.3015,
     "X": 0.268,
-    "2": 0.4301
+    "2": 0.4304
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 22.0,
+    "1": 21.0,
     "X": 29.0,
-    "2": 49.0
+    "2": 50.0
    },
-   "streck_tid": "2026-12-19T09:30:34Z",
+   "streck_tid": "2026-12-19T13:00:36Z",
    "varde": {
-    "1": 0.0819,
+    "1": 0.0915,
     "X": -0.022,
-    "2": -0.0599
+    "2": -0.0696
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.2786,
-    "X": 0.2923,
-    "2": 0.4291
+    "1": 0.2783,
+    "X": 0.2924,
+    "2": 0.4293
    },
    "varde_tips": {
-    "1": 0.0586,
-    "X": 0.0023,
-    "2": -0.0609
+    "1": 0.0683,
+    "X": 0.0024,
+    "2": -0.0707
    },
    "odds": {
     "antal_bolag": 41,
@@ -4197,7 +4197,7 @@
      {
       "bolag": "pinnacle",
       "1": 3.25,
-      "X": 3.58,
+      "X": 3.59,
       "2": 2.25
      },
      {
@@ -4220,7 +4220,7 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 3.3,
+      "1": 3.35,
       "X": 3.7,
       "2": 2.3
      },
@@ -4262,7 +4262,7 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 3.3,
+      "1": 3.35,
       "X": 3.7,
       "2": 2.3
      }
@@ -4340,7 +4340,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Wolves är favoriter enligt oddsen, men svenska folket streckar dem ännu hårdare. Norwich är obesegrade i tio matcher och flera experter förespråkar en helgardering i denna öppna match.",
+   "kommentar": "Wolverhampton är knappa knappa favoriter på bortaplan med 43 % mot Norwich 30 %. Svenska folket överstreckar Wolves till 50 %, och matchen helgarderas av flera.",
    "lagkoll": {
     "chans": {
      "1": 0.28,
@@ -4765,113 +4765,113 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.6022,
-    "X": 0.216,
-    "2": 0.1818
+    "1": 0.6085,
+    "X": 0.2098,
+    "2": 0.1817
    },
    "chans_kalla": "modell",
    "streck": {
     "1": 74.0,
-    "X": 16.0,
-    "2": 10.0
+    "X": 17.0,
+    "2": 9.0
    },
-   "streck_tid": "2026-12-19T10:30:34Z",
+   "streck_tid": "2026-12-19T13:00:36Z",
    "varde": {
-    "1": -0.1378,
-    "X": 0.056,
-    "2": 0.0818
+    "1": -0.1315,
+    "X": 0.0398,
+    "2": 0.0917
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.7751,
-    "X": 0.1211,
-    "2": 0.1038
+    "1": 0.7795,
+    "X": 0.1173,
+    "2": 0.1033
    },
    "varde_tips": {
-    "1": 0.0351,
-    "X": -0.0389,
-    "2": 0.0038
+    "1": 0.0395,
+    "X": -0.0527,
+    "2": 0.0133
    },
    "odds": {
     "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.56,
-     "X": 4.3,
-     "2": 5.12
+     "1": 1.54,
+     "X": 4.43,
+     "2": 5.13
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.58,
-      "X": 4.59,
-      "2": 5.48
+      "1": 1.56,
+      "X": 4.75,
+      "2": 5.4
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.61,
-      "X": 4.3,
-      "2": 5.6
+      "1": 1.58,
+      "X": 4.4,
+      "2": 5.75
      },
      {
       "bolag": "betsson",
-      "1": 1.55,
-      "X": 4.3,
+      "1": 1.52,
+      "X": 4.5,
       "2": 5.35
      },
      {
       "bolag": "nordicbet",
-      "1": 1.56,
-      "X": 4.34,
-      "2": 5.41
+      "1": 1.53,
+      "X": 4.56,
+      "2": 5.39
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 1.6,
-      "X": 4.8,
-      "2": 5.7
+      "X": 4.9,
+      "2": 5.6
      },
      {
       "bolag": "williamhill",
-      "1": 1.57,
-      "X": 4.0,
+      "1": 1.55,
+      "X": 4.2,
       "2": 5.0
      },
      {
       "bolag": "coolbet",
-      "1": 1.57,
-      "X": 4.4,
-      "2": 5.25
+      "1": 1.56,
+      "X": 4.5,
+      "2": 5.0
      },
      {
       "bolag": "marathonbet",
-      "1": 1.57,
-      "X": 4.25,
-      "2": 4.95
+      "1": 1.53,
+      "X": 4.45,
+      "2": 5.1
      },
      {
       "bolag": "sport888",
-      "1": 1.57,
-      "X": 4.0,
+      "1": 1.53,
+      "X": 4.2,
       "2": 5.0
      },
      {
       "bolag": "betano_uk",
-      "1": 1.5,
-      "X": 4.2,
-      "2": 4.5
+      "1": 1.47,
+      "X": 4.33,
+      "2": 4.4
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.51,
-      "X": 4.25,
+      "1": 1.49,
+      "X": 4.4,
       "2": 5.0
      },
      {
       "bolag": "betfair_ex_uk",
       "1": 1.6,
-      "X": 4.8,
-      "2": 5.7
+      "X": 4.9,
+      "2": 5.6
      }
     ]
    },
@@ -4940,22 +4940,21 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Southampton är klara favoriter till 60 % chans men streckas högt på 74 %. Flertalet tipsare spikar ettan trots svag form, men varnande röster höjs för Blackburn.",
+   "kommentar": "Southampton är klara favoriter med 61 % i chans men streckas till hela 74 %. Flertalet tipsare spikar ändå ettan tack vare starkt hemmafacit.",
    "lagkoll": {
     "chans": {
-     "1": 0.58,
-     "X": 0.22,
-     "2": 0.2
+     "1": 0.63,
+     "X": 0.2,
+     "2": 0.17
     },
     "skrallrisk": "låg",
-    "motivering": "Southampton är extremt starka hemma men deras senaste skadebesked och form sviker något. Blackburn har en omfattande skadelista som gör det svårt att tro på en skräll trots Southamptons utmaningar.",
+    "motivering": "Southampton är seriens starkaste hemmalag och ställs mot ett skadedrabbat Blackburn som har det svårt på bortaplan.",
     "faktorer": [
-     "Southampton är obesegrade hemma (8-2-0)",
-     "Nyckelspelaren Flynn Downes saknas för Southampton",
-     "Extremt omfattande skadelista hos Blackburn",
-     "Southampton har sviktande form trots starkt hemmafacit"
+     "Southampton är obesegrade på hemmaplan",
+     "Blackburn saknar flera spelare inklusive Afolayan",
+     "Southampton har seriens bästa hemmafacit"
     ],
-    "tid": "2026-12-19T09:41:29Z",
+    "tid": "2026-12-19T13:02:18Z",
     "hemma": {
      "tabell": {
       "plats": 7,
@@ -5410,47 +5409,47 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.3939,
-    "X": 0.292,
-    "2": 0.314
+    "1": 0.3929,
+    "X": 0.293,
+    "2": 0.3141
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 47.0,
+    "1": 48.0,
     "X": 28.0,
-    "2": 25.0
+    "2": 24.0
    },
-   "streck_tid": "2026-12-19T11:30:36Z",
+   "streck_tid": "2026-12-19T13:00:36Z",
    "varde": {
-    "1": -0.0761,
-    "X": 0.012,
-    "2": 0.064
+    "1": -0.0871,
+    "X": 0.013,
+    "2": 0.0741
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5075,
-    "X": 0.2363,
-    "2": 0.2562
+    "1": 0.5065,
+    "X": 0.2372,
+    "2": 0.2563
    },
    "varde_tips": {
-    "1": 0.0375,
-    "X": -0.0437,
-    "2": 0.0062
+    "1": 0.0265,
+    "X": -0.0428,
+    "2": 0.0163
    },
    "odds": {
     "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 2.37,
-     "X": 3.21,
+     "X": 3.2,
      "2": 2.97
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 2.49,
-      "X": 3.33,
-      "2": 3.05
+      "X": 3.31,
+      "2": 3.06
      },
      {
       "bolag": "svenskaspel",
@@ -5472,7 +5471,7 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.54,
+      "1": 2.56,
       "X": 3.3,
       "2": 3.2
      },
@@ -5484,8 +5483,8 @@
      },
      {
       "bolag": "coolbet",
-      "1": 2.4,
-      "X": 3.25,
+      "1": 2.45,
+      "X": 3.15,
       "2": 2.95
      },
      {
@@ -5502,7 +5501,7 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 2.2,
+      "1": 2.25,
       "X": 3.12,
       "2": 2.8
      },
@@ -5592,7 +5591,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Wrexham är knappa favoriter med 39 % chans mot QPR. Svenska folket streckar ettan något högre till 47 %, och de flesta tipsare lutar åt hemmaseger.",
+   "kommentar": "Wrexham är knappa knappa favoriter med 39 % chans mot QPR:s 31 %. Svenska folket streckar ettan på 48 %, och flera tipsare garderar med X eller 2.",
    "lagkoll": {
     "chans": {
      "1": 0.44,
@@ -6004,9 +6003,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.3911,
-    "X": 0.2756,
-    "2": 0.3333
+    "1": 0.3898,
+    "X": 0.2753,
+    "2": 0.3349
    },
    "chans_kalla": "modell",
    "streck": {
@@ -6016,35 +6015,35 @@
    },
    "streck_tid": "2026-12-19T09:30:34Z",
    "varde": {
-    "1": -0.0889,
-    "X": 0.0056,
-    "2": 0.0833
+    "1": -0.0902,
+    "X": 0.0053,
+    "2": 0.0849
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3848,
-    "X": 0.2886,
-    "2": 0.3267
+    "1": 0.3836,
+    "X": 0.2882,
+    "2": 0.3282
    },
    "varde_tips": {
-    "1": -0.0952,
-    "X": 0.0186,
-    "2": 0.0767
+    "1": -0.0964,
+    "X": 0.0182,
+    "2": 0.0782
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.39,
+     "1": 2.4,
      "X": 3.39,
-     "2": 2.79
+     "2": 2.78
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.39,
-      "X": 3.55,
-      "2": 2.97
+      "1": 2.48,
+      "X": 3.53,
+      "2": 2.86
      },
      {
       "bolag": "svenskaspel",
@@ -6067,8 +6066,8 @@
      {
       "bolag": "betfair_ex_eu",
       "1": 2.52,
-      "X": 3.55,
-      "2": 3.0
+      "X": 3.6,
+      "2": 2.98
      },
      {
       "bolag": "williamhill",
@@ -6098,19 +6097,19 @@
       "bolag": "betano_uk",
       "1": 2.25,
       "X": 3.3,
-      "2": 2.55
+      "2": 2.6
      },
      {
       "bolag": "betfair_ex_uk",
       "1": 2.52,
-      "X": 3.55,
-      "2": 3.0
+      "X": 3.6,
+      "2": 2.98
      },
      {
       "bolag": "betfair_sb_uk",
       "1": 2.38,
-      "X": 3.5,
-      "2": 2.88
+      "X": 3.4,
+      "2": 2.8
      }
     ]
    },
@@ -6183,18 +6182,18 @@
    "lagkoll": {
     "chans": {
      "1": 0.36,
-     "X": 0.28,
-     "2": 0.36
+     "X": 0.29,
+     "2": 0.35
     },
     "skrallrisk": "medel",
-    "motivering": "Notts County är formstarka och underpresterar enligt underliggande statistik, medan Leyton Orient har en svagare defensiv trots hemmasviten. Jag justerar upp bortalagets chanser något på bekostnad av hemmalaget.",
+    "motivering": "Notts County har stark form och underskattas något av marknaden trots tunga avbräck, medan Leyton Orient överpresterat poängmässigt.",
     "faktorer": [
-     "Leyton Orient har inte hållit nollan på sju matcher",
-     "Notts County förlorat endast en av de åtta senaste",
-     "Notts County saknar viktiga Conor Grant",
-     "Leyton Orient har vunnit fyra raka hemmamatcher"
+     "Notts County har fin form med endast en förlust på åtta matcher",
+     "Leyton Orient har tagit fler poäng än förtjänat",
+     "Notts County saknar viktiga spelare som Conor Grant och Cal Roberts",
+     "Leyton Orient har fyra raka hemmamatcher med seger"
     ],
-    "tid": "2026-12-19T09:41:29Z",
+    "tid": "2026-12-19T13:02:18Z",
     "hemma": {
      "tabell": {
       "plats": 11,
@@ -6463,9 +6462,9 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.3882,
-    "X": 0.255,
-    "2": 0.3569
+    "1": 0.3899,
+    "X": 0.2555,
+    "2": 0.3546
    },
    "chans_kalla": "modell",
    "streck": {
@@ -6475,35 +6474,35 @@
    },
    "streck_tid": "2026-12-19T11:30:36Z",
    "varde": {
-    "1": -0.0218,
-    "X": 0.015,
-    "2": 0.0069
+    "1": -0.0201,
+    "X": 0.0155,
+    "2": 0.0046
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.395,
-    "X": 0.2199,
-    "2": 0.3851
+    "1": 0.3968,
+    "X": 0.2204,
+    "2": 0.3829
    },
    "varde_tips": {
-    "1": -0.015,
-    "X": -0.0201,
-    "2": 0.0351
+    "1": -0.0132,
+    "X": -0.0196,
+    "2": 0.0329
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.39,
-     "X": 3.65,
-     "2": 2.61
+     "1": 2.38,
+     "X": 3.64,
+     "2": 2.62
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.53,
-      "X": 3.83,
-      "2": 2.63
+      "1": 2.46,
+      "X": 3.79,
+      "2": 2.74
      },
      {
       "bolag": "svenskaspel",
@@ -6525,9 +6524,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.58,
+      "1": 2.54,
       "X": 3.85,
-      "2": 2.78
+      "2": 2.76
      },
      {
       "bolag": "williamhill",
@@ -6561,9 +6560,9 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.58,
+      "1": 2.54,
       "X": 3.85,
-      "2": 2.78
+      "2": 2.76
      },
      {
       "bolag": "betfair_sb_uk",
@@ -6631,7 +6630,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Oddsmässigt är det i princip helt jämnt mellan Reading och Leicester. Strecken följer chanserna väl, och experterna är splittrade med både helgarderingar och gafflar.",
+   "kommentar": "Oddsen ser matchen som helt vidöppen med 39 % för Reading och 35 % för Leicester. Strecken följer oddsen väl och flera experter rekommenderar helgardering.",
    "lagkoll": {
     "chans": {
      "1": 0.36,
@@ -6953,47 +6952,47 @@
    "land": "England",
    "avspark": "2026-12-19T15:00:00Z",
    "chans": {
-    "1": 0.4239,
-    "X": 0.2684,
-    "2": 0.3077
+    "1": 0.4261,
+    "X": 0.2679,
+    "2": 0.306
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 57.0,
-    "X": 27.0,
+    "1": 56.0,
+    "X": 28.0,
     "2": 16.0
    },
-   "streck_tid": "2026-12-19T11:30:36Z",
+   "streck_tid": "2026-12-19T13:00:36Z",
    "varde": {
-    "1": -0.1461,
-    "X": -0.0016,
-    "2": 0.1477
+    "1": -0.1339,
+    "X": -0.0121,
+    "2": 0.146
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4438,
-    "X": 0.2694,
-    "2": 0.2869
+    "1": 0.4459,
+    "X": 0.2688,
+    "2": 0.2853
    },
    "varde_tips": {
-    "1": -0.1262,
-    "X": -0.0006,
-    "2": 0.1269
+    "1": -0.1141,
+    "X": -0.0112,
+    "2": 0.1253
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.2,
+     "1": 2.19,
      "X": 3.48,
      "2": 3.02
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.22,
-      "X": 3.6,
-      "2": 3.25
+      "1": 2.23,
+      "X": 3.55,
+      "2": 3.27
      },
      {
       "bolag": "svenskaspel",
@@ -7015,15 +7014,15 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.36,
+      "1": 2.3,
       "X": 3.65,
-      "2": 3.25
+      "2": 3.3
      },
      {
       "bolag": "williamhill",
-      "1": 2.15,
+      "1": 2.1,
       "X": 3.3,
-      "2": 3.0
+      "2": 3.1
      },
      {
       "bolag": "coolbet",
@@ -7039,9 +7038,9 @@
      },
      {
       "bolag": "sport888",
-      "1": 2.2,
+      "1": 2.15,
       "X": 3.3,
-      "2": 3.0
+      "2": 3.1
      },
      {
       "bolag": "betano_uk",
@@ -7051,14 +7050,14 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.36,
+      "1": 2.3,
       "X": 3.65,
-      "2": 3.25
+      "2": 3.3
      },
      {
       "bolag": "betfair_sb_uk",
       "1": 2.2,
-      "X": 3.5,
+      "X": 3.4,
       "2": 3.1
      }
     ]
@@ -7121,7 +7120,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Wigan är favoriter med 42 % chans men överstreckas rejält till 57 % av svenska folket. Det ger fint värde på tvåan som rekommenderas av flera.",
+   "kommentar": "Wigan är favoriter på oddsen med 43 % men överstreckas till 56 %. Flera tipsare går emot folket och lyfter fram Peterborough som en potentiell skräll.",
    "lagkoll": {
     "chans": {
      "1": 0.4,
@@ -11130,19 +11129,19 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 3,
+   "lyckade": 4,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 3
+    "gemini-3.5-flash-lite": 4
    },
    "tokens": {
     "gemini-3.5-flash-lite": {
-     "in": 7217,
-     "ut": 879
+     "in": 9950,
+     "ut": 1281
     }
    },
    "stoppad": null,
-   "tid": "2026-12-19T11:31:24Z"
+   "tid": "2026-12-19T13:02:22Z"
   },
   "ai_dygn": {
    "datum": "2026-12-19",
@@ -11163,15 +11162,15 @@
      "ut": 730
     },
     "gemini-3.5-flash-lite": {
-     "anrop": 14,
-     "in": 41048,
-     "ut": 6108
+     "anrop": 18,
+     "in": 50998,
+     "ut": 7389
     }
    }
   },
   "odds": {
-   "kvar": 344,
-   "tid": "2026-12-19T11:31:16Z"
+   "kvar": 338,
+   "tid": "2026-12-19T13:01:32Z"
   }
  },
  "tipsare_form": [
