@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-27T11:02:06Z",
+ "genererad": "2026-12-27T11:04:25Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -27,27 +27,31 @@
   }
  },
  "summering": {
-  "rubrik": "Knappa favoriter och höga utdelningar",
-  "sammanfattning": "Omgången var svårartad med endast fyra rätta oddsfavoriter och fyra folkfavoriter, vilket kan jämföras med en vanlig omgång. Många favoriter föll eller kryssade, vilket resulterade i en hög utdelning på 4 333 333 kr för 13 rätt. Omsättningen landade på drygt 52 miljoner kronor.",
+  "rubrik": "Svår omgång när tunga favoriter föll",
+  "sammanfattning": "Det var en svår omgång där folkets favoriter endast räckte till 4 rätt, vilket är lägre än de 6.3 som är genomsnittet för en vanlig omgång. Flera tunga favoriter föll vilket ledde till få vinnare på 13 rätt och en utdelning som stannade på 4333333 kr, klart över medianen.",
   "matcher": [
    {
+    "nr": 3,
+    "text": "Resultatet blev 2, vilket gick emot odds och streck där 1 var stor favorittippad. Lagfakta talade för resultatet då Everton hade tre raka matcher utan seger."
+   },
+   {
     "nr": 2,
-    "text": "Hull och Liverpool spelade 1-1, vilket var en skräll mot odds (65 %) och streck (68 %). Hulls fina hemmafacit pekade dock mot att de kunde störa."
-   },
-   {
-    "nr": 11,
-    "text": "Stoke föll hemma med 1-2 mot Wrexham trots en chans på 42 % och 51 % på strecket. Wrexhams svaga bortaform till trots gick tvåan in."
-   },
-   {
-    "nr": 10,
-    "text": "Lincoln och West Bromwich kryssade mållöst. WBA var stora favoriter på 47 % och 61 %, men Lincolns formkurva under nya tränaren pekade mot ett kryss."
+    "text": "Matchen slutade X, vilket var en skräll mot odds och streck där 2 var massor streckad. Lagfakta pekade ändå lite åt resultatet eftersom Hull var obesegrade på hemmaplan."
    },
    {
     "nr": 6,
-    "text": "Ipswich och Brentford spelade 0-0. Brentford var klara favoriter på 57 % och 66 %, men Ipswich kaos och tränarbyte kan ha bidragit till krysset."
+    "text": "Det blev X i en match där 2 var stor favorittippad av både folk och odds. Inget i förväg tydde särskilt på detta då lagfakta pekade varken eller."
+   },
+   {
+    "nr": 9,
+    "text": "Resultatet blev 1, vilket var oväntat då 2 var streckad som favoriter. Även om lagfakta pekade mot resultatet på grund av Charltons hemmaform fanns det tunga skador i truppen."
+   },
+   {
+    "nr": 11,
+    "text": "Matchen slutade 2 trots att Stoke var favoriter på både odds och streck. Lagfakta talade mot resultatet då Stoke kom med fem raka hemmasegrar."
    }
   ],
-  "skapad": "2026-12-27T11:02:06Z"
+  "skapad": "2026-12-27T11:04:25Z"
  },
  "matcher": [
   {
@@ -10991,42 +10995,27 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 8,
+   "lyckade": 1,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 4,
-    "gemini-3.1-flash-lite": 4
+    "gemini-3.5-flash-lite": 1
    },
    "tokens": {
     "gemini-3.5-flash-lite": {
-     "in": 4772,
-     "ut": 2938
-    },
-    "gemini-3.1-flash-lite": {
-     "in": 4352,
-     "ut": 2989
+     "in": 6890,
+     "ut": 401
     }
    },
    "stoppad": null,
-   "tid": "2026-12-26T20:01:48Z"
+   "tid": "2026-12-27T11:02:07Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-26",
+   "datum": "2026-12-27",
    "modeller": {
     "gemini-3.5-flash-lite": {
-     "anrop": 23,
-     "in": 66860,
-     "ut": 13241
-    },
-    "gemini-3.1-flash-lite": {
-     "anrop": 52,
-     "in": 235507,
-     "ut": 56300
-    },
-    "gemini-3.6-flash": {
-     "anrop": 8,
-     "in": 58100,
-     "ut": 6318
+     "anrop": 1,
+     "in": 6890,
+     "ut": 401
     }
    }
   },
