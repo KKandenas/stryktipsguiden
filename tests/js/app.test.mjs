@@ -109,3 +109,28 @@ test("appen faller tillbaka på exempelkupongen när kupong.json saknas", async 
     miljo.avsluta();
   }
 });
+
+test("Förra omgången visar AI-summeringen, matchfakta och märkena AI upp och AI ner", async () => {
+  const k = kupong("avgjord");
+  const m = k.matcher[1];
+  m.matchfakta = { skott: [19, 8], pa_mal: [5, 3], roda: [0, 1] };
+  m.ai_marken = [{ lag: "borta", riktning: "ner", fore: 0.31, efter: 0.27, skal: ["form"] }];
+  const utan = await laddaApp(k, "", k);
+  await utan.navigera("#rattning");
+  assert.equal($(utan, "r-summering").hidden, true);
+  utan.avsluta();
+
+  const med = { ...k, summering: { rubrik: "Svår omgång", sammanfattning: "Favoriter föll.",
+    matcher: [{ nr: 2, text: "Oväntat kryss." }], skapad: "2026-10-10T20:00:00Z" } };
+  const miljo = await laddaApp(k, "", med);
+  try {
+    await miljo.navigera("#rattning");
+    assert.equal(felText(miljo), "");
+    const text = $(miljo, "r-summering-innehall").textContent;
+    assert.match(text, /Svår omgång.*Favoriter föll\..*Rätt av 13 med \d+ rad.*Oväntat kryss\./);
+    assert.ok(text.includes(`Skott 19–8 · på mål 5–3 · utvisning: ${m.bortalag}`));
+    assert.ok($(miljo, "r-matcher").textContent.includes(`AI ner ${m.bortalag}`));
+  } finally {
+    miljo.avsluta();
+  }
+});

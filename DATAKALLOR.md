@@ -79,6 +79,9 @@ Efter spelstopp ligger slutstrecken kvar i `svenskaFolket`, så de går att häm
 
 ## football-data.co.uk (matcher utanför kupongen och serietabeller)
 
+**Får inte skickas till AI.** robots.txt tillåter vanlig hämtning men spärrar AI (bland annat Google-Extended,
+kontrollerat 27 december 2026). Resultat, odds, skott och röda kort används bara i egna beräkningar och som fakta i appen.
+
 Målen (`FTHG`/`FTAG`) sparas också (migrering 019) och används till serietabellerna totalt, hemma och borta
 under matchens flik Tabell (`pipeline/serietabell.py`). Poängavdrag tas från BBC:s tabell.
 Allsvenskan (`SWE`) ligger i en egen fil med alla säsonger, `https://www.football-data.co.uk/new/SWE.csv`, med

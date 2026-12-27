@@ -32,11 +32,11 @@ export function kupong(status) {
 let korning = 0;
 
 /** Laddar appen med kupong.json = k. Varje körning får en egen instans av app.js (egen query-sträng). */
-export async function laddaApp(k, sok = "") {
+export async function laddaApp(k, sok = "", senaste = SENASTE) {
   const miljo = installera({
     html: HTML,
     url: `https://exempel.test/${sok}`,
-    filer: { "kupong.json": k, "exempel-kupong.json": EXEMPEL, "historik.json": HISTORIK, "senaste.json": SENASTE },
+    filer: { "kupong.json": k, "exempel-kupong.json": EXEMPEL, "historik.json": HISTORIK, "senaste.json": senaste },
   });
   await import(new URL(`app.js?rok=${++korning}`, DOCS));
   await miljo.vanta();

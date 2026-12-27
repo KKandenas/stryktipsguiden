@@ -106,7 +106,15 @@ Gjord 8 december 2026 efter 8 avgjorda omgångar (4975–4982). Inget motiverar 
   oftare rätt (bettingstugan 1 mot 6). Övriga sajter har 78–91 matcher (gamblingcabin 30, dagensbastaspel 7);
   inget tyder på högre vikt. Ses över igen i mars–april.
 
+### AI upp, AI ner och omgångssummering (byggt 27 december 2026)
+- Lag vars vinstchans Lagkoll flyttat minst 3 procentenheter märks i appen. Märket styr inget nytt; det visar bara
+  det som redan ligger i förslaget Lagkoll.
+- Läget vid start (104 matcher): AI upp 37 lag, 18 segrar mot väntade 16,6. AI ner 35 lag, 8 mot väntade 13,7.
+  Vid gränsen 4 procentenheter syns ingen effekt (15 lag, 6 mot 6,0), så det kan vara slump.
+- Förra omgången får en AI-summering när omgången är avgjord, med skott och röda kort som fakta bredvid.
+
 ### Mars–april 2027 (ungefär en halv säsong): beslut om Lagkoll
+- [ ] Har AI ner tillfört något utöver oddsen? Testa då AI ner på favoriten som filter när Skrällchans väljer.
 - [ ] Med cirka 300 jämförbara matcher: behåll Lagkoll som eget förslag, väg in den i Oddsen eller ta bort den.
 - [ ] Testa Lagkollens skrällrisk (låg/medel/hög) som filter när Skrällchans väljer skrällar.
 - [ ] Vilka nyheter är värda något? Med `lagfakta_historik`, `lagkoll_historik` (från 25 oktober 2026, med

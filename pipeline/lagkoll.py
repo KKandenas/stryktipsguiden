@@ -39,6 +39,7 @@ SKRALLRISKER = ("låg", "medel", "hög")
 FAKTORTYPER = ("nyckelspelare_borta", "ovrig_franvaro", "tranarbyte", "form", "tabell", "tat_matchning",
                "motivation", "ovrigt")
 MAX_DELAR = 6
+MARKE_GRANS = 0.03         # så mycket ska vinstchansen ha flyttats för märket AI upp eller AI ner
 
 SYSTEM = """Du är en noggrann fotbollsanalytiker som hjälper till med Stryktipset.
 
@@ -363,6 +364,46 @@ def nyheter(conn: sqlite3.Connection, match: sqlite3.Row, nu: Optional[str] = No
     if not any(v["franvaro"] or v["sammanhang"] or v["tranarbyte"] for v in ut.values()):
         return None
     return ut
+
+
+def markning(odds: Optional[list], p: tuple, delar: Optional[list] = None) -> List[dict]:
+    """"AI upp" och "AI ner": lag vars vinstchans Lagkoll flyttat minst MARKE_GRANS från oddsen vid analysen.
+    [{"lag": "hemma"/"borta", "riktning": "upp"/"ner", "fore", "efter", "skal": [faktortyper]}]"""
+    if not odds:
+        return []
+    ut = []
+    for lag, i, tecken in (("hemma", 0, "1"), ("borta", 2, "2")):
+        d = p[i] - odds[i]
+        if abs(d) < MARKE_GRANS - 1e-9:
+            continue
+        upp = d > 0
+        skal = [x["typ"] for x in sorted(delar or [], key=lambda x: -x["procentenheter"])
+                if (x["gynnar"] == tecken) == upp and x["typ"] != "ovrigt" and x["procentenheter"] > 0]
+        ut.append({"lag": lag, "riktning": "upp" if upp else "ner", "fore": round(odds[i], 4),
+                   "efter": round(p[i], 4), "skal": list(dict.fromkeys(skal))[:2]})
+    return ut
+
+
+def markning_for(conn: sqlite3.Connection, match_id: int) -> List[dict]:
+    r = conn.execute("SELECT odds, p1, px, p2, delar FROM lagkoll WHERE match_id = ?", (match_id,)).fetchone()
+    return markning(json.loads(r[0]), (r[1], r[2], r[3]), json.loads(r[4] or "[]")) if r and r[0] else []
+
+
+def markningsstatistik(conn: sqlite3.Connection) -> Optional[dict]:
+    """Hur de märkta lagen gått: {"upp"/"ner": {"antal", "vann", "vantat"}}, där "vantat" är antalet segrar
+    enligt oddsen vid analysen."""
+    ut = {k: {"antal": 0, "vann": 0, "vantat": 0.0} for k in ("upp", "ner")}
+    for r in conn.execute("""SELECT m.resultat, l.odds, l.p1, l.px, l.p2 FROM lagkoll l JOIN matcher m ON m.id = l.match_id
+                             JOIN omgangar o ON o.id = m.omgang_id
+                             WHERE m.resultat IS NOT NULL AND l.odds IS NOT NULL AND o.installd = 0"""):
+        for x in markning(json.loads(r[1]), (r[2], r[3], r[4])):
+            u = ut[x["riktning"]]
+            u["antal"] += 1
+            u["vann"] += r[0] == ("1" if x["lag"] == "hemma" else "2")
+            u["vantat"] += x["fore"]
+    if not any(u["antal"] for u in ut.values()):
+        return None
+    return {k: {**u, "vantat": round(u["vantat"], 1)} for k, u in ut.items()}
 
 
 def for_export(conn: sqlite3.Connection, match_id: int) -> Optional[dict]:

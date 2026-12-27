@@ -29,9 +29,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import config, db, expertarkiv, expertteman, export, halsa, lagkoll, lagring, schema, sidomatcher, tipsinsamling
+from . import config, db, expertarkiv, expertteman, export, halsa, lagkoll, lagring, matchfakta, schema, sidomatcher
+from . import tipsinsamling
 from .ai import klient as ai_klient
 from .ai import kommentarer as ai_kommentarer
+from .ai import omgangssummering
 from .http import HamtningsFel
 from .model import statistik
 from .model.modeller import (MODELLER, EnsembleModell, aktiv_modell, berakna_prognoser, framatmodeller,
@@ -328,6 +330,31 @@ def steg_kommentarer(conn) -> bool:
     return True
 
 
+def steg_matchfakta(conn) -> bool:
+    """Skott och röda kort för nyss avgjorda matcher (utan AI)."""
+    try:
+        n = matchfakta.uppdatera(conn)
+        if n:
+            log.info("Matchfakta: %d nya matcher", n)
+    except Exception as e:  # valfri källa – får aldrig stoppa pipelinen
+        log.exception("Matchfakta: oväntat fel: %s", e)
+    return True
+
+
+def steg_summering(conn) -> bool:
+    """AI-summering av senaste omgången, en gång när den är avgjord (sidan Förra omgången)."""
+    omgang_id = omgangssummering.saknar_summering(conn, nu_utc())
+    if omgang_id is None or not _ai_redo("Summering"):
+        return True
+    try:
+        with ai_klient.steg("Summering"):
+            omgangssummering.skriv(conn, ai_klient.anropa_json, export.bygg_kupong(conn, omgang_id))
+        log.info("Summering: omgång %s klar", omgang_id)
+    except Exception as e:  # nästa körning försöker igen
+        log.error("Summering: omgång %s: %s", omgang_id, e)
+    return True
+
+
 def steg_tabeller(conn) -> bool:
     """Ligatabeller med form för öppna omgångar (matchdetaljen visar dem hela veckan)."""
     try:
@@ -368,6 +395,8 @@ def kor_auto(conn) -> bool:
     steg_prognos(conn)
     steg_statistik(conn)
     steg_kommentarer(conn)
+    steg_matchfakta(conn)
+    steg_summering(conn)
     steg_tabeller(conn)
     steg_lagkoll(conn)
     spara_ai_status(conn)
@@ -426,7 +455,7 @@ def main(argv=None) -> int:
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="kommando", required=True)
     for namn in ("auto", "planerad", "svenskaspel", "odds", "resultat", "tips", "sidomatcher", "expertarkiv",
-                 "expertteman", "kommentarer", "lagkoll", "tabeller", "statistik",
+                 "expertteman", "kommentarer", "summering", "lagkoll", "tabeller", "statistik",
                  "migrera"):
         sub.add_parser(namn)
     b = sub.add_parser("backfill")
@@ -515,6 +544,7 @@ def main(argv=None) -> int:
         steg_tips(conn)
     elif args.kommando == "sidomatcher":
         steg_sidomatcher(conn)
+        steg_matchfakta(conn)
         kritiskt_ok = steg_statistik(conn, tvinga=True) and steg_export(conn)
     elif args.kommando == "expertarkiv":
         steg_expertarkiv(conn, max_sidor=expertarkiv.MAX_SIDOR)
@@ -522,6 +552,10 @@ def main(argv=None) -> int:
         steg_expertteman(conn, expertteman.MAX_PER_KORNING)
     elif args.kommando == "kommentarer":
         steg_kommentarer(conn)
+    elif args.kommando == "summering":
+        steg_matchfakta(conn)
+        steg_summering(conn)
+        kritiskt_ok = steg_export(conn)
     elif args.kommando == "tabeller":
         steg_tabeller(conn)
         kritiskt_ok = steg_export(conn)
@@ -534,7 +568,7 @@ def main(argv=None) -> int:
     elif args.kommando == "export":
         kritiskt_ok = steg_export(conn, args.omgang, args.till, args.dolj_resultat)
 
-    if args.kommando in ("tips", "kommentarer", "lagkoll"):
+    if args.kommando in ("tips", "kommentarer", "lagkoll", "summering"):
         spara_ai_status(conn)      # driftstatusen visar senaste AI-försöket även vid separata körningar
     conn.close()
     if not kritiskt_ok:

@@ -98,6 +98,34 @@ def tolka(text: str, sasong_: Optional[str] = None) -> List[Rad]:
     return ut
 
 
+def tolka_fakta(text: str) -> List[dict]:
+    """Skott, skott på mål och röda kort per match. Matcher utan skott hoppas över.
+
+    Får bara visas som fakta: sajten spärrar AI i robots.txt, så uppgifterna ska aldrig skickas till en AI-modell."""
+    def tal(rad, *kolumner):
+        try:
+            return tuple(int(rad[k]) for k in kolumner)
+        except (KeyError, TypeError, ValueError):
+            return None
+    ut = []
+    # Bara kolumnen Div kommer före Date, så ett BOM först i filen stör inte
+    for rad in csv.DictReader(io.StringIO(text)):
+        skott, d = tal(rad, "HS", "AS"), (rad.get("Date") or "").strip()
+        try:
+            datum = datetime.strptime(d, "%d/%m/%Y" if len(d) == 10 else "%d/%m/%y").date().isoformat()
+        except ValueError:
+            continue
+        if skott and rad.get("HomeTeam") and rad.get("AwayTeam"):
+            ut.append({"datum": datum, "hemma": rad["HomeTeam"].strip(), "borta": rad["AwayTeam"].strip(),
+                       "skott": skott, "pa_mal": tal(rad, "HST", "AST") or (None, None),
+                       "roda": tal(rad, "HR", "AR") or (0, 0)})
+    return ut
+
+
+def hamta_fakta(liga_kod: str, sasongskod: str) -> List[dict]:
+    return tolka_fakta(hamta_sida(f"{BAS}/{sasongskod}/{liga_kod}.csv", max_alder_h=12))
+
+
 def hamta(liga_kod: str, sasongskod: str) -> List[Rad]:
     if liga_kod in KALENDERAR:
         return tolka(hamta_sida(f"{BAS_NY}/{liga_kod}.csv", max_alder_h=12), sasongskod)

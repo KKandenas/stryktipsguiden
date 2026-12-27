@@ -15,8 +15,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&family=Caveat:wght@600&display=swap">
 <link rel="preload" as="image" href="bilder/tavla-mobil.webp" media="(max-width: 700px)">
 <link rel="preload" as="image" href="bilder/tavla.webp" media="(min-width: 701px)">
-<link rel="stylesheet" href="app.css?v=20261118a">
-<script type="module" src="app.js?v=20261118a"></script>
+<link rel="stylesheet" href="app.css?v=20261227a">
+<script type="module" src="app.js?v=20261227a"></script>
 </head>
 <body data-vy="kupong">
 <header class="topp">
@@ -157,7 +157,13 @@
         <div id="r-utdelning-innehall"></div>
       </section>
       </div>
-      <ol id="r-matcher" class="matcher" aria-label="Matcher i förra omgången"></ol>
+      <div class="matcher-kolumn">
+        <section id="r-summering" class="kort summering" aria-labelledby="r-summering-rubrik" hidden>
+          <h2 id="r-summering-rubrik" class="kort-rubrik">Varför gick det som det gick?</h2>
+          <div id="r-summering-innehall"></div>
+        </section>
+        <ol id="r-matcher" class="matcher" aria-label="Matcher i förra omgången"></ol>
+      </div>
     </div>
   </section>
 
@@ -454,6 +460,9 @@
         <p>Bedömningen visas under varje match, och du kan välja förslaget <b>Lagkoll</b> högst upp. Där Lagkoll
           inte har analyserat en match används Oddsen. Statistiksidan jämför Lagkoll med Oddsen när resultaten
           kommit in, men räkna med ungefär ett halvår innan jämförelsen säger något.</p>
+        <p>Märket <b>AI upp</b> eller <b>AI ner</b> vid ett lag betyder att Lagkoll har höjt eller sänkt lagets
+          vinstchans med minst 3 procentenheter jämfört med oddsen. Skälet står under fliken Lagen. Märket
+          påverkar bara förslaget Lagkoll, och hur ofta det haft rätt syns på statistiksidan.</p>
       </details>
       <details>
         <summary>Kan man vinna pengar med guiden?</summary>

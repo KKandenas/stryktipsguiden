@@ -21,6 +21,9 @@ Format (version 1), sannolikheter som andelar 0–1 och streck i procent:
       "tips":   [{"kalla": "Tio tidningars tips", "tecken": "1", "text": "5-1-4 av 10 tidningar",
                   "system": "1X" | null, "system_rader": 384 | null}],
       "kommentar": null,
+      "ai_marken": [{"lag": "hemma" | "borta", "riktning": "upp" | "ner", "fore": 0.41, "efter": 0.37,
+                     "skal": ["nyckelspelare_borta"]}],      # Lagkoll mot oddsen vid analysen
+      "matchfakta": {"skott": [19, 8], "pa_mal": [5, 3] | null, "roda": [0, 1]} | null,   # bara avgjorda
       "tabell": {"hemma"/"borta": {"plats", "antal_lag", "spelade", "poang", "form": "WWLDW" (senaste först)…} | null,
                  "kalla": "BBC Sport" | "Wikipedia"} | null,
       "lagnytt": {"hemma"/"borta": {"franvaro": [{"spelare", "orsak", "status", "nyckelspelare", "kalla", "tid"}],
@@ -64,7 +67,8 @@ import sqlite3
 from pathlib import Path
 from typing import Optional
 
-from . import config, lagkoll, serietabell
+from . import config, lagkoll, matchfakta, serietabell
+from .ai import omgangssummering
 from .model.modeller import (BOLAG_START, MODELLER, STANDARD_MODELL, STARTVIKT_TIPS, TIPSKALLOR, las_underlag,
                              las_vikter, vald_version)
 from .model.sannolikhet import varde
@@ -179,6 +183,8 @@ def bygg_kupong(conn: sqlite3.Connection, omgang_id: int, nu: Optional[str] = No
             "tabell": lagkoll.for_matchdetalj(conn, m),
             "serietabell": i_tabell.get(m["id"]),
             "lagnytt": lagkoll.nyheter(conn, m, nu),
+            "ai_marken": lagkoll.markning_for(conn, m["id"]),
+            "matchfakta": matchfakta.for_export(conn, m["id"]) if visa_resultat else None,
             "resultat": m["resultat"] if visa_resultat else None,
             "mal": (f"{m['mal_hemma']}-{m['mal_borta']}"
                     if visa_resultat and m["mal_hemma"] is not None else None),
@@ -209,6 +215,7 @@ def bygg_kupong(conn: sqlite3.Connection, omgang_id: int, nu: Optional[str] = No
             "utdelning": ({str(n): o[f"utdelning_{n}"] for n in (13, 12, 11, 10)} if visa_resultat else None),
             "vinnare": ({str(n): o[f"vinnare_{n}"] for n in (13, 12, 11, 10)} if visa_resultat else None),
         },
+        "summering": omgangssummering.for_export(conn, omgang_id) if visa_resultat else None,
         "matcher": matcher,
         "serietabeller": serietabeller,
         "statistik": bygg_statistik(conn, modell.version),
@@ -504,7 +511,8 @@ def bygg_statistik(conn: sqlite3.Connection, version: str, antal_omgangar: int =
     oddsvikt = round(v.w.get("odds", 1.0), 3) if v else 1.0
 
     return {"aktiv_modell": version, "modeller": modeller, "kallor": kallor, "ligor": ligor, "senaste": senaste,
-            "tipsare": tipsare, "tips_oddsvikt": oddsvikt, "per_ar": per_ar}
+            "tipsare": tipsare, "tips_oddsvikt": oddsvikt, "per_ar": per_ar,
+            "ai_marken": lagkoll.markningsstatistik(conn)}
 
 
 def skriv(kupong: dict, sokvag: Path, kompakt: bool = False) -> bool:

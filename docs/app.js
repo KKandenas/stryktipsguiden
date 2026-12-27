@@ -1,14 +1,14 @@
 import {
   BUDGETAR, TECKEN, VARDE_GRANS, VARDE_GRANS_OSAKER, antalRatt, normaliseraLasning, optimera, sammanfattning, skrallchanser,
   skrallKrav, skrallUnderlag, traffProfil,
-} from "./optimizer.js?v=20261118a";
-import * as konto from "./konto.js?v=20261118a";
+} from "./optimizer.js?v=20261227a";
+import * as konto from "./konto.js?v=20261227a";
 import {
   MAX_MEDLEMMAR, POSTTYPER, SPELFORMER, arGast, deltagarIds, farBokfora, farSpara, losId, namnPa, rakna, topplista, turFor,
   valideraGast, valideraPost,
-} from "./spelbolag.js?v=20261118a";
-import { andraTecken, antalRader, normaliseraEpost, sammanstall, skapaSpel, valideraSpel, MAX_DELNINGAR } from "./minaspel.js?v=20261118a";
-import { PREMIAR, backtesta, franAr, medLagkoll, osakerhet, rattFordelning } from "./backtest.js?v=20261118a";
+} from "./spelbolag.js?v=20261227a";
+import { andraTecken, antalRader, normaliseraEpost, sammanstall, skapaSpel, valideraSpel, MAX_DELNINGAR } from "./minaspel.js?v=20261227a";
+import { PREMIAR, backtesta, franAr, medLagkoll, osakerhet, rattFordelning } from "./backtest.js?v=20261227a";
 
 const $ = (id) => document.getElementById(id);
 const LAGRING = "stryktipshjalpen";
@@ -332,6 +332,16 @@ function skillnadMotAndra(kupong, resultat, budget, lasningar) {
   return { namn: FORSLAG[andra].namn, skiljer };
 }
 
+/** Etiketterna "AI upp Leeds" och "AI ner Everton": lag vars vinstchans Lagkoll flyttat minst 3 procentenheter. */
+function aiMarken(m) {
+  return (m.ai_marken || []).map((x) => el("span", { class: `chip ai-${x.riktning}`,
+    title: `Lagkoll: vinstchans ${procent(x.efter)} % mot oddsens ${procent(x.fore)} %`,
+    text: `AI ${x.riktning} ${x.lag === "hemma" ? m.hemmalag : m.bortalag}` }));
+}
+
+const FAKTORTEXT = { nyckelspelare_borta: "nyckelspelare borta", ovrig_franvaro: "frånvaro", tranarbyte: "tränarbyte",
+  form: "form", tabell: "tabelläge", tat_matchning: "tät matchning", motivation: "motivation" };
+
 /** Ritar kupongens matcher. interaktiv=false (rättningen): tecknen går inte att låsa. */
 function ritaMatcher(lista, kupong, resultat, lasningar, oppna, interaktiv, skillnad = null, alla = null) {
   lista.replaceChildren();
@@ -360,6 +370,7 @@ function ritaMatcher(lista, kupong, resultat, lasningar, oppna, interaktiv, skil
           v ? el("span", { class: `chip typ ${v.typ}`, text: v.typ }) : null,
           m.resultat ? el("span", { class: "chip resultat", text: slut.replace(" · ", "") }) : null,
           skrall ? el("span", { class: "chip skrall", text: `Skräll ${skrall.tecken}` }) : null,
+          ...aiMarken(m),
           emot ? el("span", { class: "chip emot", text: `${emot} tips emot` }) : null,
           skillnad?.skiljer[m.nr] ? el("span", { class: "chip annat", title: `${skillnad.namn} spelar ${[...skillnad.skiljer[m.nr]].join(", ")} på den här matchen`,
             text: `${KORTNAMN_FORSLAG[skillnad.namn] || skillnad.namn}: ${[...skillnad.skiljer[m.nr]].join("/")}` }) : null,
@@ -1915,6 +1926,11 @@ function lagkollPanel(m) {
     el("span", { class: "lagkoll-etikett", text: "test · styr bara förslaget Lagkoll" })));
   panel.append(el("p", { class: `lagkoll-risk risk-${lk.skrallrisk === "hög" ? "hog" : lk.skrallrisk === "medel" ? "medel" : "lag"}` },
     el("span", { class: "jamf-markor", "aria-hidden": "true" }), RISKTEXT[lk.skrallrisk] || lk.skrallrisk));
+  for (const x of m.ai_marken || []) {
+    const skal = x.skal.map((s) => FAKTORTEXT[s]).filter(Boolean);
+    panel.append(el("p", { class: "lagkoll-marke" }, el("span", { class: `chip ai-${x.riktning}`, text: `AI ${x.riktning}` }),
+      ` ${x.lag === "hemma" ? m.hemmalag : m.bortalag}: vinstchans ${procent(x.fore)} → ${procent(x.efter)}\u00a0%${skal.length ? ` (${skal.join(", ")})` : ""}`));
+  }
   if (lk.motivering) panel.append(el("p", { class: "lagkoll-text", text: lk.motivering }));
   if (lk.faktorer?.length) panel.append(el("ul", { class: "lagkoll-faktorer" }, ...lk.faktorer.map((f) => el("li", { text: f }))));
 
@@ -2207,6 +2223,20 @@ function renderaStatistik() {
       "och 2 på större – backtestet under Om du spelat varje vecka visar hur det hade gått." }));
   }
 
+  if (st.ai_marken) {
+    const { upp, ner } = st.ai_marken;
+    const rad = (namn, x) => el("tr", {}, el("td", { text: namn }), el("td", { class: "tal", text: String(x.antal) }),
+      el("td", { class: "tal", text: String(x.vann) }), el("td", { class: "tal", text: x.vantat.toFixed(1).replace(".", ",") }));
+    det.append(el("h3", { text: "AI upp och AI ner" }), el("table", { class: "stat-tabell" },
+      el("thead", {}, el("tr", {}, el("th", { text: "Märke" }), el("th", { class: "tal", text: "Lag" }),
+        el("th", { class: "tal", text: "Vann" }), el("th", { class: "tal", text: "Oddsen väntade" }))),
+      el("tbody", {}, rad("AI upp", upp), rad("AI ner", ner))));
+    det.append(el("p", { class: "forklaring-stat", text:
+      "Lag vars vinstchans Lagkoll höjt eller sänkt med minst 3 procentenheter. Märket har tillfört något om lagen med " +
+      "AI upp vinner oftare, och de med AI ner mer sällan, än oddsen väntade." +
+      (upp.antal + ner.antal < 200 ? " Underlaget är litet, så skillnaderna kan vara slump." : "") }));
+  }
+
   if (st.tipsare?.length) {
     det.append(el("h3", { text: "Tipsarnas vikt i förslaget Med experter" }));
     const t = el("table", { class: "stat-tabell" },
@@ -2389,9 +2419,49 @@ function renderaRattning() {
       "Rättningen gäller systemet som appen föreslog – vi vet inte vad du faktiskt lämnade in." +
       (omgang.frusen ? ` ${fryst(omgang)}` : "") }));
   }
+  renderaSummering(k);
   renderaUtdelning(omgang, res.ok ? rattFordelning(res.val, k.matcher.map((m) => m.resultat || "?")) : null);
   ritaMatcher($("r-matcher"), { ...k, matcher: matcherEnligtKalla(k) }, res, lasningar, state.rOppna, false,
     skillnadMotAndra(k, res, state.rBudget, lasningar), allaForslagsVal(k, state.rBudget, lasningar));
+}
+
+/** "Varför gick det som det gick?": AI:ns summering, så gick förslagen och skott/röda kort. Skotten kommer från
+ *  football-data.co.uk, som spärrar AI – de visas som fakta och ingår inte i AI:ns underlag. */
+function renderaSummering(k) {
+  const s = k.summering;
+  $("r-summering").hidden = !s;
+  if (!s) return;
+  const box = $("r-summering-innehall");
+  box.replaceChildren(s.rubrik ? el("p", { class: "summering-rubrik", text: s.rubrik }) : "",
+    el("p", { text: s.sammanfattning }));
+
+  const alla = allaForslagsVal(k, state.rBudget, {});
+  const ratt = CHANSRADER.filter(([f]) => alla[f]).map(([f, namn]) =>
+    [namn, k.matcher.filter((m) => m.resultat && alla[f][m.nr]?.includes(m.resultat)).length]);
+  if (ratt.length) {
+    box.append(el("h3", { text: `Rätt av 13 med ${state.rBudget} ${state.rBudget === 1 ? "rad" : "rader"}` }),
+      el("ul", { class: "summering-forslag" }, ...ratt.map(([namn, n]) => el("li", {}, el("b", { text: String(n) }), el("span", { text: namn })))));
+  }
+
+  const matcher = s.matcher.map((x) => [k.matcher.find((m) => m.nr === x.nr), x.text]).filter(([m]) => m);
+  if (matcher.length) {
+    box.append(el("h3", { text: "Matcherna som avgjorde" }), el("ul", { class: "summering-matcher" }, ...matcher.map(([m, text]) =>
+      el("li", {}, el("b", { text: `${m.nr}. ${m.hemmalag} – ${m.bortalag} ${m.mal ? m.mal.replace("-", "–") : ""} (${m.resultat})` }),
+        el("p", { text }), m.matchfakta ? el("p", { class: "dampad liten", text: matchfaktaText(m) }) : null))));
+  }
+  const medFakta = matcher.some(([m]) => m.matchfakta);
+  box.append(el("p", { class: "dampad liten", text: "Skriven av AI utifrån odds, streck, tips, lagnyheter och resultat. " +
+    "AI:n har inte sett matcherna och kan ha fel. " + (medFakta ? "Skott och utvisningar kommer från football-data.co.uk och är inte AI:ns underlag."
+      : "Skott och utvisningar läggs till när de har publicerats, oftast inom några dagar.") }));
+}
+
+/** "Skott 19–8 · på mål 5–3 · utvisning: Everton" */
+function matchfaktaText(m) {
+  const f = m.matchfakta;
+  const roda = [[m.hemmalag, f.roda[0]], [m.bortalag, f.roda[1]]].filter(([, n]) => n)
+    .map(([lag, n]) => (n > 1 ? `${lag} (${n})` : lag));
+  return [`Skott ${f.skott.join("–")}`, f.pa_mal && `på mål ${f.pa_mal.join("–")}`, roda.length && `utvisning: ${roda.join(", ")}`]
+    .filter(Boolean).join(" · ");
 }
 
 /** Utdelningstabell för en avgjord omgång: kr per rad, antal vinnare och vad systemet vann per nivå. */
