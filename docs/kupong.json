@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-27T11:04:25Z",
+ "genererad": "2026-12-27T11:06:15Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -27,31 +27,31 @@
   }
  },
  "summering": {
-  "rubrik": "Svår omgång när tunga favoriter föll",
-  "sammanfattning": "Det var en svår omgång där folkets favoriter endast räckte till 4 rätt, vilket är lägre än de 6.3 som är genomsnittet för en vanlig omgång. Flera tunga favoriter föll vilket ledde till få vinnare på 13 rätt och en utdelning som stannade på 4333333 kr, klart över medianen.",
+  "rubrik": "Svår omgång med få favoriter och hög utdelning",
+  "sammanfattning": "Det blev en svår omgång där folkets favoriter bara satt på 4 av 13 matcher, vilket kan jämföras med snnittet på 6,3. Flera tunga favoriter föll vilket sköt i höjden utdelningen för 13 rätt till 4,3 miljoner kronor, långt över medianen på 312 000 kronor.",
   "matcher": [
    {
     "nr": 3,
-    "text": "Resultatet blev 2, vilket gick emot odds och streck där 1 var stor favorittippad. Lagfakta talade för resultatet då Everton hade tre raka matcher utan seger."
+    "text": "Sunderland knep segern trots blott 13 % av strecken och 20 % chans. Evertons tre raka matcher utan seger kan ha bidragit."
    },
    {
     "nr": 2,
-    "text": "Matchen slutade X, vilket var en skräll mot odds och streck där 2 var massor streckad. Lagfakta pekade ändå lite åt resultatet eftersom Hull var obesegrade på hemmaplan."
+    "text": "Liverpool fick nöja sig med kryss trots 68 % av strecken och 65 % chans. Hulls hemmafacit med att vara obesegrade kan ha bidragit."
    },
    {
     "nr": 6,
-    "text": "Det blev X i en match där 2 var stor favorittippad av både folk och odds. Inget i förväg tydde särskilt på detta då lagfakta pekade varken eller."
+    "text": "Brentford streckades på 66 % med 57 % chans men fick bara kryss. Varken skador eller form tydde på det i förväg."
    },
    {
     "nr": 9,
-    "text": "Resultatet blev 1, vilket var oväntat då 2 var streckad som favoriter. Även om lagfakta pekade mot resultatet på grund av Charltons hemmaform fanns det tunga skador i truppen."
+    "text": "Charlton vann som skräll med 20 % av strecken och 25 % chans. Skador och form talade för ett annat resultat i förväg."
    },
    {
     "nr": 11,
-    "text": "Matchen slutade 2 trots att Stoke var favoriter på både odds och streck. Lagfakta talade mot resultatet då Stoke kom med fem raka hemmasegrar."
+    "text": "Wrexham vann till 21 % av strecken och 27 % chans. Skador och form talade för ett annat resultat i förväg."
    }
   ],
-  "skapad": "2026-12-27T11:04:25Z"
+  "skapad": "2026-12-27T11:06:15Z"
  },
  "matcher": [
   {
@@ -11002,20 +11002,20 @@
    },
    "tokens": {
     "gemini-3.5-flash-lite": {
-     "in": 6890,
-     "ut": 401
+     "in": 3508,
+     "ut": 457
     }
    },
    "stoppad": null,
-   "tid": "2026-12-27T11:02:07Z"
+   "tid": "2026-12-27T11:04:27Z"
   },
   "ai_dygn": {
    "datum": "2026-12-27",
    "modeller": {
     "gemini-3.5-flash-lite": {
-     "anrop": 1,
-     "in": 6890,
-     "ut": 401
+     "anrop": 2,
+     "in": 10398,
+     "ut": 858
     }
    }
   },
