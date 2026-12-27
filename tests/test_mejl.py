@@ -72,6 +72,7 @@ def test_mejlet_skickas_en_gang_med_ratt_rader(conn, smtp):
     assert len(smtp.skickade) == 1 and smtp.inloggad == (ADRESS, "abcdefghijklmnop")
     msg = smtp.skickade[0]
     assert msg["To"] == ADRESS and "128 rader (Lagkoll), stänger 15:59" in msg["Subject"]
+    assert msg["Date"] and msg["Message-ID"]
     text = msg.get_body(("plain",)).get_content()
     rader = [r.split() for r in text.splitlines() if r[:2].strip().isdigit() and r[2:3] == "."]
     antal = 1

@@ -18,6 +18,7 @@ import sqlite3
 import subprocess
 from datetime import datetime, timedelta
 from email.message import EmailMessage
+from email.utils import formatdate, make_msgid
 from html import escape
 from pathlib import Path
 from typing import List, Optional, Tuple
@@ -120,6 +121,7 @@ def skicka(amne: str, text: str, html: str) -> None:
     anvandare = _env("MEJL_ANVANDARE")
     msg = EmailMessage()
     msg["Subject"], msg["From"], msg["To"] = amne, f"Stryktipsguiden <{anvandare}>", _env("MEJL_TILL") or anvandare
+    msg["Date"], msg["Message-ID"] = formatdate(), make_msgid(domain="gmail.com")
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
     try:
@@ -173,5 +175,6 @@ def testa(conn: sqlite3.Connection, nu: datetime) -> bool:
     log.info("Mejl: raderna är framräknade (%s, %d rader)", namn, rader)
     if not konfigurerat():
         return False
-    skicka(f"Test: {amne}", text, html)
+    # Klockslaget gör ämnet unikt; annars kan Gmail lägga ihop flera testmejl till en konversation
+    skicka(f"Test {nu.astimezone(SVENSK_TID):%H:%M}: {amne}", text, html)
     return True
