@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-26T22:32:11Z",
+ "genererad": "2026-12-27T11:02:06Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -25,6 +25,29 @@
    "11": 2582,
    "10": 24991
   }
+ },
+ "summering": {
+  "rubrik": "Knappa favoriter och höga utdelningar",
+  "sammanfattning": "Omgången var svårartad med endast fyra rätta oddsfavoriter och fyra folkfavoriter, vilket kan jämföras med en vanlig omgång. Många favoriter föll eller kryssade, vilket resulterade i en hög utdelning på 4 333 333 kr för 13 rätt. Omsättningen landade på drygt 52 miljoner kronor.",
+  "matcher": [
+   {
+    "nr": 2,
+    "text": "Hull och Liverpool spelade 1-1, vilket var en skräll mot odds (65 %) och streck (68 %). Hulls fina hemmafacit pekade dock mot att de kunde störa."
+   },
+   {
+    "nr": 11,
+    "text": "Stoke föll hemma med 1-2 mot Wrexham trots en chans på 42 % och 51 % på strecket. Wrexhams svaga bortaform till trots gick tvåan in."
+   },
+   {
+    "nr": 10,
+    "text": "Lincoln och West Bromwich kryssade mållöst. WBA var stora favoriter på 47 % och 61 %, men Lincolns formkurva under nya tränaren pekade mot ett kryss."
+   },
+   {
+    "nr": 6,
+    "text": "Ipswich och Brentford spelade 0-0. Brentford var klara favoriter på 57 % och 66 %, men Ipswich kaos och tränarbyte kan ha bidragit till krysset."
+   }
+  ],
+  "skapad": "2026-12-27T11:02:06Z"
  },
  "matcher": [
   {
@@ -603,6 +626,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "2",
    "mal": "1-2"
   },
@@ -1225,6 +1250,16 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [
+    {
+     "lag": "borta",
+     "riktning": "ner",
+     "fore": 0.645,
+     "efter": 0.61,
+     "skal": []
+    }
+   ],
+   "matchfakta": null,
    "resultat": "X",
    "mal": "1-1"
   },
@@ -1841,6 +1876,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "2",
    "mal": "0-2"
   },
@@ -2454,6 +2491,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "2",
    "mal": "0-4"
   },
@@ -3062,6 +3101,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "1",
    "mal": "1-0"
   },
@@ -3631,6 +3672,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "X",
    "mal": "0-0"
   },
@@ -4241,6 +4284,29 @@
      }
     }
    },
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "ner",
+     "fore": 0.2742,
+     "efter": 0.23,
+     "skal": [
+      "ovrig_franvaro",
+      "tranarbyte"
+     ]
+    },
+    {
+     "lag": "borta",
+     "riktning": "upp",
+     "fore": 0.4535,
+     "efter": 0.51,
+     "skal": [
+      "ovrig_franvaro",
+      "tranarbyte"
+     ]
+    }
+   ],
+   "matchfakta": null,
    "resultat": "2",
    "mal": "0-2"
   },
@@ -4820,6 +4886,27 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "upp",
+     "fore": 0.4994,
+     "efter": 0.58,
+     "skal": [
+      "form"
+     ]
+    },
+    {
+     "lag": "borta",
+     "riktning": "ner",
+     "fore": 0.2676,
+     "efter": 0.21,
+     "skal": [
+      "form"
+     ]
+    }
+   ],
+   "matchfakta": null,
    "resultat": "2",
    "mal": "0-1"
   },
@@ -5447,6 +5534,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "1",
    "mal": "2-1"
   },
@@ -6014,6 +6103,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "X",
    "mal": "0-0"
   },
@@ -6622,6 +6713,18 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "upp",
+     "fore": 0.4206,
+     "efter": 0.46,
+     "skal": [
+      "form"
+     ]
+    }
+   ],
+   "matchfakta": null,
    "resultat": "2",
    "mal": "1-2"
   },
@@ -7281,6 +7384,27 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "ner",
+     "fore": 0.3907,
+     "efter": 0.35,
+     "skal": [
+      "ovrig_franvaro"
+     ]
+    },
+    {
+     "lag": "borta",
+     "riktning": "upp",
+     "fore": 0.3167,
+     "efter": 0.36,
+     "skal": [
+      "ovrig_franvaro"
+     ]
+    }
+   ],
+   "matchfakta": null,
    "resultat": "X",
    "mal": "1-1"
   },
@@ -7965,6 +8089,8 @@
      "tranarbyte": null
     }
    },
+   "ai_marken": [],
+   "matchfakta": null,
    "resultat": "X",
    "mal": "1-1"
   }
@@ -10847,6 +10973,18 @@
      "chans": 0.265,
      "folket": 0.193
     }
+   }
+  },
+  "ai_marken": {
+   "upp": {
+    "antal": 37,
+    "vann": 18,
+    "vantat": 16.6
+   },
+   "ner": {
+    "antal": 35,
+    "vann": 8,
+    "vantat": 13.7
    }
   }
  },
