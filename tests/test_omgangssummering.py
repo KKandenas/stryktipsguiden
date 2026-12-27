@@ -111,9 +111,10 @@ def test_avgorande_matcher_och_lagfaktas_riktning(conn):
         i = "1X2".index(res)
         ny[i] += 0.03 if p is None else -0.03
         ny[(i + 1) % 3] -= 0.03 if p is None else -0.03
-        conn.execute("INSERT INTO lagkoll (match_id, tidpunkt, underlag_hash, p1, px, p2, odds) "
-                     "VALUES (?, '2026-10-03T10:00:00Z', 'x', ?, ?, ?, ?)", (mid, *ny, odds))
+        conn.execute("INSERT INTO lagkoll (match_id, tidpunkt, underlag_hash, p1, px, p2, odds, faktorer) "
+                     "VALUES (?, '2026-10-03T10:00:00Z', 'x', ?, ?, ?, ?, '[\"Skada\"]')", (mid, *ny, odds))
     u = os_.underlag(conn, export.bygg_kupong(conn, 4973, nu=EFTER))
     assert [r["matchnr"] for r in u["avgorande"]] == nrs
-    assert u["avgorande"][0]["lagkoll"]["lagfakta_pekade"] == "åt resultatet"
-    assert u["avgorande"][1]["lagkoll"]["lagfakta_pekade"] == "mot resultatet"
+    assert u["avgorande"][0]["kant_i_forvag"] == ["Skada"]
+    assert u["avgorande"][1]["kant_i_forvag"].startswith("Skador och form talade för")
+    assert os_._kr(4333333) == "4,3 miljoner kronor" and os_._kr(312207) == "312 000 kronor"
