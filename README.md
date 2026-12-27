@@ -52,7 +52,7 @@ Kommandon:
 | `python -m pipeline backfill 4700 4973` | Hämta historiska omgångar (1 s paus mellan anrop) |
 | `python -m pipeline tips` | Hämta tipsartiklar och låt AI-modellen tolka dem (kräver `GEMINI_API_KEY`) |
 | `python -m pipeline kommentarer` | Skriv AI-kommentarer för öppna omgångar (kräver `GEMINI_API_KEY`) |
-| `python -m pipeline summering` | AI-summering av senaste avgjorda omgången, om den saknas (ett AI-anrop), och matchfakta |
+| `python -m pipeline summering` | AI-summering av senaste avgjorda omgången, även om den redan finns (ett AI-anrop), och matchfakta |
 | `python -m pipeline prognos [--alla]` | Räkna sannolikheter med aktiv modellversion (`--alla` räknar om hela historiken) |
 | `python -m pipeline export` | Skriv `docs/kupong.json` (närmaste öppna omgång, annars den senaste) |
 | `python -m pipeline export --omgang 4974 --till docs/exempel-kupong.json --dolj-resultat` | Skapa exempelfilen |
@@ -306,8 +306,9 @@ och tipsen. En kommentar skrivs om bara när underlaget ändrats märkbart (avru
 
 **Omgångssummering** (`pipeline/ai/omgangssummering.py`): "Varför gick det som det gick?" på sidan Förra omgången.
 Ett AI-anrop per omgång när den är avgjord. Underlaget är den frysta kupongen (chanser, streck, tips, Lagkoll),
-resultaten, utdelningen och snittet för de senaste 50 omgångarna. AI:n vet inte hur matcherna spelades och får inte
-hitta på det. Skott och röda kort (`pipeline/matchfakta.py`) visas som ren fakta: football-data.co.uk spärrar AI i
+resultaten, utdelningen och snittet för de senaste 50 omgångarna. Koden väljer de fem avgörande matcherna
+(lägst streck på rätt tecken) och räknar ut åt vilket håll lagfakta pekade. AI:n vet inte hur matcherna spelades
+och får inte hitta på det. Skott och röda kort (`pipeline/matchfakta.py`) visas som ren fakta: football-data.co.uk spärrar AI i
 robots.txt, så de får aldrig läggas i AI:ns underlag (ett test kontrollerar det).
 
 **AI upp och AI ner** (`lagkoll.markning`): lag vars vinstchans Lagkoll flyttat minst 3 procentenheter

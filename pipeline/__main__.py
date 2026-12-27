@@ -341,9 +341,9 @@ def steg_matchfakta(conn) -> bool:
     return True
 
 
-def steg_summering(conn) -> bool:
+def steg_summering(conn, tvinga: bool = False) -> bool:
     """AI-summering av senaste omgången, en gång när den är avgjord (sidan Förra omgången)."""
-    omgang_id = omgangssummering.saknar_summering(conn, nu_utc())
+    omgang_id = omgangssummering.saknar_summering(conn, nu_utc(), tvinga)
     if omgang_id is None or not _ai_redo("Summering"):
         return True
     try:
@@ -554,7 +554,7 @@ def main(argv=None) -> int:
         steg_kommentarer(conn)
     elif args.kommando == "summering":
         steg_matchfakta(conn)
-        steg_summering(conn)
+        steg_summering(conn, tvinga=True)
         kritiskt_ok = steg_export(conn)
     elif args.kommando == "tabeller":
         steg_tabeller(conn)

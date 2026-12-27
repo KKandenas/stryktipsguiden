@@ -24,7 +24,7 @@ Vad du gör när något behöver skötas, utan Claude. Allt görs på github.com
 | `sidomatcher` | Matcher utanför kupongen, och räknar om tipsarnas vikter | Inget |
 | `odds` | Odds från spelbolagen | 2–6 oddskrediter |
 | `auto` | Allt ovan plus experttips och AI-kommentarer | Oddskrediter och Gemini-kvot |
-| `summering` | AI-summering av förra omgången, om den saknas | Högst ett AI-anrop |
+| `summering` | Skriver om AI-summeringen av förra omgången | Ett AI-anrop |
 | `lagkoll` | Lagkollens analyser (bara de sista 36 timmarna före spelstopp) | Gemini-kvot |
 
 Kör hellre `tabeller`, `svenskaspel` eller `resultat` först; de kostar inget. `auto` behövs sällan, eftersom

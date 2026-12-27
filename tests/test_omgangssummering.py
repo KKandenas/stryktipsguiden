@@ -20,6 +20,7 @@ def avgjord(conn):
     draw["drawNumber"] = 4973
     lagring.spara_kupong(conn, tolka_kupong(draw, "2026-10-03T11:00:00Z"))
     conn.execute("UPDATE omgangar SET spelstopp = '2026-10-03T13:59:00Z'")
+    conn.execute("UPDATE streck SET tidpunkt = '2026-10-03T13:00:00Z'")
     conn.execute("UPDATE matcher SET avspark = '2026-10-03T14:00:00Z'")
     lagring.spara_resultat(conn, tolka_resultat(las_fixture("svs_result_4973.json")["result"]))
 
@@ -32,10 +33,11 @@ def test_summeringen_skrivs_en_gang_och_exporteras(conn):
     os_.skriv(conn, lambda s, f, *_: fragor.append(f) or SVAR, export.bygg_kupong(conn, 4973, nu=EFTER))
     assert os_.saknar_summering(conn, EFTER) is None
     k = export.bygg_kupong(conn, 4973, nu=EFTER)
+    assert os_.saknar_summering(conn, EFTER, tvinga=True) == 4973
     assert k["summering"]["rubrik"] == "Favoriterna föll"
     assert k["summering"]["matcher"] == [{"nr": 1, "text": "Oväntat."}]
     u = json.loads(fragor[0].split("\n", 1)[1])
-    assert len(u["matcher"]) == 13 and u["matcher"][0]["resultat"] == "2" and u["matcher"][0]["mal"] == "0-7"
+    assert len(u["avgorande"]) == 5 and len(u["ovriga_matcher"]) == 8
     assert export.bygg_kupong(conn, 4973, nu=EFTER, dolj_resultat=True)["summering"] is None
 
 
@@ -95,3 +97,23 @@ def test_ai_marken_i_statistik_och_export(conn):
                                                 "ner": {"antal": 1, "vann": 0, "vantat": 0.5}}
     k = export.bygg_kupong(conn, 4973, nu=EFTER)
     assert [x["riktning"] for x in k["matcher"][0]["ai_marken"]] == ["ner", "upp"]
+
+
+def test_avgorande_matcher_och_lagfaktas_riktning(conn):
+    avgjord(conn)
+    k = export.bygg_kupong(conn, 4973, nu=EFTER)
+    ratt = {m["nr"]: m["streck"][m["resultat"]] for m in k["matcher"]}
+    nrs = os_.avgorande(k)
+    assert len(nrs) == 5 and max(ratt[n] for n in nrs) <= min(v for n, v in ratt.items() if n not in nrs)
+    for nr, odds, p in ((nrs[0], "[0.4, 0.3, 0.3]", None), (nrs[1], "[0.4, 0.3, 0.3]", 1)):
+        mid, res = conn.execute("SELECT id, resultat FROM matcher WHERE matchnr = ?", (nr,)).fetchone()
+        ny = [0.4, 0.3, 0.3]
+        i = "1X2".index(res)
+        ny[i] += 0.03 if p is None else -0.03
+        ny[(i + 1) % 3] -= 0.03 if p is None else -0.03
+        conn.execute("INSERT INTO lagkoll (match_id, tidpunkt, underlag_hash, p1, px, p2, odds) "
+                     "VALUES (?, '2026-10-03T10:00:00Z', 'x', ?, ?, ?, ?)", (mid, *ny, odds))
+    u = os_.underlag(conn, export.bygg_kupong(conn, 4973, nu=EFTER))
+    assert [r["matchnr"] for r in u["avgorande"]] == nrs
+    assert u["avgorande"][0]["lagkoll"]["lagfakta_pekade"] == "åt resultatet"
+    assert u["avgorande"][1]["lagkoll"]["lagfakta_pekade"] == "mot resultatet"
