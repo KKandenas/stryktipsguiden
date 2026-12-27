@@ -17,6 +17,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
+      - uses: actions/setup-node@v5        # mejlets rader räknas med appens kod (pipeline/rader.mjs)
+        with:
+          node-version: "24"
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q
 

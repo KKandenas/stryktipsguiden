@@ -118,6 +118,13 @@ def kontrollera(conn: sqlite3.Connection, nu: datetime, starter: Optional[int] =
         larm("krediter", "Oddskrediterna håller på att ta slut",
              f"{r[0]} krediter kvar hos The Odds API (larm under {MIN_KREDITER}).")
 
+    # Mejlet med veckans rader gick inte iväg (pipeline/mejl.py); larmet står kvar i tre dagar
+    r = conn.execute("""SELECT o.id FROM installningar i JOIN omgangar o ON CAST(o.id AS TEXT) = i.varde
+                        WHERE i.nyckel = 'mejl_fel' AND o.spelstopp > ?""", (_iso(nu - timedelta(days=3)),)).fetchone()
+    if r:
+        larm("mejl_fel", "Mejlet före spelstopp kunde inte skickas",
+             f"Omgång {r[0]}: raderna skickades inte. Oftast har Gmails applösenord slutat gälla.")
+
     # Resultat saknas länge efter sista matchen
     gamla = conn.execute("""
         SELECT o.id, MAX(m.avspark) FROM omgangar o JOIN matcher m ON m.omgang_id = o.id

@@ -1,14 +1,15 @@
 import {
   BUDGETAR, TECKEN, VARDE_GRANS, VARDE_GRANS_OSAKER, antalRatt, normaliseraLasning, optimera, sammanfattning, skrallchanser,
   skrallKrav, skrallUnderlag, traffProfil,
-} from "./optimizer.js?v=20261227a";
-import * as konto from "./konto.js?v=20261227a";
+} from "./optimizer.js?v=20261227b";
+import { matcherEnligtKalla, optimeraForslag } from "./forslag.js?v=20261227b";
+import * as konto from "./konto.js?v=20261227b";
 import {
   MAX_MEDLEMMAR, POSTTYPER, SPELFORMER, arGast, deltagarIds, farBokfora, farSpara, losId, namnPa, rakna, topplista, turFor,
   valideraGast, valideraPost,
-} from "./spelbolag.js?v=20261227a";
-import { andraTecken, antalRader, normaliseraEpost, sammanstall, skapaSpel, valideraSpel, MAX_DELNINGAR } from "./minaspel.js?v=20261227a";
-import { PREMIAR, backtesta, franAr, medLagkoll, osakerhet, rattFordelning } from "./backtest.js?v=20261227a";
+} from "./spelbolag.js?v=20261227b";
+import { andraTecken, antalRader, normaliseraEpost, sammanstall, skapaSpel, valideraSpel, MAX_DELNINGAR } from "./minaspel.js?v=20261227b";
+import { PREMIAR, backtesta, franAr, medLagkoll, osakerhet, rattFordelning } from "./backtest.js?v=20261227b";
 
 const $ = (id) => document.getElementById(id);
 const LAGRING = "stryktipshjalpen";
@@ -64,33 +65,7 @@ const FORSLAG = {
 
 const KORTNAMN_FORSLAG = { "Med experter": "Experter", Oddsen: "Oddsen", Lagkoll: "Lagkoll", Skrällchans: "Skräll" };
 
-const vardeMot = (chans, streck) => {
-  if (!chans || !streck) return null;
-  const summa = TECKEN.reduce((a, t) => a + streck[t], 0) || 1;
-  return Object.fromEntries(TECKEN.map((t) => [t, chans[t] - streck[t] / summa]));
-};
-
-/** Matcherna enligt valt förslag: "tips" och "lagkoll" byter chans och värde där de finns. */
-function matcherEnligtKalla(kupong, kalla = state.kalla) {
-  if (kalla === "tips") {
-    return kupong.matcher.map((m) => (m.chans_tips
-      ? { ...m, chans: m.chans_tips, varde: m.varde_tips, chans_modell: m.chans, varde_modell: m.varde } : m));
-  }
-  if (kalla === "lagkoll") {
-    return kupong.matcher.map((m) => (m.lagkoll
-      ? { ...m, chans: m.lagkoll.chans, varde: vardeMot(m.lagkoll.chans, m.streck), chans_modell: m.chans, varde_modell: m.varde }
-      : m));
-  }
-  return kupong.matcher;
-}
 const harTips = (kupong) => kupong.matcher.some((m) => m.chans_tips);
-
-/** Optimera enligt ett förslag (med skrällkrav för "skrall"). */
-function optimeraForslag(kupong, kalla, budget, lasningar) {
-  const matcher = matcherEnligtKalla(kupong, kalla);
-  return optimera(matcher, budget, lasningar, undefined,
-    kalla === "skrall" ? skrallKrav(matcher, budget, lasningar, skrallUnderlag(kupong.matcher)) : {});
-}
 
 /** Kort förklaring under sammanfattningen för förslag som bara delvis skiljer sig från Oddsen. */
 function forslagInfo(kupong, kalla, resultat) {
@@ -297,7 +272,7 @@ function renderaTopp() {
 
 function renderaMatcher() {
   for (const b of $("vyval").children) b.setAttribute("aria-checked", String((b.dataset.vy === "kompakt") === state.kompakt));
-  ritaMatcher($("matcher"), { ...state.kupong, matcher: matcherEnligtKalla(state.kupong) },
+  ritaMatcher($("matcher"), { ...state.kupong, matcher: matcherEnligtKalla(state.kupong, state.kalla) },
     state.resultat, state.lasningar, state.oppna, true, state.skillnad,
     allaForslagsVal(state.kupong, state.budget, state.lasningar));
   renderaNyhetspanel();
@@ -2421,7 +2396,7 @@ function renderaRattning() {
   }
   renderaSummering(k);
   renderaUtdelning(omgang, res.ok ? rattFordelning(res.val, k.matcher.map((m) => m.resultat || "?")) : null);
-  ritaMatcher($("r-matcher"), { ...k, matcher: matcherEnligtKalla(k) }, res, lasningar, state.rOppna, false,
+  ritaMatcher($("r-matcher"), { ...k, matcher: matcherEnligtKalla(k, state.kalla) }, res, lasningar, state.rOppna, false,
     skillnadMotAndra(k, res, state.rBudget, lasningar), allaForslagsVal(k, state.rBudget, lasningar));
 }
 

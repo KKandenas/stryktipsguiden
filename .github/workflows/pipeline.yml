@@ -20,7 +20,7 @@ on:
         description: "Vad ska köras?"
         type: choice
         default: planerad       # externa starter utan parametrar får aldrig bli en full körning
-        options: [planerad, auto, svenskaspel, odds, resultat, tips, sidomatcher, expertarkiv, expertteman, kommentarer, summering, lagkoll, tabeller, backfill]
+        options: [planerad, auto, svenskaspel, odds, resultat, tips, sidomatcher, expertarkiv, expertteman, kommentarer, summering, lagkoll, tabeller, mejltest, backfill]
       fran:
         description: "backfill: första omgång (t.ex. 4900)"
         required: false
@@ -72,6 +72,11 @@ jobs:
           GEMINI_RESERVMODELLER: ${{ vars.GEMINI_RESERVMODELLER }}
           GEMINI_RPM: ${{ vars.GEMINI_RPM }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MEJL_ANVANDARE: ${{ secrets.MEJL_ANVANDARE }}
+          MEJL_LOSENORD: ${{ secrets.MEJL_LOSENORD }}
+          MEJL_TILL: ${{ secrets.MEJL_TILL }}
+          MEJL_FORSLAG: ${{ vars.MEJL_FORSLAG }}
+          MEJL_RADER: ${{ vars.MEJL_RADER }}
           KOMMANDO: ${{ inputs.kommando || 'planerad' }}
           FRAN: ${{ inputs.fran }}
           TILL: ${{ inputs.till }}

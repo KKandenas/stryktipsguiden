@@ -53,6 +53,7 @@ Kommandon:
 | `python -m pipeline tips` | Hämta tipsartiklar och låt AI-modellen tolka dem (kräver `GEMINI_API_KEY`) |
 | `python -m pipeline kommentarer` | Skriv AI-kommentarer för öppna omgångar (kräver `GEMINI_API_KEY`) |
 | `python -m pipeline summering` | AI-summering av senaste avgjorda omgången, även om den redan finns (ett AI-anrop), och matchfakta |
+| `python -m pipeline mejltest` | Skicka ett testmejl med raderna (kräver `MEJL_ANVANDARE`, `MEJL_LOSENORD` och Node). Se DRIFT.md |
 | `python -m pipeline prognos [--alla]` | Räkna sannolikheter med aktiv modellversion (`--alla` räknar om hela historiken) |
 | `python -m pipeline export` | Skriv `docs/kupong.json` (närmaste öppna omgång, annars den senaste) |
 | `python -m pipeline export --omgang 4974 --till docs/exempel-kupong.json --dolj-resultat` | Skapa exempelfilen |
@@ -67,6 +68,7 @@ Lägg till `-v` för mer loggning. Miljövariabeln `STRYKTIPS_DB` styr vilken da
 | Secret | Krävs | Används till |
 |---|---|---|
 | `ODDS_API_KEY` | Nej | Bookmakerodds från [The Odds API](https://the-odds-api.com). Utan nyckel används bara Svenska Spels egna odds. |
+| `MEJL_ANVANDARE`, `MEJL_LOSENORD`, `MEJL_TILL` | Nej | Mejl med raderna före spelstopp (`pipeline/mejl.py`), se DRIFT.md |
 | `GEMINI_API_KEY` | Nej, men behövs för fas 4 | Gemini: tolkning av tipsartiklar och matchkommentarer. Gratis nyckel på aistudio.google.com. |
 | `ANTHROPIC_API_KEY` | Nej | Alternativ till Gemini (Claude). Används bara om `GEMINI_API_KEY` saknas eller `AI_LEVERANTOR=claude`. |
 

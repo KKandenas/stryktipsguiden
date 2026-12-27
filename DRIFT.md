@@ -25,6 +25,7 @@ Vad du gör när något behöver skötas, utan Claude. Allt görs på github.com
 | `odds` | Odds från spelbolagen | 2–6 oddskrediter |
 | `auto` | Allt ovan plus experttips och AI-kommentarer | Oddskrediter och Gemini-kvot |
 | `summering` | Skriver om AI-summeringen av förra omgången | Ett AI-anrop |
+| `mejltest` | Skickar ett testmejl med raderna, enligt inställningarna för mejlet | Inget |
 | `lagkoll` | Lagkollens analyser (bara de sista 36 timmarna före spelstopp) | Gemini-kvot |
 
 Kör hellre `tabeller`, `svenskaspel` eller `resultat` först; de kostar inget. `auto` behövs sällan, eftersom
@@ -86,9 +87,36 @@ första beror oftast på att AI-kvoten tog slut (se AI-larmet), det andra på at
 bytt utseende (kodändring i `pipeline/sources/bbc.py` eller `wikipedia.py`). Lagkoll är en skuggmodell;
 Oddsen och Skrällchans påverkas inte.
 
+### Mejlet före spelstopp kunde inte skickas
+Oftast har Gmails applösenord slutat gälla (det händer till exempel när kontots lösenord byts), eller så är
+`MEJL_FORSLAG` eller `MEJL_RADER` felskriven. Loggen från körningen strax efter 15:00 säger vilket.
+1. Skapa ett nytt applösenord och lägg in det som `MEJL_LOSENORD` (se nedan).
+2. Kör `mejltest`. Kommer mejlet fram försvinner larmet.
+
 ### Resultat och utdelning saknas
 Kör `resultat`. Kommer inget: Svenska Spel kan ha skjutit upp eller ställt in en match. Omgången rättas när
 facit finns.
+
+## Mejl med raderna före spelstopp
+
+Skickas till ägaren direkt efter uppdateringen 59 minuter före spelstopp (15:00 en vanlig lördag). Är GitHub sent
+skickas det vid nästa start, men inte när mindre än fem minuter återstår.
+
+**Slå på mejlet:**
+1. Välj Gmail-kontot som ska skicka, gärna ett eget konto för det. Tvåstegsverifiering måste vara påslagen.
+2. Skapa ett applösenord på myaccount.google.com/apppasswords.
+3. GitHub → repot → **Settings → Secrets and variables → Actions → Secrets → New repository secret**:
+   - `MEJL_ANVANDARE`: Gmail-adressen som skickar
+   - `MEJL_LOSENORD`: applösenordet
+   - `MEJL_TILL`: din adress, om mejlet ska till en annan adress än den som skickar
+4. Kör kommandot `mejltest`.
+
+**Välja rader:** samma sida, fliken **Variables**. Utan inställning gäller Lagkoll och 128 rader.
+
+| Variabel | Värden |
+|---|---|
+| `MEJL_FORSLAG` | `odds`, `experter`, `lagkoll`, `skräll`, eller `av` för att pausa mejlet |
+| `MEJL_RADER` | 1, 16, 32, 48, 64, 96, 128, 144, 192, 256, 384 eller 576 |
 
 ## Övrigt
 

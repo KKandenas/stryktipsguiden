@@ -29,7 +29,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import config, db, expertarkiv, expertteman, export, halsa, lagkoll, lagring, matchfakta, schema, sidomatcher
+from . import config, db, expertarkiv, expertteman, export, halsa, lagkoll, lagring, matchfakta, mejl, schema, sidomatcher
 from . import tipsinsamling
 from .ai import klient as ai_klient
 from .ai import kommentarer as ai_kommentarer
@@ -384,6 +384,19 @@ def steg_lagkoll(conn, tvinga: bool = False) -> bool:
     return True
 
 
+def steg_mejl(conn) -> bool:
+    """Mejlet med veckans rader, om det är dags (se mejl.py). Får aldrig stoppa pipelinen."""
+    try:
+        omgang_id = mejl.kor(conn, datetime.now(timezone.utc), _satt_installning)
+        if omgang_id:
+            log.info("Mejl: raderna för omgång %s är skickade", omgang_id)
+    except mejl.MejlFel as e:
+        log.error("Mejl: %s", e)
+    except Exception as e:      # bara feltypen: loggen är publik och feltexten kan innehålla en adress
+        log.error("Mejl: oväntat fel (%s)", type(e).__name__)
+    return True
+
+
 def kor_auto(conn) -> bool:
     """Allt som är aktuellt just nu. Returnerar False om ett kritiskt steg misslyckades."""
     ok = steg_svenskaspel(conn)
@@ -455,7 +468,7 @@ def main(argv=None) -> int:
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="kommando", required=True)
     for namn in ("auto", "planerad", "svenskaspel", "odds", "resultat", "tips", "sidomatcher", "expertarkiv",
-                 "expertteman", "kommentarer", "summering", "lagkoll", "tabeller", "statistik",
+                 "expertteman", "kommentarer", "summering", "lagkoll", "tabeller", "statistik", "mejltest",
                  "migrera"):
         sub.add_parser(namn)
     b = sub.add_parser("backfill")
@@ -529,6 +542,17 @@ def main(argv=None) -> int:
             kritiskt_ok = kor_auto(conn)
             # Markeras som körd även om något steg misslyckades, så att nästa start inte tar samma kvot igen
             _satt_installning(conn, "senaste_planerade", tid.strftime("%Y-%m-%dT%H:%M:%SZ"))
+        steg_mejl(conn)
+    elif args.kommando == "mejltest":
+        try:
+            if mejl.testa(conn, datetime.now(timezone.utc)):
+                log.info("Mejl: testmejlet är skickat")
+                _satt_installning(conn, "mejl_fel", "")
+            else:
+                log.warning("Mejl: inget skickat – MEJL_ANVANDARE och MEJL_LOSENORD saknas, eller så är MEJL_FORSLAG av")
+        except mejl.MejlFel as e:
+            log.error("Mejl: %s", e)
+            kritiskt_ok = False
     elif args.kommando == "svenskaspel":
         kritiskt_ok = steg_svenskaspel(conn)
     elif args.kommando == "odds":

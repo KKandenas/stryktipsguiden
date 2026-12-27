@@ -36,6 +36,8 @@ FARDPLAN.md (planer och kontrollpunkter), DATAKALLOR.md, FIREBASE.md och DRIFT.m
 - Kommandon utan AI och oddskrediter: `tabeller` (export), `resultat` (resultat, statistik och export) och
   `sidomatcher`. Starta med `gh workflow run pipeline.yml -f kommando=<namn>`.
 - Oddskrediter (The Odds API) är begränsade. Driftstatusen på Om-sidan visar läget.
+- Mejl med raderna 59 min före spelstopp (`pipeline/mejl.py`), bara till ägaren. Raderna räknas med appens kod
+  (`docs/forslag.js` via `pipeline/rader.mjs`). Repot och loggarna är publika: adresser får aldrig loggas eller sparas.
 - Hälsokontroll: `.github/workflows/halsa.yml` (varannan timme, `pipeline/halsa.py`) skapar ett ärende med etiketten
   `driftlarm` när något är fel och stänger det när det är löst. Nya larm ska förklaras i DRIFT.md.
 - Schemat: `pipeline/schema.py`. GitHub-cron är opålitlig (hoppar över många starter), så pipelinen startas
@@ -44,7 +46,7 @@ FARDPLAN.md (planer och kontrollpunkter), DATAKALLOR.md, FIREBASE.md och DRIFT.m
 
 ## Säkerhet och källor
 
-- Be aldrig om nycklar i chatten. Användaren lägger själv in GitHub Secrets (GEMINI_API_KEY, ODDS_API_KEY).
+- Be aldrig om nycklar i chatten. Användaren lägger själv in GitHub Secrets (GEMINI_API_KEY, ODDS_API_KEY, MEJL_*).
 - Användaren publicerar själv `firestore.rules` i Firebase-konsolen. Säg till varje gång reglerna ändras.
 - Respektera robots.txt och AI-spärrar. Svenska Spels egna experttips laddas via `/api/`, som är spärrat i
   robots.txt, och används därför inte.
