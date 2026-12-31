@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-30T18:04:53Z",
+ "genererad": "2026-12-31T18:07:36Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -413,6 +413,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-30",
+       "mot": "Nott'm Forest",
+       "plats": "h",
+       "gjorda": 2,
+       "insl": 2
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Man City",
        "plats": "h",
@@ -439,16 +446,16 @@
        "plats": "h",
        "gjorda": 0,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Man United",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Everton",
+       "plats": "b",
+       "gjorda": 0,
+       "insl": 0
+      },
       {
        "datum": "2026-12-26",
        "mot": "Newcastle",
@@ -476,13 +483,6 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Leeds",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 0
       }
      ]
     }
@@ -1025,6 +1025,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Leeds",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 5
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Liverpool",
        "plats": "h",
@@ -1051,16 +1058,16 @@
        "plats": "b",
        "gjorda": 2,
        "insl": 0
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Nott'm Forest",
-       "plats": "h",
-       "gjorda": 1,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-30",
+       "mot": "Aston Villa",
+       "plats": "b",
+       "gjorda": 5,
+       "insl": 2
+      },
       {
        "datum": "2026-12-26",
        "mot": "Hull",
@@ -1088,13 +1095,6 @@
        "plats": "b",
        "gjorda": 0,
        "insl": 3
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Sunderland",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 1
       }
      ]
     }
@@ -1656,6 +1656,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Man City",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 0
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Sunderland",
        "plats": "h",
@@ -1682,16 +1689,16 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Aston Villa",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 2
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-30",
+       "mot": "Man United",
+       "plats": "b",
+       "gjorda": 0,
+       "insl": 2
+      },
       {
        "datum": "2026-12-26",
        "mot": "Everton",
@@ -1719,13 +1726,6 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 0
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Liverpool",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 2
       }
      ]
     }
@@ -2292,6 +2292,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-30",
+       "mot": "Arsenal",
+       "plats": "h",
+       "gjorda": 1,
+       "insl": 2
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Brighton",
        "plats": "h",
@@ -2318,16 +2325,16 @@
        "plats": "b",
        "gjorda": 2,
        "insl": 2
-      },
+      }
+     ],
+     "borta": [
       {
-       "datum": "2026-12-03",
+       "datum": "2026-12-29",
        "mot": "Tottenham",
        "plats": "b",
        "gjorda": 1,
        "insl": 1
-      }
-     ],
-     "borta": [
+      },
       {
        "datum": "2026-12-26",
        "mot": "Fulham",
@@ -2352,13 +2359,6 @@
       {
        "datum": "2026-12-05",
        "mot": "Nott'm Forest",
-       "plats": "b",
-       "gjorda": 0,
-       "insl": 0
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Bournemouth",
        "plats": "b",
        "gjorda": 0,
        "insl": 0
@@ -2923,6 +2923,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Brighton",
+       "plats": "h",
+       "gjorda": 1,
+       "insl": 1
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Bournemouth",
        "plats": "h",
@@ -2949,16 +2956,16 @@
        "plats": "h",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-03",
-       "mot": "Fulham",
-       "plats": "h",
-       "gjorda": 1,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-30",
+       "mot": "Crystal Palace",
+       "plats": "b",
+       "gjorda": 2,
+       "insl": 0
+      },
       {
        "datum": "2026-12-26",
        "mot": "Tottenham",
@@ -2986,13 +2993,6 @@
        "plats": "h",
        "gjorda": 0,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Brighton",
-       "plats": "h",
-       "gjorda": 0,
-       "insl": 0
       }
      ]
     }
@@ -3531,6 +3531,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-30",
+       "mot": "Chelsea",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 4
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Brentford",
        "plats": "h",
@@ -3557,16 +3564,16 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-01",
-       "mot": "Coventry",
-       "plats": "b",
-       "gjorda": 0,
-       "insl": 2
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-30",
+       "mot": "Coventry",
+       "plats": "b",
+       "gjorda": 3,
+       "insl": 1
+      },
       {
        "datum": "2026-12-26",
        "mot": "Ipswich",
@@ -3591,13 +3598,6 @@
       {
        "datum": "2026-12-05",
        "mot": "Man City",
-       "plats": "h",
-       "gjorda": 1,
-       "insl": 1
-      },
-      {
-       "datum": "2026-12-02",
-       "mot": "Arsenal",
        "plats": "h",
        "gjorda": 1,
        "insl": 1
@@ -4125,6 +4125,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Wrexham",
+       "plats": "b",
+       "gjorda": 1,
+       "insl": 0
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Birmingham",
        "plats": "h",
@@ -4151,16 +4158,16 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Bolton",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 3
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Cardiff",
+       "plats": "h",
+       "gjorda": 3,
+       "insl": 4
+      },
       {
        "datum": "2026-12-26",
        "mot": "Blackburn",
@@ -4188,13 +4195,6 @@
        "plats": "h",
        "gjorda": 3,
        "insl": 3
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Charlton",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 2
       }
      ]
     }
@@ -4763,6 +4763,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Birmingham",
+       "plats": "b",
+       "gjorda": 4,
+       "insl": 3
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Millwall",
        "plats": "h",
@@ -4789,16 +4796,16 @@
        "plats": "b",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Lincoln",
-       "plats": "h",
-       "gjorda": 3,
-       "insl": 2
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Portsmouth",
+       "plats": "h",
+       "gjorda": 4,
+       "insl": 2
+      },
       {
        "datum": "2026-12-26",
        "mot": "Cardiff",
@@ -4826,13 +4833,6 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Watford",
-       "plats": "b",
-       "gjorda": 2,
-       "insl": 1
       }
      ]
     }
@@ -5392,6 +5392,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Norwich",
+       "plats": "b",
+       "gjorda": 0,
+       "insl": 1
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Southampton",
        "plats": "h",
@@ -5418,16 +5425,16 @@
        "plats": "b",
        "gjorda": 0,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Birmingham",
-       "plats": "h",
-       "gjorda": 2,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "West Ham",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 3
+      },
       {
        "datum": "2026-12-26",
        "mot": "Charlton",
@@ -5455,13 +5462,6 @@
        "plats": "h",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Wolves",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 4
       }
      ]
     }
@@ -6014,6 +6014,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Burnley",
+       "plats": "b",
+       "gjorda": 0,
+       "insl": 1
+      },
+      {
        "datum": "2026-12-26",
        "mot": "West Brom",
        "plats": "h",
@@ -6040,16 +6047,16 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 0
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Cardiff",
-       "plats": "b",
-       "gjorda": 2,
-       "insl": 3
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Preston",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 6
+      },
       {
        "datum": "2026-12-26",
        "mot": "Lincoln",
@@ -6077,13 +6084,6 @@
        "plats": "h",
        "gjorda": 1,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Portsmouth",
-       "plats": "b",
-       "gjorda": 2,
-       "insl": 0
       }
      ]
     }
@@ -6613,6 +6613,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Bristol City",
+       "plats": "b",
+       "gjorda": 3,
+       "insl": 0
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Wrexham",
        "plats": "h",
@@ -6639,16 +6646,16 @@
        "plats": "b",
        "gjorda": 0,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "QPR",
-       "plats": "h",
-       "gjorda": 1,
-       "insl": 0
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Blackburn",
+       "plats": "h",
+       "gjorda": 0,
+       "insl": 1
+      },
       {
        "datum": "2026-12-26",
        "mot": "Stoke",
@@ -6676,13 +6683,6 @@
        "plats": "h",
        "gjorda": 2,
        "insl": 0
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Norwich",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 1
       }
      ]
     }
@@ -7265,6 +7265,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "West Brom",
+       "plats": "b",
+       "gjorda": 6,
+       "insl": 0
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Derby",
        "plats": "h",
@@ -7291,16 +7298,16 @@
        "plats": "h",
        "gjorda": 0,
        "insl": 1
-      },
-      {
-       "datum": "2026-12-06",
-       "mot": "Burnley",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Sheffield United",
+       "plats": "h",
+       "gjorda": 2,
+       "insl": 2
+      },
       {
        "datum": "2026-12-26",
        "mot": "Preston",
@@ -7328,13 +7335,6 @@
        "plats": "h",
        "gjorda": 3,
        "insl": 0
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Middlesbrough",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 1
       }
      ]
     }
@@ -7968,6 +7968,13 @@
     "senaste": {
      "hemma": [
       {
+       "datum": "2026-12-29",
+       "mot": "Southampton",
+       "plats": "b",
+       "gjorda": 3,
+       "insl": 0
+      },
+      {
        "datum": "2026-12-26",
        "mot": "Norwich",
        "plats": "h",
@@ -7994,16 +8001,16 @@
        "plats": "h",
        "gjorda": 0,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-04",
-       "mot": "Sheffield United",
-       "plats": "b",
-       "gjorda": 1,
-       "insl": 1
       }
      ],
      "borta": [
+      {
+       "datum": "2026-12-29",
+       "mot": "Charlton",
+       "plats": "h",
+       "gjorda": 1,
+       "insl": 0
+      },
       {
        "datum": "2026-12-26",
        "mot": "West Ham",
@@ -8031,13 +8038,6 @@
        "plats": "b",
        "gjorda": 2,
        "insl": 2
-      },
-      {
-       "datum": "2026-12-05",
-       "mot": "Wrexham",
-       "plats": "h",
-       "gjorda": 1,
-       "insl": 1
       }
      ]
     }
@@ -8273,202 +8273,202 @@
    "totalt": [
     {
      "lag": "Arsenal",
-     "s": 17,
-     "v": 11,
+     "s": 18,
+     "v": 12,
      "o": 5,
      "f": 1,
-     "gm": 29,
-     "im": 15,
-     "p": 38
+     "gm": 31,
+     "im": 16,
+     "p": 41
     },
     {
      "lag": "Man City",
-     "s": 17,
+     "s": 18,
      "v": 10,
-     "o": 4,
+     "o": 5,
      "f": 3,
      "gm": 34,
      "im": 22,
-     "p": 34
+     "p": 35
     },
     {
      "lag": "Brighton",
-     "s": 17,
+     "s": 18,
      "v": 10,
-     "o": 3,
+     "o": 4,
      "f": 4,
-     "gm": 36,
-     "im": 11,
-     "p": 33
+     "gm": 37,
+     "im": 12,
+     "p": 34
     },
     {
      "lag": "Liverpool",
-     "s": 17,
-     "v": 8,
+     "s": 18,
+     "v": 9,
      "o": 6,
      "f": 3,
-     "gm": 24,
-     "im": 17,
-     "p": 30
-    },
-    {
-     "lag": "Aston Villa",
-     "s": 17,
-     "v": 7,
-     "o": 7,
-     "f": 3,
-     "gm": 31,
-     "im": 23,
-     "p": 28
+     "gm": 29,
+     "im": 19,
+     "p": 33
     },
     {
      "lag": "Leeds",
-     "s": 17,
-     "v": 7,
+     "s": 18,
+     "v": 8,
      "o": 6,
      "f": 4,
-     "gm": 22,
+     "gm": 27,
      "im": 14,
-     "p": 27
+     "p": 30
     },
     {
      "lag": "Brentford",
-     "s": 17,
-     "v": 6,
+     "s": 18,
+     "v": 7,
      "o": 8,
      "f": 3,
-     "gm": 29,
-     "im": 17,
-     "p": 26
+     "gm": 32,
+     "im": 18,
+     "p": 29
     },
     {
      "lag": "Chelsea",
-     "s": 17,
-     "v": 8,
+     "s": 18,
+     "v": 9,
      "o": 2,
      "f": 7,
-     "gm": 33,
+     "gm": 37,
      "im": 30,
+     "p": 29
+    },
+    {
+     "lag": "Aston Villa",
+     "s": 18,
+     "v": 7,
+     "o": 7,
+     "f": 4,
+     "gm": 33,
+     "im": 28,
+     "p": 28
+    },
+    {
+     "lag": "Newcastle",
+     "s": 18,
+     "v": 7,
+     "o": 5,
+     "f": 6,
+     "gm": 28,
+     "im": 25,
+     "p": 26
+    },
+    {
+     "lag": "Bournemouth",
+     "s": 18,
+     "v": 7,
+     "o": 5,
+     "f": 6,
+     "gm": 24,
+     "im": 23,
      "p": 26
     },
     {
      "lag": "Hull",
-     "s": 17,
+     "s": 18,
      "v": 6,
      "o": 7,
-     "f": 4,
+     "f": 5,
      "gm": 23,
-     "im": 17,
-     "p": 25
-    },
-    {
-     "lag": "Newcastle",
-     "s": 17,
-     "v": 7,
-     "o": 4,
-     "f": 6,
-     "gm": 26,
-     "im": 23,
+     "im": 22,
      "p": 25
     },
     {
      "lag": "Tottenham",
-     "s": 17,
+     "s": 18,
      "v": 6,
-     "o": 5,
+     "o": 6,
      "f": 6,
-     "gm": 18,
-     "im": 17,
-     "p": 23
-    },
-    {
-     "lag": "Bournemouth",
-     "s": 17,
-     "v": 6,
-     "o": 5,
-     "f": 6,
-     "gm": 22,
-     "im": 23,
-     "p": 23
+     "gm": 19,
+     "im": 18,
+     "p": 24
     },
     {
      "lag": "Nott'm Forest",
-     "s": 17,
+     "s": 18,
      "v": 4,
-     "o": 6,
+     "o": 7,
      "f": 7,
-     "gm": 17,
-     "im": 23,
-     "p": 18
+     "gm": 19,
+     "im": 25,
+     "p": 19
     },
     {
      "lag": "Everton",
-     "s": 17,
+     "s": 18,
      "v": 4,
-     "o": 6,
+     "o": 7,
      "f": 7,
      "gm": 18,
      "im": 25,
-     "p": 18
+     "p": 19
+    },
+    {
+     "lag": "Man United",
+     "s": 18,
+     "v": 4,
+     "o": 5,
+     "f": 9,
+     "gm": 25,
+     "im": 35,
+     "p": 17
     },
     {
      "lag": "Sunderland",
-     "s": 17,
+     "s": 18,
      "v": 4,
      "o": 5,
-     "f": 8,
+     "f": 9,
      "gm": 16,
-     "im": 25,
+     "im": 27,
      "p": 17
     },
     {
      "lag": "Coventry",
-     "s": 17,
+     "s": 18,
      "v": 5,
      "o": 1,
-     "f": 11,
-     "gm": 18,
-     "im": 37,
+     "f": 12,
+     "gm": 19,
+     "im": 40,
      "p": 16
     },
     {
-     "lag": "Man United",
-     "s": 17,
-     "v": 3,
-     "o": 5,
-     "f": 9,
-     "gm": 23,
-     "im": 35,
-     "p": 14
-    },
-    {
      "lag": "Fulham",
-     "s": 17,
+     "s": 18,
      "v": 2,
      "o": 7,
-     "f": 8,
-     "gm": 15,
-     "im": 27,
+     "f": 9,
+     "gm": 16,
+     "im": 29,
      "p": 13
     },
     {
      "lag": "Crystal Palace",
-     "s": 17,
+     "s": 18,
      "v": 3,
      "o": 4,
-     "f": 10,
+     "f": 11,
      "gm": 23,
-     "im": 39,
+     "im": 41,
      "p": 13
     },
     {
      "lag": "Ipswich",
-     "s": 17,
+     "s": 18,
      "v": 3,
      "o": 4,
-     "f": 10,
+     "f": 11,
      "gm": 18,
-     "im": 35,
+     "im": 39,
      "p": 13
     }
    ],
@@ -8524,6 +8524,16 @@
      "p": 16
     },
     {
+     "lag": "Tottenham",
+     "s": 10,
+     "v": 4,
+     "o": 4,
+     "f": 2,
+     "gm": 13,
+     "im": 9,
+     "p": 16
+    },
+    {
      "lag": "Brentford",
      "s": 9,
      "v": 4,
@@ -8531,16 +8541,6 @@
      "f": 2,
      "gm": 17,
      "im": 9,
-     "p": 15
-    },
-    {
-     "lag": "Hull",
-     "s": 9,
-     "v": 3,
-     "o": 6,
-     "f": 0,
-     "gm": 13,
-     "im": 7,
      "p": 15
     },
     {
@@ -8554,14 +8554,24 @@
      "p": 15
     },
     {
-     "lag": "Tottenham",
+     "lag": "Hull",
+     "s": 10,
+     "v": 3,
+     "o": 6,
+     "f": 1,
+     "gm": 13,
+     "im": 12,
+     "p": 15
+    },
+    {
+     "lag": "Man United",
      "s": 9,
      "v": 4,
-     "o": 3,
-     "f": 2,
-     "gm": 12,
-     "im": 8,
-     "p": 15
+     "o": 2,
+     "f": 3,
+     "gm": 17,
+     "im": 16,
+     "p": 14
     },
     {
      "lag": "Bournemouth",
@@ -8574,33 +8584,33 @@
      "p": 13
     },
     {
-     "lag": "Aston Villa",
+     "lag": "Everton",
      "s": 9,
      "v": 3,
      "o": 4,
      "f": 2,
-     "gm": 13,
-     "im": 11,
+     "gm": 11,
+     "im": 10,
      "p": 13
     },
     {
-     "lag": "Everton",
-     "s": 8,
+     "lag": "Aston Villa",
+     "s": 10,
      "v": 3,
-     "o": 3,
-     "f": 2,
-     "gm": 11,
-     "im": 10,
-     "p": 12
+     "o": 4,
+     "f": 3,
+     "gm": 15,
+     "im": 16,
+     "p": 13
     },
     {
      "lag": "Coventry",
-     "s": 9,
+     "s": 10,
      "v": 4,
      "o": 0,
-     "f": 5,
-     "gm": 13,
-     "im": 20,
+     "f": 6,
+     "gm": 14,
+     "im": 23,
      "p": 12
     },
     {
@@ -8614,34 +8624,14 @@
      "p": 11
     },
     {
-     "lag": "Man United",
-     "s": 8,
-     "v": 3,
-     "o": 2,
-     "f": 3,
-     "gm": 15,
-     "im": 16,
-     "p": 11
-    },
-    {
      "lag": "Newcastle",
-     "s": 9,
+     "s": 10,
      "v": 2,
-     "o": 3,
+     "o": 4,
      "f": 4,
-     "gm": 11,
-     "im": 13,
-     "p": 9
-    },
-    {
-     "lag": "Ipswich",
-     "s": 8,
-     "v": 2,
-     "o": 3,
-     "f": 3,
-     "gm": 8,
-     "im": 12,
-     "p": 9
+     "gm": 13,
+     "im": 15,
+     "p": 10
     },
     {
      "lag": "Sunderland",
@@ -8654,27 +8644,57 @@
      "p": 9
     },
     {
+     "lag": "Ipswich",
+     "s": 9,
+     "v": 2,
+     "o": 3,
+     "f": 4,
+     "gm": 8,
+     "im": 16,
+     "p": 9
+    },
+    {
      "lag": "Crystal Palace",
-     "s": 8,
+     "s": 9,
      "v": 2,
      "o": 1,
-     "f": 5,
+     "f": 6,
      "gm": 12,
-     "im": 18,
+     "im": 20,
      "p": 7
     },
     {
      "lag": "Fulham",
-     "s": 8,
+     "s": 9,
      "v": 1,
      "o": 2,
-     "f": 5,
-     "gm": 8,
-     "im": 16,
+     "f": 6,
+     "gm": 9,
+     "im": 18,
      "p": 5
     }
    ],
    "borta": [
+    {
+     "lag": "Arsenal",
+     "s": 10,
+     "v": 5,
+     "o": 4,
+     "f": 1,
+     "gm": 12,
+     "im": 9,
+     "p": 19
+    },
+    {
+     "lag": "Liverpool",
+     "s": 9,
+     "v": 5,
+     "o": 3,
+     "f": 1,
+     "gm": 17,
+     "im": 11,
+     "p": 18
+    },
     {
      "lag": "Newcastle",
      "s": 8,
@@ -8686,14 +8706,14 @@
      "p": 16
     },
     {
-     "lag": "Arsenal",
-     "s": 9,
+     "lag": "Brighton",
+     "s": 10,
      "v": 4,
-     "o": 4,
-     "f": 1,
-     "gm": 10,
-     "im": 8,
-     "p": 16
+     "o": 3,
+     "f": 3,
+     "gm": 16,
+     "im": 9,
+     "p": 15
     },
     {
      "lag": "Aston Villa",
@@ -8706,44 +8726,54 @@
      "p": 15
     },
     {
-     "lag": "Liverpool",
-     "s": 8,
-     "v": 4,
-     "o": 3,
-     "f": 1,
-     "gm": 12,
-     "im": 9,
-     "p": 15
-    },
-    {
-     "lag": "Brighton",
+     "lag": "Man City",
      "s": 9,
      "v": 4,
-     "o": 2,
-     "f": 3,
-     "gm": 15,
-     "im": 8,
-     "p": 14
-    },
-    {
-     "lag": "Man City",
-     "s": 8,
-     "v": 4,
-     "o": 2,
+     "o": 3,
      "f": 2,
      "gm": 15,
      "im": 10,
-     "p": 14
+     "p": 15
     },
     {
      "lag": "Brentford",
-     "s": 8,
-     "v": 2,
+     "s": 9,
+     "v": 3,
      "o": 5,
      "f": 1,
+     "gm": 15,
+     "im": 9,
+     "p": 14
+    },
+    {
+     "lag": "Chelsea",
+     "s": 9,
+     "v": 4,
+     "o": 1,
+     "f": 4,
+     "gm": 18,
+     "im": 15,
+     "p": 13
+    },
+    {
+     "lag": "Bournemouth",
+     "s": 9,
+     "v": 4,
+     "o": 1,
+     "f": 4,
+     "gm": 14,
+     "im": 16,
+     "p": 13
+    },
+    {
+     "lag": "Leeds",
+     "s": 10,
+     "v": 3,
+     "o": 3,
+     "f": 4,
      "gm": 12,
-     "im": 8,
-     "p": 11
+     "im": 10,
+     "p": 12
     },
     {
      "lag": "Hull",
@@ -8754,36 +8784,6 @@
      "gm": 10,
      "im": 10,
      "p": 10
-    },
-    {
-     "lag": "Chelsea",
-     "s": 8,
-     "v": 3,
-     "o": 1,
-     "f": 4,
-     "gm": 14,
-     "im": 15,
-     "p": 10
-    },
-    {
-     "lag": "Bournemouth",
-     "s": 8,
-     "v": 3,
-     "o": 1,
-     "f": 4,
-     "gm": 12,
-     "im": 16,
-     "p": 10
-    },
-    {
-     "lag": "Leeds",
-     "s": 9,
-     "v": 2,
-     "o": 3,
-     "f": 4,
-     "gm": 7,
-     "im": 10,
-     "p": 9
     },
     {
      "lag": "Tottenham",
@@ -8806,24 +8806,24 @@
      "p": 8
     },
     {
-     "lag": "Sunderland",
-     "s": 9,
-     "v": 2,
-     "o": 2,
-     "f": 5,
-     "gm": 10,
-     "im": 15,
+     "lag": "Nott'm Forest",
+     "s": 10,
+     "v": 1,
+     "o": 5,
+     "f": 4,
+     "gm": 11,
+     "im": 18,
      "p": 8
     },
     {
-     "lag": "Nott'm Forest",
-     "s": 9,
-     "v": 1,
-     "o": 4,
-     "f": 4,
-     "gm": 9,
-     "im": 16,
-     "p": 7
+     "lag": "Sunderland",
+     "s": 10,
+     "v": 2,
+     "o": 2,
+     "f": 6,
+     "gm": 10,
+     "im": 17,
+     "p": 8
     },
     {
      "lag": "Everton",
@@ -8876,271 +8876,271 @@
      "p": 3
     }
    ],
-   "till": "2026-12-27"
+   "till": "2026-12-30"
   },
   "England/Championship": {
    "totalt": [
     {
      "lag": "Middlesbrough",
-     "s": 23,
-     "v": 13,
+     "s": 24,
+     "v": 14,
      "o": 6,
      "f": 4,
-     "gm": 41,
-     "im": 25,
+     "gm": 44,
+     "im": 27,
+     "p": 48
+    },
+    {
+     "lag": "Stoke",
+     "s": 24,
+     "v": 14,
+     "o": 3,
+     "f": 7,
+     "gm": 36,
+     "im": 27,
      "p": 45
     },
     {
      "lag": "Wolves",
-     "s": 23,
+     "s": 24,
      "v": 12,
-     "o": 7,
+     "o": 8,
      "f": 4,
      "gm": 40,
      "im": 26,
-     "p": 43
+     "p": 44
     },
     {
      "lag": "West Brom",
-     "s": 23,
+     "s": 24,
      "v": 12,
      "o": 7,
-     "f": 4,
+     "f": 5,
      "gm": 34,
-     "im": 20,
+     "im": 26,
      "p": 43
     },
     {
-     "lag": "Stoke",
-     "s": 23,
-     "v": 13,
-     "o": 3,
-     "f": 7,
-     "gm": 33,
-     "im": 27,
-     "p": 42
-    },
-    {
      "lag": "Birmingham",
-     "s": 23,
+     "s": 24,
      "v": 11,
      "o": 6,
-     "f": 6,
-     "gm": 39,
-     "im": 26,
+     "f": 7,
+     "gm": 42,
+     "im": 30,
      "p": 39
     },
     {
      "lag": "Southampton",
-     "s": 23,
+     "s": 24,
      "v": 11,
      "o": 6,
-     "f": 6,
+     "f": 7,
      "gm": 41,
-     "im": 29,
+     "im": 32,
      "p": 39
     },
     {
+     "lag": "West Ham",
+     "s": 24,
+     "v": 10,
+     "o": 8,
+     "f": 6,
+     "gm": 48,
+     "im": 29,
+     "p": 38
+    },
+    {
      "lag": "Swansea",
-     "s": 23,
+     "s": 24,
+     "v": 10,
+     "o": 7,
+     "f": 7,
+     "gm": 39,
+     "im": 32,
+     "p": 37
+    },
+    {
+     "lag": "Norwich",
+     "s": 24,
      "v": 10,
      "o": 6,
-     "f": 7,
-     "gm": 37,
-     "im": 30,
+     "f": 8,
+     "gm": 46,
+     "im": 34,
      "p": 36
     },
     {
-     "lag": "West Ham",
-     "s": 23,
+     "lag": "Sheffield United",
+     "s": 24,
      "v": 9,
-     "o": 8,
+     "o": 9,
      "f": 6,
-     "gm": 45,
-     "im": 29,
-     "p": 35
+     "gm": 36,
+     "im": 28,
+     "p": 36
     },
     {
-     "lag": "Sheffield United",
-     "s": 23,
+     "lag": "Wrexham",
+     "s": 24,
      "v": 9,
      "o": 8,
-     "f": 6,
-     "gm": 34,
+     "f": 7,
+     "gm": 28,
      "im": 26,
      "p": 35
     },
     {
-     "lag": "Wrexham",
-     "s": 23,
-     "v": 9,
-     "o": 8,
-     "f": 6,
-     "gm": 28,
-     "im": 25,
-     "p": 35
-    },
-    {
-     "lag": "Norwich",
-     "s": 23,
-     "v": 9,
-     "o": 6,
-     "f": 8,
-     "gm": 45,
-     "im": 34,
-     "p": 33
-    },
-    {
      "lag": "QPR",
-     "s": 23,
+     "s": 24,
      "v": 8,
-     "o": 9,
+     "o": 10,
      "f": 6,
-     "gm": 32,
-     "im": 27,
-     "p": 33
+     "gm": 34,
+     "im": 29,
+     "p": 34
     },
     {
      "lag": "Bolton",
-     "s": 23,
+     "s": 24,
      "v": 10,
      "o": 3,
-     "f": 10,
-     "gm": 36,
-     "im": 41,
+     "f": 11,
+     "gm": 38,
+     "im": 44,
      "p": 33
     },
     {
-     "lag": "Portsmouth",
-     "s": 23,
-     "v": 8,
-     "o": 6,
-     "f": 9,
-     "gm": 27,
-     "im": 28,
-     "p": 30
-    },
-    {
      "lag": "Blackburn",
-     "s": 23,
-     "v": 8,
+     "s": 24,
+     "v": 9,
      "o": 5,
      "f": 10,
-     "gm": 31,
+     "gm": 32,
      "im": 36,
-     "p": 29
+     "p": 32
     },
     {
      "lag": "Cardiff",
-     "s": 23,
-     "v": 7,
+     "s": 24,
+     "v": 8,
      "o": 7,
      "f": 9,
-     "gm": 40,
-     "im": 42,
-     "p": 28
-    },
-    {
-     "lag": "Charlton",
-     "s": 23,
-     "v": 7,
-     "o": 7,
-     "f": 9,
-     "gm": 24,
-     "im": 32,
-     "p": 28
+     "gm": 44,
+     "im": 45,
+     "p": 31
     },
     {
      "lag": "Millwall",
-     "s": 23,
-     "v": 7,
+     "s": 24,
+     "v": 8,
      "o": 6,
      "f": 10,
-     "gm": 31,
-     "im": 36,
-     "p": 27
+     "gm": 35,
+     "im": 38,
+     "p": 30
     },
     {
-     "lag": "Lincoln",
-     "s": 23,
-     "v": 5,
+     "lag": "Portsmouth",
+     "s": 24,
+     "v": 8,
+     "o": 6,
+     "f": 10,
+     "gm": 29,
+     "im": 32,
+     "p": 30
+    },
+    {
+     "lag": "Charlton",
+     "s": 24,
+     "v": 7,
      "o": 7,
-     "f": 11,
-     "gm": 22,
-     "im": 37,
-     "p": 22
+     "f": 10,
+     "gm": 24,
+     "im": 33,
+     "p": 28
     },
     {
      "lag": "Watford",
-     "s": 23,
+     "s": 24,
      "v": 5,
-     "o": 6,
+     "o": 7,
      "f": 12,
      "gm": 26,
      "im": 42,
-     "p": 21
+     "p": 22
+    },
+    {
+     "lag": "Lincoln",
+     "s": 24,
+     "v": 5,
+     "o": 7,
+     "f": 12,
+     "gm": 22,
+     "im": 38,
+     "p": 22
     },
     {
      "lag": "Derby",
-     "s": 23,
+     "s": 24,
      "v": 4,
-     "o": 8,
+     "o": 9,
      "f": 11,
-     "gm": 21,
-     "im": 38,
+     "gm": 23,
+     "im": 40,
+     "p": 21
+    },
+    {
+     "lag": "Burnley",
+     "s": 24,
+     "v": 3,
+     "o": 11,
+     "f": 10,
+     "gm": 32,
+     "im": 45,
      "p": 20
     },
     {
      "lag": "Bristol City",
-     "s": 23,
+     "s": 24,
      "v": 5,
      "o": 5,
-     "f": 13,
+     "f": 14,
      "gm": 21,
-     "im": 42,
+     "im": 45,
      "p": 20
     },
     {
-     "lag": "Burnley",
-     "s": 23,
-     "v": 2,
-     "o": 11,
-     "f": 10,
-     "gm": 31,
-     "im": 45,
-     "p": 17
-    },
-    {
      "lag": "Preston",
-     "s": 23,
-     "v": 3,
+     "s": 24,
+     "v": 4,
      "o": 7,
      "f": 13,
-     "gm": 23,
+     "gm": 29,
      "im": 39,
-     "p": 16
+     "p": 19
     }
    ],
    "hemma": [
     {
-     "lag": "Southampton",
-     "s": 11,
-     "v": 9,
-     "o": 2,
-     "f": 0,
-     "gm": 28,
-     "im": 8,
-     "p": 29
-    },
-    {
      "lag": "Middlesbrough",
-     "s": 11,
-     "v": 8,
+     "s": 12,
+     "v": 9,
      "o": 3,
      "f": 0,
-     "gm": 23,
+     "gm": 26,
+     "im": 13,
+     "p": 30
+    },
+    {
+     "lag": "Southampton",
+     "s": 12,
+     "v": 9,
+     "o": 2,
+     "f": 1,
+     "gm": 28,
      "im": 11,
-     "p": 27
+     "p": 29
     },
     {
      "lag": "Wolves",
@@ -9173,16 +9173,6 @@
      "p": 22
     },
     {
-     "lag": "West Brom",
-     "s": 11,
-     "v": 6,
-     "o": 4,
-     "f": 1,
-     "gm": 17,
-     "im": 8,
-     "p": 22
-    },
-    {
      "lag": "Cardiff",
      "s": 12,
      "v": 6,
@@ -9203,14 +9193,34 @@
      "p": 22
     },
     {
+     "lag": "West Brom",
+     "s": 12,
+     "v": 6,
+     "o": 4,
+     "f": 2,
+     "gm": 17,
+     "im": 14,
+     "p": 22
+    },
+    {
      "lag": "Wrexham",
-     "s": 11,
+     "s": 12,
      "v": 6,
      "o": 3,
-     "f": 2,
+     "f": 3,
      "gm": 18,
-     "im": 10,
+     "im": 11,
      "p": 21
+    },
+    {
+     "lag": "Swansea",
+     "s": 12,
+     "v": 5,
+     "o": 5,
+     "f": 2,
+     "gm": 20,
+     "im": 10,
+     "p": 20
     },
     {
      "lag": "QPR",
@@ -9223,14 +9233,14 @@
      "p": 20
     },
     {
-     "lag": "Swansea",
-     "s": 11,
-     "v": 5,
-     "o": 4,
-     "f": 2,
-     "gm": 18,
-     "im": 8,
-     "p": 19
+     "lag": "Norwich",
+     "s": 12,
+     "v": 6,
+     "o": 2,
+     "f": 4,
+     "gm": 21,
+     "im": 16,
+     "p": 20
     },
     {
      "lag": "Blackburn",
@@ -9253,23 +9263,23 @@
      "p": 18
     },
     {
-     "lag": "Birmingham",
-     "s": 11,
-     "v": 4,
-     "o": 5,
-     "f": 2,
-     "gm": 24,
-     "im": 17,
-     "p": 17
+     "lag": "Watford",
+     "s": 12,
+     "v": 5,
+     "o": 3,
+     "f": 4,
+     "gm": 13,
+     "im": 14,
+     "p": 18
     },
     {
-     "lag": "Norwich",
-     "s": 11,
-     "v": 5,
-     "o": 2,
-     "f": 4,
-     "gm": 20,
-     "im": 16,
+     "lag": "Birmingham",
+     "s": 12,
+     "v": 4,
+     "o": 5,
+     "f": 3,
+     "gm": 27,
+     "im": 21,
      "p": 17
     },
     {
@@ -9283,14 +9293,14 @@
      "p": 17
     },
     {
-     "lag": "Watford",
-     "s": 11,
-     "v": 5,
-     "o": 2,
+     "lag": "Millwall",
+     "s": 12,
+     "v": 4,
+     "o": 4,
      "f": 4,
-     "gm": 13,
-     "im": 14,
-     "p": 17
+     "gm": 22,
+     "im": 16,
+     "p": 16
     },
     {
      "lag": "Bolton",
@@ -9303,14 +9313,24 @@
      "p": 16
     },
     {
-     "lag": "Millwall",
-     "s": 11,
-     "v": 3,
-     "o": 4,
-     "f": 4,
-     "gm": 18,
-     "im": 14,
-     "p": 13
+     "lag": "Burnley",
+     "s": 12,
+     "v": 1,
+     "o": 8,
+     "f": 3,
+     "gm": 15,
+     "im": 18,
+     "p": 11
+    },
+    {
+     "lag": "Derby",
+     "s": 12,
+     "v": 2,
+     "o": 5,
+     "f": 5,
+     "gm": 13,
+     "im": 18,
+     "p": 11
     },
     {
      "lag": "Lincoln",
@@ -9323,16 +9343,6 @@
      "p": 11
     },
     {
-     "lag": "Derby",
-     "s": 11,
-     "v": 2,
-     "o": 4,
-     "f": 5,
-     "gm": 11,
-     "im": 16,
-     "p": 10
-    },
-    {
      "lag": "Preston",
      "s": 12,
      "v": 2,
@@ -9343,23 +9353,13 @@
      "p": 9
     },
     {
-     "lag": "Burnley",
-     "s": 11,
-     "v": 0,
-     "o": 8,
-     "f": 3,
-     "gm": 14,
-     "im": 18,
-     "p": 8
-    },
-    {
      "lag": "Bristol City",
-     "s": 11,
+     "s": 12,
      "v": 2,
      "o": 1,
-     "f": 8,
+     "f": 9,
      "gm": 8,
-     "im": 22,
+     "im": 25,
      "p": 7
     }
    ],
@@ -9385,6 +9385,36 @@
      "p": 21
     },
     {
+     "lag": "West Ham",
+     "s": 12,
+     "v": 5,
+     "o": 5,
+     "f": 2,
+     "gm": 25,
+     "im": 14,
+     "p": 20
+    },
+    {
+     "lag": "Stoke",
+     "s": 12,
+     "v": 6,
+     "o": 2,
+     "f": 4,
+     "gm": 18,
+     "im": 18,
+     "p": 20
+    },
+    {
+     "lag": "Wolves",
+     "s": 12,
+     "v": 5,
+     "o": 4,
+     "f": 3,
+     "gm": 15,
+     "im": 14,
+     "p": 19
+    },
+    {
      "lag": "Middlesbrough",
      "s": 12,
      "v": 5,
@@ -9395,33 +9425,13 @@
      "p": 18
     },
     {
-     "lag": "Wolves",
-     "s": 11,
-     "v": 5,
-     "o": 3,
-     "f": 3,
-     "gm": 15,
-     "im": 14,
-     "p": 18
-    },
-    {
-     "lag": "West Ham",
-     "s": 11,
-     "v": 4,
-     "o": 5,
-     "f": 2,
-     "gm": 22,
-     "im": 14,
-     "p": 17
-    },
-    {
      "lag": "Bolton",
-     "s": 11,
+     "s": 12,
      "v": 5,
      "o": 2,
-     "f": 4,
-     "gm": 19,
-     "im": 20,
+     "f": 5,
+     "gm": 21,
+     "im": 23,
      "p": 17
     },
     {
@@ -9435,16 +9445,6 @@
      "p": 17
     },
     {
-     "lag": "Stoke",
-     "s": 11,
-     "v": 5,
-     "o": 2,
-     "f": 4,
-     "gm": 15,
-     "im": 18,
-     "p": 17
-    },
-    {
      "lag": "Norwich",
      "s": 12,
      "v": 4,
@@ -9453,6 +9453,26 @@
      "gm": 25,
      "im": 18,
      "p": 16
+    },
+    {
+     "lag": "Sheffield United",
+     "s": 12,
+     "v": 3,
+     "o": 5,
+     "f": 4,
+     "gm": 17,
+     "im": 19,
+     "p": 14
+    },
+    {
+     "lag": "QPR",
+     "s": 12,
+     "v": 3,
+     "o": 5,
+     "f": 4,
+     "gm": 13,
+     "im": 17,
+     "p": 14
     },
     {
      "lag": "Wrexham",
@@ -9476,32 +9496,22 @@
     },
     {
      "lag": "Portsmouth",
-     "s": 11,
+     "s": 12,
      "v": 3,
      "o": 4,
-     "f": 4,
-     "gm": 8,
-     "im": 8,
+     "f": 5,
+     "gm": 10,
+     "im": 12,
      "p": 13
     },
     {
-     "lag": "Sheffield United",
-     "s": 11,
+     "lag": "Blackburn",
+     "s": 12,
      "v": 3,
      "o": 4,
-     "f": 4,
+     "f": 5,
      "gm": 15,
-     "im": 17,
-     "p": 13
-    },
-    {
-     "lag": "QPR",
-     "s": 11,
-     "v": 3,
-     "o": 4,
-     "f": 4,
-     "gm": 11,
-     "im": 15,
+     "im": 21,
      "p": 13
     },
     {
@@ -9516,22 +9526,22 @@
     },
     {
      "lag": "Lincoln",
-     "s": 11,
+     "s": 12,
      "v": 3,
      "o": 2,
-     "f": 6,
+     "f": 7,
      "gm": 10,
-     "im": 18,
+     "im": 19,
      "p": 11
     },
     {
-     "lag": "Blackburn",
-     "s": 11,
+     "lag": "Preston",
+     "s": 12,
      "v": 2,
      "o": 4,
-     "f": 5,
-     "gm": 14,
-     "im": 21,
+     "f": 6,
+     "gm": 18,
+     "im": 20,
      "p": 10
     },
     {
@@ -9555,6 +9565,16 @@
      "p": 10
     },
     {
+     "lag": "Cardiff",
+     "s": 12,
+     "v": 2,
+     "o": 3,
+     "f": 7,
+     "gm": 16,
+     "im": 24,
+     "p": 9
+    },
+    {
      "lag": "Burnley",
      "s": 12,
      "v": 2,
@@ -9565,33 +9585,13 @@
      "p": 9
     },
     {
-     "lag": "Preston",
-     "s": 11,
-     "v": 1,
-     "o": 4,
-     "f": 6,
-     "gm": 12,
-     "im": 20,
-     "p": 7
-    },
-    {
-     "lag": "Cardiff",
-     "s": 11,
-     "v": 1,
-     "o": 3,
-     "f": 7,
-     "gm": 12,
-     "im": 21,
-     "p": 6
-    },
-    {
      "lag": "Charlton",
-     "s": 11,
+     "s": 12,
      "v": 1,
      "o": 3,
-     "f": 7,
+     "f": 8,
      "gm": 8,
-     "im": 22,
+     "im": 23,
      "p": 6
     },
     {
@@ -9605,7 +9605,7 @@
      "p": 4
     }
    ],
-   "till": "2026-12-26"
+   "till": "2026-12-29"
   }
  },
  "statistik": {
@@ -11163,33 +11163,53 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 2,
+   "lyckade": 20,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.1-flash-lite": 2
+    "gemini-3.5-flash-lite": 9,
+    "gemini-3.1-flash-lite": 10,
+    "gemini-3.6-flash": 1
    },
    "tokens": {
+    "gemini-3.5-flash-lite": {
+     "in": 39067,
+     "ut": 16603
+    },
     "gemini-3.1-flash-lite": {
-     "in": 8068,
-     "ut": 6855
+     "in": 42132,
+     "ut": 13121
+    },
+    "gemini-3.6-flash": {
+     "in": 2468,
+     "ut": 624
     }
    },
    "stoppad": null,
-   "tid": "2026-12-30T18:04:53Z"
+   "tid": "2026-12-31T18:07:36Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "modeller": {
+    "gemini-3.5-flash-lite": {
+     "anrop": 9,
+     "in": 39067,
+     "ut": 16603
+    },
     "gemini-3.1-flash-lite": {
-     "anrop": 2,
-     "in": 8068,
-     "ut": 6855
+     "anrop": 10,
+     "in": 42132,
+     "ut": 13121
+    },
+    "gemini-3.6-flash": {
+     "anrop": 1,
+     "in": 2468,
+     "ut": 624
     }
    }
   },
   "odds": {
-   "kvar": 258,
-   "tid": "2026-12-30T18:01:43Z"
+   "kvar": 248,
+   "tid": "2026-12-31T18:01:36Z"
   }
  },
  "tipsare_form": [
