@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2026-12-31T18:07:36Z",
+ "genererad": "2027-01-01T18:10:06Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -11,7 +11,7 @@
   "spelstopp": "2027-01-02T14:59:00Z",
   "status": "oppen",
   "frusen": null,
-  "omsattning": 2804688.0,
+  "omsattning": 4549340.0,
   "radpris": 1,
   "utdelning": null,
   "vinnare": null
@@ -26,113 +26,113 @@
    "land": "England",
    "avspark": "2027-01-02T17:30:00Z",
    "chans": {
-    "1": 0.4147,
-    "X": 0.2587,
-    "2": 0.3266
+    "1": 0.4311,
+    "X": 0.2595,
+    "2": 0.3094
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 37.0,
-    "X": 27.0,
+    "1": 36.0,
+    "X": 28.0,
     "2": 36.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0447,
-    "X": -0.0113,
-    "2": -0.0334
+    "1": 0.0711,
+    "X": -0.0205,
+    "2": -0.0506
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4157,
-    "X": 0.2585,
-    "2": 0.3259
+    "1": 0.4736,
+    "X": 0.2311,
+    "2": 0.2953
    },
    "varde_tips": {
-    "1": 0.0457,
-    "X": -0.0115,
-    "2": -0.0341
+    "1": 0.1136,
+    "X": -0.0489,
+    "2": -0.0647
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.28,
+     "1": 2.2,
      "X": 3.65,
-     "2": 2.89
+     "2": 3.04
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.33,
-      "X": 3.81,
-      "2": 2.95
+      "1": 2.2,
+      "X": 3.72,
+      "2": 3.26
      },
      {
       "bolag": "svenskaspel",
-      "1": 2.38,
-      "X": 3.8,
-      "2": 2.95
-     },
-     {
-      "bolag": "betsson",
-      "1": 2.24,
-      "X": 3.61,
-      "2": 3.04
-     },
-     {
-      "bolag": "nordicbet",
-      "1": 2.32,
-      "X": 3.6,
-      "2": 2.9
-     },
-     {
-      "bolag": "betfair_ex_eu",
-      "1": 2.36,
+      "1": 2.28,
       "X": 3.8,
       "2": 3.1
      },
      {
+      "bolag": "betsson",
+      "1": 2.21,
+      "X": 3.61,
+      "2": 3.09
+     },
+     {
+      "bolag": "nordicbet",
+      "1": 2.22,
+      "X": 3.6,
+      "2": 3.1
+     },
+     {
+      "bolag": "betfair_ex_eu",
+      "1": 2.26,
+      "X": 3.75,
+      "2": 3.4
+     },
+     {
       "bolag": "williamhill",
-      "1": 2.3,
+      "1": 2.2,
       "X": 3.5,
-      "2": 2.8
+      "2": 3.0
      },
      {
       "bolag": "coolbet",
-      "1": 2.31,
-      "X": 3.7,
-      "2": 2.98
+      "1": 2.23,
+      "X": 3.75,
+      "2": 3.25
      },
      {
       "bolag": "marathonbet",
-      "1": 2.32,
+      "1": 2.23,
       "X": 3.68,
-      "2": 2.94
+      "2": 3.1
      },
      {
       "bolag": "sport888",
-      "1": 2.25,
+      "1": 2.15,
       "X": 3.5,
-      "2": 2.8
+      "2": 3.0
      },
      {
       "bolag": "betano_uk",
-      "1": 2.1,
+      "1": 2.0,
       "X": 3.7,
-      "2": 2.55
+      "2": 2.7
      },
      {
       "bolag": "betanysports",
-      "1": 2.3,
-      "X": 3.8,
-      "2": 2.94
+      "1": 2.24,
+      "X": 3.7,
+      "2": 3.13
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.2,
-      "X": 3.63,
-      "2": 2.87
+      "1": 2.15,
+      "X": 3.65,
+      "2": 2.93
      }
     ]
    },
@@ -147,41 +147,221 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "1",
-     "text": "Bournemouth är fyllda av självförtroende efter en 2-0-seger mot Crystal Palace, medan Aston Villa dras med defensiva problem och saknar avstängde Tyrone Mings.",
+     "text": "Bournemouth är fyllda av självförtroende efter en 2-0-seger mot Crystal Palace. Aston Villa har defensiva problem och saknar avstängde Tyrone Mings.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "1X2",
+     "text": "Bournemouth bröt en sju matcher lång segerlös svit genom att slå Crystal Palace med 2-0. Aston Villa gjorde 19 mål på sju ligamatcher och hade hållit nollan i tre raka segrar före förlusten mot Liverpool.",
+     "system": "1X2",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1",
-     "text": "Aston Villa föll ihop mot Liverpool efter ett rött kort på Mings. Bournemouth tog en livsviktig triumf mot Crystal Palace senast och väntas finna en väg till nya framgångar.",
-     "system": null,
-     "system_rader": null
+     "text": "Bournemouth vann mot Palace och är i form. Villa föll tungt senast och det blir ett tufft test.",
+     "system": "1",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "12",
-     "text": "Aston Villa saknar Tyrone Mings efter utvisning och har osäkert mittlås med Lindelöf. Bournemouth tog en rättvis 2-0-vinst mot Palace senast.",
+     "text": "Aston Villa kollapsade efter Mings utvisning senast och dras med osäkerhet i mittlåset. Bournemouth tog en rättvis seger mot Palace och har visat god form.",
+     "system": "12",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "X2",
+     "text": "Aston Villa är obesegrade i sina senaste sju bortamatcher och har visat god form. Bournemouth har haft svårt på hemmaplan med tre raka matcher utan vinst.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "2",
-     "text": "Trots den tunga förlusten mot Liverpool senast har Villa varit i utmärkt form. Bournemouth fick en boost mot Palace, men Villa bedöms ha tillräcklig kvalitet för att vinna.",
+     "text": "Aston Villa visade utmärkt form innan den senaste förlusten där de fick en tidig utvisning. Bournemouth bröt nyligen sin vinstfria svit men möter ett kvalitetsskickligt Villa som har övertag inbördes.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "2",
+     "text": "Skribenten har valt bort hemmalaget och kryssalternativet till förmån för bortalaget.",
+     "system": "2",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "X2",
-     "text": "Aston Villa såg ut att gå mot en trygg vinst innan ett tidigt rött kort mot Liverpool. De är bättre i dagsläget och ska ha tipset.",
-     "system": null,
-     "system_rader": null
+     "text": "Aston Villa imponerade trots förlusten mot Liverpool. De är bättre i dagsläget och bör ses som favoriter.",
+     "system": "X2",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Oddsen håller matchen jämn med knapp fördel för hemmalaget. Bournemouth är understreckade till 37 % och ses som ett intressant värdetecken av flera tipsare.",
-   "lagkoll": null,
+   "kommentar": "Oddsbolagen håller Bournemouth som knappa favoriter, medan svenska folket streckar matchen jämnt på 1. Flera experter tror på bortalaget Aston Villa.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.41,
+     "X": 0.27,
+     "2": 0.32
+    },
+    "skrallrisk": "låg",
+    "motivering": "Bournemouth bröt sin segerlösa svit senast, medan Aston Villa kommer från en tung förlust mot Liverpool med flera avbräck.",
+    "faktorer": [
+     "Bournemouth bröt segerlösa sviten senast",
+     "Aston Villa saknar Mings och har försvarsproblem efter 2-5 mot Liverpool",
+     "Aston Villa är starka på bortaplan"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 10,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 7,
+      "oavgjorda": 5,
+      "forlorade": 6,
+      "gjorda": 24,
+      "inslappta": 23,
+      "poang": 26
+     },
+     "form": "WLDLLD",
+     "franvaro": [
+      {
+       "spelare": "Ryan Christie",
+       "orsak": "Yellow cards",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Adrien Truffert",
+       "orsak": "Yellow cards",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Amine Adli",
+       "orsak": "Illness",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "James Hill",
+       "orsak": "Other",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ben Gannon-Doak",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Juanlu",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Alex Toth",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Julian Araujo",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 8,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 7,
+      "oavgjorda": 7,
+      "forlorade": 4,
+      "gjorda": 33,
+      "inslappta": 28,
+      "poang": 28
+     },
+     "form": "LWWWDW",
+     "franvaro": [
+      {
+       "spelare": "Tyrone Mings",
+       "orsak": "utvisning",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Joao Gomes",
+       "orsak": "2nd yellow",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "V. Nilsson Lindeloef",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Leon Goretzka",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Amadou Onana",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Alysson",
+       "orsak": "skada/frånvaro",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Lindelöf",
+       "orsak": "osäker form/skada",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 10,
@@ -295,11 +475,35 @@
      "franvaro": [
       {
        "nyckelspelare": false,
-       "orsak": "avstängning",
+       "orsak": "Yellow cards",
        "spelare": "Ryan Christie",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Yellow cards",
+       "spelare": "Adrien Truffert",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Illness",
+       "spelare": "Amine Adli",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Other",
+       "spelare": "James Hill",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -307,7 +511,7 @@
        "spelare": "Ben Gannon-Doak",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -315,7 +519,7 @@
        "spelare": "Juanlu",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -323,7 +527,7 @@
        "spelare": "Alex Toth",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -331,7 +535,15 @@
        "spelare": "Julian Araujo",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Ankle Injury",
+       "spelare": "J. Sanchez",
+       "status": "borta",
+       "kalla": "footballpredictions.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -340,60 +552,28 @@
        "status": "borta",
        "kalla": "bettingstugan.se",
        "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "skada",
-       "spelare": "Marcus Tavernier",
-       "status": "borta",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Ankle Injury",
-       "spelare": "J. Sanchez",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "huvudskada",
-       "spelare": "James Hill",
-       "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Illness",
-       "spelare": "A. Adli",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Har fortsatt på den inslagna vägen trots dippande resultat och slog Palace med 2-0.",
+       "text": "Fortsatt på inslagen väg trots dippande resultat och slog Palace med 2-0.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Bröt en sju matcher lång vinstlös svit senast mot Crystal Palace.",
+       "text": "Har inte vunnit på hemmaplan i tre raka matcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Bröt en sju matcher lång segerlös svit genom att slå Crystal Palace med 2-0.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har inte vunnit mot Aston Villa i ligasammanhang på de senaste sju mötena.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har haft svårt med målskyttet och försvarar sig inte lika bra som tidigare.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Kommer från en 2-0-seger mot Crystal Palace och är fyllda av självförtroende.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -406,23 +586,47 @@
        "spelare": "Tyrone Mings",
        "status": "borta",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "2nd yellow",
+       "spelare": "Joao Gomes",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Thigh",
+       "spelare": "V. Nilsson Lindeloef",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Thigh",
        "spelare": "Leon Goretzka",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "Knee",
        "spelare": "Amadou Onana",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada/frånvaro",
+       "spelare": "Alysson",
+       "status": "osaker",
+       "kalla": "speltips.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -430,29 +634,29 @@
        "spelare": "Lindelöf",
        "status": "osaker",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Kollapsade efter utvisning mot Liverpool och har ett osäkert mittlås.",
+       "text": "Kollapsade efter utvisning mot Liverpool.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Hade en 13 matcher lång obesegrad svit innan senaste förlusten mot Liverpool.",
+       "text": "Obesegrade i sina senaste sju bortamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Gjorde 19 mål på sju ligamatcher och hade hållit nollan i tre raka segrar före förlusten mot Liverpool.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Hade en 13 matcher lång förlustfri svit i ligan innan nederlaget mot Liverpool.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Brutalt fin form under december med 13 poäng av 15 möjliga.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Dras med defensiva problem efter en 5-2-förlust mot Liverpool.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -471,113 +675,113 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.8185,
-    "X": 0.1193,
-    "2": 0.0623
+    "1": 0.8346,
+    "X": 0.1121,
+    "2": 0.0533
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 81.0,
-    "X": 11.0,
-    "2": 8.0
+    "1": 85.0,
+    "X": 9.0,
+    "2": 6.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0085,
-    "X": 0.0093,
-    "2": -0.0177
+    "1": -0.0154,
+    "X": 0.0221,
+    "2": -0.0067
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.8527,
-    "X": 0.0959,
-    "2": 0.0514
+    "1": 0.9234,
+    "X": 0.0514,
+    "2": 0.0252
    },
    "varde_tips": {
-    "1": 0.0427,
-    "X": -0.0141,
-    "2": -0.0286
+    "1": 0.0734,
+    "X": -0.0386,
+    "2": -0.0348
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.16,
-     "X": 7.91,
-     "2": 15.28
+     "1": 1.14,
+     "X": 8.45,
+     "2": 17.93
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.18,
-      "X": 8.22,
-      "2": 15.14
+      "1": 1.15,
+      "X": 8.75,
+      "2": 18.06
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.18,
-      "X": 8.0,
-      "2": 18.0
+      "1": 1.17,
+      "X": 8.5,
+      "2": 19.0
      },
      {
       "bolag": "betsson",
-      "1": 1.16,
-      "X": 7.78,
-      "2": 15.52
+      "1": 1.12,
+      "X": 8.64,
+      "2": 21.21
      },
      {
       "bolag": "nordicbet",
-      "1": 1.15,
-      "X": 8.2,
-      "2": 17.5
+      "1": 1.13,
+      "X": 8.7,
+      "2": 22.0
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.18,
-      "X": 9.2,
-      "2": 20.0
+      "1": 1.16,
+      "X": 9.6,
+      "2": 24.0
      },
      {
       "bolag": "williamhill",
-      "1": 1.17,
-      "X": 7.5,
-      "2": 15.0
+      "1": 1.14,
+      "X": 8.5,
+      "2": 17.0
      },
      {
       "bolag": "coolbet",
       "1": 1.16,
-      "X": 8.5,
-      "2": 17.5
+      "X": 9.15,
+      "2": 20.0
      },
      {
       "bolag": "marathonbet",
-      "1": 1.17,
-      "X": 7.9,
-      "2": 16.5
+      "1": 1.14,
+      "X": 8.8,
+      "2": 20.5
      },
      {
       "bolag": "sport888",
-      "1": 1.17,
-      "X": 7.5,
-      "2": 13.0
+      "1": 1.14,
+      "X": 8.0,
+      "2": 17.0
      },
      {
       "bolag": "betano_uk",
-      "1": 1.13,
-      "X": 7.5,
-      "2": 13.0
+      "1": 1.1,
+      "X": 8.0,
+      "2": 15.0
      },
      {
       "bolag": "betanysports",
-      "1": 1.18,
-      "X": 8.22,
-      "2": 15.14
+      "1": 1.16,
+      "X": 8.44,
+      "2": 16.88
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.14,
-      "X": 7.75,
-      "2": 13.75
+      "1": 1.11,
+      "X": 8.0,
+      "2": 17.0
      }
     ]
    },
@@ -592,41 +796,167 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "1",
-     "text": "Arsenal är serieledare och visade fin form mot Fulham, medan Ipswich ligger i botten och har förlorat fem av sina sex senaste ligamatcher.",
+     "text": "Arsenal leder ligan och har fin form, medan Ipswich ligger i botten och kämpar för att undvika nedflyttning efter tunga förluster.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "1",
+     "text": "Arsenal har gått 13 raka ligamatcher utan förlust och har gjort elva mål på sina fyra senaste hemma. Ipswich har gått fyra matcher utan mål.",
+     "system": "1",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1",
-     "text": "Arsenal vände och vann derbyt mot Fulham och ställs nu mot ligans sämsta lag. Ipswich är segerlösa över tolv raka matcher och har usel målskillnad.",
-     "system": null,
-     "system_rader": null
+     "text": "Arsenal är för starka för ett Ipswich som är ligans sämsta lag. Traktorpojkarna är segerlösa och släpper in mycket mål.",
+     "system": "1",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1",
-     "text": "Arsenal vände och vann derbyt mot Fulham men saknar lite spets. Ipswich blev söndertrasade av Chelsea och håller inte måttet.",
+     "text": "Arsenal vände och vann derbyt mot Fulham trots bristande spets. Ipswich söndertrasades av Chelsea och håller inte måttet.",
+     "system": "1",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Arsenal är obesegrade i sina 13 senaste matcher och starka på hemmaplan. Ipswich har fyra raka bortaförluster och har inte vunnit på sina 12 senaste matcher.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "1",
-     "text": "Arsenal är serieledare och mycket starka på hemmaplan. Ipswich ligger sist, har stora defensiva problem och har haft svårt att göra mål.",
+     "text": "Arsenal leder ligan och är starka hemma medan Ipswich ligger sist med ligans sämsta bortaförsvar. Skribenten tippar en klar 3-0-seger för hemmalaget.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1",
-     "text": "Ipswich nollades på nytt och räcker inte till för spel i Premier League. Vi spikar av Arsenal.",
-     "system": null,
-     "system_rader": null
+     "text": "Ipswich räcker helt enkelt inte till för Premier League. De är inne i en svag period och Arsenal ska vinna detta.",
+     "system": "1",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Arsenal är mycket stora favoriter och streckas därefter. Ipswich ligger i botten och ingen av de analyserade källorna tror på en skräll.",
-   "lagkoll": null,
+   "kommentar": "Arsenal är klara favoriter med 83 % chans och streckas högt på 85 %. Tipsarna är eniga om en säker etta mot ett svagt Ipswich.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.81,
+     "X": 0.13,
+     "2": 0.06
+    },
+    "skrallrisk": "låg",
+    "motivering": "Arsenal är överlägsna trots frågetecken kring Saka och en tendens att kryssa, då Ipswich är i fritt fall utan permanent tränare.",
+    "faktorer": [
+     "Arsenal har Saka osäker och Gyökeres borta",
+     "Ipswich saknar permanent tränare och har 12 raka utan vinst",
+     "Ipswich har inte gjort mål på fyra matcher",
+     "Arsenal har kryssat mycket trots obesegrad svit"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 1,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 12,
+      "oavgjorda": 5,
+      "forlorade": 1,
+      "gjorda": 31,
+      "inslappta": 16,
+      "poang": 41
+     },
+     "form": "WDWWDD",
+     "franvaro": [
+      {
+       "spelare": "Viktor Gyökeres",
+       "orsak": "bänkad",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Bukayo Saka",
+       "orsak": "Lårskada",
+       "status": "osaker",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Kepa Arrizabalaga",
+       "orsak": "Personliga skäl",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 20,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 3,
+      "oavgjorda": 4,
+      "forlorade": 11,
+      "gjorda": 18,
+      "inslappta": 39,
+      "poang": 13
+     },
+     "form": "LDLLLL",
+     "franvaro": [
+      {
+       "spelare": "Darnell Furlong",
+       "orsak": "Knäskada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Exequiel Palacios",
+       "orsak": "Lårskada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Sasa Lukic",
+       "orsak": "Lårskada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 1,
@@ -748,41 +1078,41 @@
       },
       {
        "nyckelspelare": true,
-       "orsak": "lårskada",
+       "orsak": "Lårskada",
        "spelare": "Bukayo Saka",
        "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Personal Reasons",
-       "spelare": "K. Arrizabalaga",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "orsak": "Personliga skäl",
+       "spelare": "Kepa Arrizabalaga",
+       "status": "osaker",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Vände och vann derbyt mot Fulham men saknar lite skärpa i spetsen.",
+       "text": "Vände och vann mot Fulham men har brister i spetsen.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Obesegrade i 13 raka ligamatcher och starkt hemmafacit.",
+       "text": "Har vunnit 10 av sina senaste 11 hemma-matcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har gått 13 raka ligamatcher utan förlust.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har gått 10 matcher utan att hålla nollan men har 13 raka matcher i ligan utan förlust.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "De regerande mästarna har spelat många kryssmatcher under hösten.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har gjort 2,17 mål per hemmamatch på sistone och vill behålla serieledningen.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -790,50 +1120,50 @@
     "borta": {
      "franvaro": [
       {
-       "nyckelspelare": true,
-       "orsak": "hamstringskada",
-       "spelare": "Sasa Lukic",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
        "nyckelspelare": false,
-       "orsak": "knäskada",
+       "orsak": "Knäskada",
        "spelare": "Darnell Furlong",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "lårskada",
+       "orsak": "Lårskada",
        "spelare": "Exequiel Palacios",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Lårskada",
+       "spelare": "Sasa Lukic",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Söndertrasade av Chelsea senast (0-4) och jagar en ny tränare.",
+       "text": "Sökandet efter en ny tränare pågår efter stryk mot Chelsea.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Managerlös klubb med lång förlust- och måltorka.",
+       "text": "Har förlorat fyra raka bortamatcher och misslyckats att göra mål i sina fyra senaste matcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har gått fyra matcher utan mål.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Leds tillfälligt av interimtränare och har 12 raka matcher utan vinst.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Involverade i en tajt bottenstrid och saknar en permanent tränare.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Kämpar för att undvika nedflyttning och har förlorat fem av de senaste sex ligamatcherna.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -852,113 +1182,113 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.5878,
-    "X": 0.2236,
-    "2": 0.1885
+    "1": 0.607,
+    "X": 0.2195,
+    "2": 0.1735
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 57.0,
+    "1": 59.0,
     "X": 25.0,
-    "2": 18.0
+    "2": 16.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0178,
-    "X": -0.0264,
-    "2": 0.0085
+    "1": 0.017,
+    "X": -0.0305,
+    "2": 0.0135
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.6099,
-    "X": 0.2179,
-    "2": 0.1723
+    "1": 0.641,
+    "X": 0.218,
+    "2": 0.141
    },
    "varde_tips": {
-    "1": 0.0399,
-    "X": -0.0321,
-    "2": -0.0077
+    "1": 0.051,
+    "X": -0.032,
+    "2": -0.019
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.61,
-     "X": 4.22,
-     "2": 5.0
+     "1": 1.56,
+     "X": 4.31,
+     "2": 5.44
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.62,
-      "X": 4.46,
-      "2": 5.13
+      "1": 1.56,
+      "X": 4.49,
+      "2": 5.79
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.65,
-      "X": 4.3,
-      "2": 5.4
+      "1": 1.61,
+      "X": 4.4,
+      "2": 5.75
      },
      {
       "bolag": "betsson",
-      "1": 1.63,
-      "X": 4.27,
-      "2": 4.9
+      "1": 1.53,
+      "X": 4.4,
+      "2": 5.85
      },
      {
       "bolag": "nordicbet",
-      "1": 1.58,
-      "X": 4.35,
-      "2": 5.3
+      "1": 1.52,
+      "X": 4.4,
+      "2": 5.9
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.66,
-      "X": 4.4,
-      "2": 5.6
+      "1": 1.61,
+      "X": 4.5,
+      "2": 6.0
      },
      {
       "bolag": "williamhill",
-      "1": 1.65,
+      "1": 1.57,
       "X": 4.0,
-      "2": 4.75
+      "2": 5.0
      },
      {
       "bolag": "coolbet",
-      "1": 1.62,
-      "X": 4.25,
-      "2": 5.35
+      "1": 1.58,
+      "X": 4.5,
+      "2": 5.9
      },
      {
       "bolag": "marathonbet",
-      "1": 1.65,
-      "X": 4.25,
-      "2": 4.95
+      "1": 1.6,
+      "X": 4.33,
+      "2": 5.35
      },
      {
       "bolag": "sport888",
-      "1": 1.65,
+      "1": 1.57,
       "X": 4.0,
-      "2": 4.6
+      "2": 5.0
      },
      {
       "bolag": "betano_uk",
-      "1": 1.53,
+      "1": 1.47,
       "X": 4.2,
-      "2": 4.33
+      "2": 4.6
      },
      {
       "bolag": "betanysports",
-      "1": 1.62,
+      "1": 1.58,
       "X": 4.45,
-      "2": 5.13
+      "2": 5.67
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.56,
-      "X": 4.25,
-      "2": 4.95
+      "1": 1.51,
+      "X": 4.3,
+      "2": 5.4
      }
     ]
    },
@@ -973,41 +1303,227 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "1",
-     "text": "Brentford kommer med gott självförtroende efter en vinst senast. Crystal Palace har stora defensiva problem på bortaplan och saknar dessutom avstängde Kamada.",
+     "text": "Brentford kommer från en 3-1-vinst mot Coventry och ser starka ut hemma. Crystal Palace har stora defensiva problem på bortaplan och saknar avstängda Kamada.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "1",
+     "text": "Brentford har bara vunnit fyra av nio hemma, men gästerna saknar Jean-Philippe Mateta. Crystal Palace tappade segrar sent i sina två senaste bortamatcher.",
+     "system": "1",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1X",
-     "text": "Crystal Palace kommer från en förlust mot Bournemouth och dras med flera tunga skador och avstängningar. Brentford är ett starkare lag för säsongen och mycket svårslagna.",
-     "system": null,
-     "system_rader": null
+     "text": "Brentford är ett bättre lag och svårslagna. Palace har skadebekymmer och kort vila.",
+     "system": "1X",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1X2",
-     "text": "Brentford var det bättre laget i 3-1-segern mot Coventry. Crystal Palace saknar skadade Mateta men har fått ett kollektivt uppsving sedan Franks tillträde.",
+     "text": "Brentford var det bättre laget i segern mot Coventry men Palace har fått ett kollektivt uppsving under sin nya tränare trots Matetas frånvaro.",
+     "system": "1X2",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Brentford forutsass vinna med 2-1 mot Crystal Palace. Skribenten rekommenderar hemmaseger i sitt Bet Builder-forslag.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "1",
-     "text": "Brentford är i god form och Palace har haft stora svårigheter på bortaplan samt med att släppa in sena mål.",
+     "text": "Brentford är starka nog att vinna hemma medan Palace har problem på bortaplan och saknar nyckelspelare. Palace har inte vunnit på sju bortamatcher.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1X",
-     "text": "Palace har börjat hitta rätt och kan försvara sig väl. Vi ser en jämn fight och tar gärna med krysset.",
-     "system": null,
-     "system_rader": null
+     "text": "Crystal Palace har börjat hitta rätt och försvarar sig väl. Det väntas bli en jämn kamp där krysset är befogat.",
+     "system": "1X",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Brentford är klara favoriter enligt oddsen och ges förtroende av tipsarna. Krysset är understreckat, vilket gör 1X till en solid lösning.",
-   "lagkoll": null,
+   "kommentar": "Brentford är favoriter på hemmaplan och ges 61 % chans av oddsen. De flesta tipsare väljer ettan mot ett skadedrabbat Crystal Palace.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.63,
+     "X": 0.22,
+     "2": 0.15
+    },
+    "skrallrisk": "låg",
+    "motivering": "Brentford är ett mycket mer stabilt lag på hemmaplan medan Palace kämpar i botten och har en omfattande frånvarolista som försvårar deras chanser. Den statistiska överlägsenheten i inbördes möten på hemmaplan stärker också Brentford.",
+    "faktorer": [
+     "Brentford är obesegrade i sina fem senaste hemma-H2H mot Palace",
+     "Crystal Palace ligger näst sist och släpper in 2,40 mål per bortamatch",
+     "Stora skadebekymmer och avstängningar hos Crystal Palace, inklusive osäkerhet kring Mateta",
+     "Brentford har en stark motivation i jakten på Europaspel"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 6,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 7,
+      "oavgjorda": 8,
+      "forlorade": 3,
+      "gjorda": 32,
+      "inslappta": 18,
+      "poang": 29
+     },
+     "form": "WDLWDD",
+     "franvaro": [
+      {
+       "spelare": "Aaron Hickey",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Rico Henry",
+       "orsak": "Groin",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Mathias Jensen",
+       "orsak": "Knock",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Nathan Collins",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Callum Wilson",
+       "orsak": "Foot",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Jannik Schuster",
+       "orsak": "Ankle",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Benjamin Arthur",
+       "orsak": "Muscle",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Jayden Meghoma",
+       "orsak": "Ankle",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 19,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 3,
+      "oavgjorda": 4,
+      "forlorade": 11,
+      "gjorda": 23,
+      "inslappta": 41,
+      "poang": 13
+     },
+     "form": "LDDWDL",
+     "franvaro": [
+      {
+       "spelare": "Mateta",
+       "orsak": "skada",
+       "status": "osaker",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Daichi Kamada",
+       "orsak": "Yellow cards",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "C. Oumar Doucoure",
+       "orsak": "Other",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Takehiro Tomiyasu",
+       "orsak": "Other",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ben Chilwell",
+       "orsak": "Calf",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ismaila Sarr",
+       "orsak": "Groin",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Quinten Timber",
+       "orsak": "Ankle",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Chadi Riad",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 6,
@@ -1121,73 +1637,89 @@
      "franvaro": [
       {
        "nyckelspelare": false,
-       "orsak": "Skada",
-       "spelare": "Mathias Jensen",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Skada",
-       "spelare": "Nathan Collins",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Skada",
-       "spelare": "Jannik Schuster",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Skada",
+       "orsak": "Thigh",
        "spelare": "Aaron Hickey",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Skada",
+       "orsak": "Groin",
+       "spelare": "Rico Henry",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knock",
+       "spelare": "Mathias Jensen",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee",
+       "spelare": "Nathan Collins",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Foot",
        "spelare": "Callum Wilson",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Hip Injury",
-       "spelare": "R. Henry",
+       "orsak": "Ankle",
+       "spelare": "Jannik Schuster",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Muscle",
+       "spelare": "Benjamin Arthur",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Ankle",
+       "spelare": "Jayden Meghoma",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Bättre lag i 3-1-segern mot Coventry efter att ha fått lite hjälp av gamla spelare.",
+       "text": "Tog en komfortabel seger mot Coventry.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har chans på andra raka segern efter vinsten mot Coventry.",
+       "text": "Obesegrade i de fem senaste hemma-H2H mot Crystal Palace.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har bara vunnit fyra av nio hemma.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Laget kommer från en seger mot Coventry och är nära topp fem.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Hoppet om Europaspel lever i högsta grad.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Laget är fyllt av självförtroende efter vinsten mot Coventry.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -1198,25 +1730,65 @@
        "nyckelspelare": true,
        "orsak": "skada",
        "spelare": "Mateta",
-       "status": "borta",
+       "status": "osaker",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": true,
-       "orsak": "Ljumskskada",
-       "spelare": "Ismaila Sarr",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Avstängning",
+       "orsak": "Yellow cards",
        "spelare": "Daichi Kamada",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Other",
+       "spelare": "C. Oumar Doucoure",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Other",
+       "spelare": "Takehiro Tomiyasu",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Calf",
+       "spelare": "Ben Chilwell",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Groin",
+       "spelare": "Ismaila Sarr",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Ankle",
+       "spelare": "Quinten Timber",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee",
+       "spelare": "Chadi Riad",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -1224,61 +1796,29 @@
        "spelare": "H. Ahanor",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Knee Injury - ACL",
-       "spelare": "C. Riad",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Ankle Injury",
-       "spelare": "Q. Timber",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Calf Injury",
-       "spelare": "B. Chilwell",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Injury",
-       "spelare": "C. Doucoure",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Har haft ett kollektivt uppsving sedan tränaren Franks tillträde.",
+       "text": "Kollektivt uppsving sedan tränarbytet.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Ligger tre poäng från säker mark och har problem med att släppa in sena mål.",
+       "text": "Har inte vunnit nagon av sina senaste sju bortamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Ledde både mot Aston Villa och Sunderland men tappade sent.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Laget har stora problem med att släppa in sena mål och ligger tre poäng från säker mark.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har anfallsvapen men fransmannen är tveksam till start.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Laget ligger i nedflyttningszonen och släpper in mycket mål på bortaplan.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -1297,71 +1837,71 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.7671,
-    "X": 0.1412,
-    "2": 0.0917
+    "1": 0.774,
+    "X": 0.139,
+    "2": 0.087
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 79.0,
-    "X": 12.0,
-    "2": 9.0
+    "1": 83.0,
+    "X": 10.0,
+    "2": 7.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.0229,
-    "X": 0.0212,
-    "2": 0.0017
+    "1": -0.056,
+    "X": 0.039,
+    "2": 0.017
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.8101,
-    "X": 0.1143,
-    "2": 0.0757
+    "1": 0.8733,
+    "X": 0.0794,
+    "2": 0.0473
    },
    "varde_tips": {
-    "1": 0.0201,
-    "X": -0.0057,
-    "2": -0.0143
+    "1": 0.0433,
+    "X": -0.0206,
+    "2": -0.0227
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.24,
-     "X": 6.68,
-     "2": 10.29
+     "1": 1.23,
+     "X": 6.81,
+     "2": 10.94
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.24,
-      "X": 7.04,
-      "2": 10.59
+      "X": 6.98,
+      "2": 11.17
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.27,
-      "X": 6.75,
-      "2": 11.5
+      "1": 1.24,
+      "X": 7.0,
+      "2": 13.0
      },
      {
       "bolag": "betsson",
-      "1": 1.23,
-      "X": 6.79,
-      "2": 11.12
+      "1": 1.21,
+      "X": 6.96,
+      "2": 12.51
      },
      {
       "bolag": "nordicbet",
-      "1": 1.26,
-      "X": 6.5,
-      "2": 10.0
+      "1": 1.21,
+      "X": 7.0,
+      "2": 12.5
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.27,
+      "1": 1.26,
       "X": 7.4,
-      "2": 12.5
+      "2": 13.0
      },
      {
       "bolag": "williamhill",
@@ -1371,9 +1911,9 @@
      },
      {
       "bolag": "coolbet",
-      "1": 1.24,
-      "X": 7.0,
-      "2": 11.0
+      "1": 1.26,
+      "X": 6.95,
+      "2": 12.0
      },
      {
       "bolag": "marathonbet",
@@ -1391,19 +1931,19 @@
       "bolag": "betano_uk",
       "1": 1.18,
       "X": 6.5,
-      "2": 8.5
+      "2": 9.0
      },
      {
       "bolag": "betanysports",
-      "1": 1.24,
-      "X": 7.04,
-      "2": 10.59
+      "1": 1.25,
+      "X": 7.0,
+      "2": 10.54
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.2,
-      "X": 6.75,
-      "2": 10.25
+      "1": 1.19,
+      "X": 6.9,
+      "2": 10.5
      }
     ]
    },
@@ -1418,34 +1958,202 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "1",
-     "text": "Liverpool vann stort senast och är starka hemma. Coventry har stora defensiva problem och har förlorat fyra av sina fem senaste ligamatcher.",
+     "text": "Liverpool besegrade Aston Villa med 5-2 och jagar toppen, medan Coventry kämpar i botten och har fyra förluster på de senaste fem.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "1",
+     "text": "Liverpool slog Aston Villa i veckan trots skadebekymmer. Coventry har släppt in minst tre mål i fyra av de fem senaste matcherna.",
+     "system": "1",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1X",
-     "text": "Liverpool skapar mycket men Isak bränner lägen och Barcola har skadats. Coventry är ur slag och radar upp sämre insatser, men krysset är ett häftigt skrälltecken.",
-     "system": null,
-     "system_rader": null
+     "text": "Liverpool bör vinna trots formsvag Isak men krysset är ett bra skrälltecken. Coventry är helt ur slag.",
+     "system": "1X",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1",
-     "text": "Liverpool vann stort senast och behöver inte komma upp i max för att besegra ett svagt Coventry. Coventry saknar Frank Onyeka efter rött kort.",
+     "text": "Liverpool visade storlek i segern mot Villa och ställs mot ett svagt Coventry som saknar avstängde Onyeka.",
+     "system": "1",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Liverpool är i fin form medan Coventry har förlorat sina fem senaste matcher och läcker mål bakåt. Liverpool förväntas vinna stort på Anfield.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1",
-     "text": "Liverpool gjorde en mäktig vändning på Villa Park. Coventry är ett av de sämsta lagen i ligan.",
-     "system": null,
-     "system_rader": null
+     "text": "Liverpool är storfavoriter och Coventry ses som ett av seriens sämsta lag. Det är en enkel hemmavinst att vänta.",
+     "system": "1",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Liverpool är en tung favorit och streckas i linje med oddsen. Majoriteten av tipsarna spikar ettan trots Coventrys utsatta läge.",
-   "lagkoll": null,
+   "kommentar": "Liverpool är omgångens största favorit med 77 % i chans och streckas till hela 83 %. Tipsarna spikar ettan mot ett formsvagt Coventry.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.73,
+     "X": 0.16,
+     "2": 0.11
+    },
+    "skrallrisk": "medel",
+    "motivering": "Trots Liverpools goda form och Coventrys usla defensiv är skadelistan hos hemmalaget så pass omfattande att det skapar en viss osäkerhet. Marknaden underskattar sannolikt risken för poängtapp när nyckelspelare som Van Dijk och Gakpo saknas.",
+    "faktorer": [
+     "Extremt tung skadelista för Liverpool",
+     "Coventry har defensiva problem och släpper in mycket mål",
+     "Liverpool har stark form trots avbräck",
+     "Coventry är svaga på bortaplan och har inte vunnit på fem matcher"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 4,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 9,
+      "oavgjorda": 6,
+      "forlorade": 3,
+      "gjorda": 29,
+      "inslappta": 19,
+      "poang": 33
+     },
+     "form": "WDWDLW",
+     "franvaro": [
+      {
+       "spelare": "Victor Munoz",
+       "orsak": "Illness",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Cody Gakpo",
+       "orsak": "Other",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Virgil van Dijk",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Milos Kerkez",
+       "orsak": "Yellow cards",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Vitezslav Jaros",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ryan Gravenberch",
+       "orsak": "Calf",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Bradley Barcola",
+       "orsak": "Calf",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "C. Bradley",
+       "orsak": "Knee Injury",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "footballpredictions.com",
+      "bettingstugan.se",
+      "rekatochklart.com",
+      "tipsmedoss.com"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 17,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 5,
+      "oavgjorda": 1,
+      "forlorade": 12,
+      "gjorda": 19,
+      "inslappta": 40,
+      "poang": 16
+     },
+     "form": "LLDLLW",
+     "franvaro": [
+      {
+       "spelare": "Frank Onyeka",
+       "orsak": "utvisning",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Caleb Yirenkyi",
+       "orsak": "Yellow cards",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Josh Eccles",
+       "orsak": "skadad fotled",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "T. Awoniyi",
+       "orsak": "Ankle Injury",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "H. Wright",
+       "orsak": "Muscle Injury",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 4,
@@ -1559,11 +2267,59 @@
      "franvaro": [
       {
        "nyckelspelare": true,
-       "orsak": "Knee Injury",
-       "spelare": "V. van Dijk",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "orsak": "Illness",
+       "spelare": "Victor Munoz",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": true,
+       "orsak": "Other",
+       "spelare": "Cody Gakpo",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": true,
+       "orsak": "Knee",
+       "spelare": "Virgil van Dijk",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Yellow cards",
+       "spelare": "Milos Kerkez",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Knee",
+       "spelare": "Vitezslav Jaros",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Calf",
+       "spelare": "Ryan Gravenberch",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Calf",
+       "spelare": "Bradley Barcola",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -1571,7 +2327,7 @@
        "spelare": "C. Bradley",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -1579,7 +2335,7 @@
        "spelare": "H. Ekitike",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -1587,69 +2343,29 @@
        "spelare": "W. Endo",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Illness",
-       "spelare": "V. Munoz",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Leg Injury",
-       "spelare": "A. Nallo",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Leg Injury",
-       "spelare": "B. Barcola",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Injury",
-       "spelare": "C. Gakpo",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Heel Injury",
-       "spelare": "R. Gravenberch",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Stark offensiv med framåtanda hos unga spelare och ett fint inhopp av Chiesa.",
+       "text": "Stark offensiv urladdning mot Aston Villa där flera spelare visade framfötterna.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Krigar i toppen och måste ta fler segrar för att vara med i titelstriden.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Obesegrade i sina senaste fyra matcher och starka på hemmaplan.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Liverpool vill hänga med i titelstriden och är starka hemma.",
+       "text": "Slog Aston Villa i veckan.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Kommer från en stark 5-2-seger borta mot Aston Villa.",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Alexander Isak bränner lägen och får dra ett stort lass i offensiven.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -1658,11 +2374,27 @@
      "franvaro": [
       {
        "nyckelspelare": true,
-       "orsak": "rött kort",
+       "orsak": "utvisning",
        "spelare": "Frank Onyeka",
        "status": "borta",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Yellow cards",
+       "spelare": "Caleb Yirenkyi",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skadad fotled",
+       "spelare": "Josh Eccles",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -1670,15 +2402,7 @@
        "spelare": "T. Awoniyi",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Ankle Injury",
-       "spelare": "J. Eccles",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -1686,35 +2410,43 @@
        "spelare": "H. Wright",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tränas av Lampard men har sällan gjort väsen av sig på främmande mark.",
+       "text": "Tränas av Lampard och har svårt på bortaplan.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Tränas av Frank Lampard och förlorar i regel mot toppklubbar.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Utan vinst i sina fem senaste matcher och har släppt in tre mål i fyra av de senaste fem matcherna.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Laget kämpar med defensiven och har släppt in många mål.",
+       "text": "Släppt in minst tre mål i fyra av de fem senaste matcherna.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har släppt in 16 mål på de senaste fem ligamatcherna.",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Coventry är ur slag och radar upp sämre insatser.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
     }
    },
-   "ai_marken": [],
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "ner",
+     "fore": 0.774,
+     "efter": 0.73,
+     "skal": []
+    }
+   ],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -1727,65 +2459,65 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.5036,
-    "X": 0.2691,
-    "2": 0.2273
+    "1": 0.5084,
+    "X": 0.2687,
+    "2": 0.2229
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 55.0,
+    "1": 56.0,
     "X": 27.0,
-    "2": 18.0
+    "2": 17.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.0464,
-    "X": -0.0009,
-    "2": 0.0473
+    "1": -0.0516,
+    "X": -0.0013,
+    "2": 0.0529
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5292,
-    "X": 0.2627,
-    "2": 0.2081
+    "1": 0.599,
+    "X": 0.239,
+    "2": 0.1619
    },
    "varde_tips": {
-    "1": -0.0208,
-    "X": -0.0073,
-    "2": 0.0281
+    "1": 0.039,
+    "X": -0.031,
+    "2": -0.0081
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.88,
-     "X": 3.52,
-     "2": 4.15
+     "1": 1.87,
+     "X": 3.54,
+     "2": 4.25
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.89,
-      "X": 3.63,
-      "2": 4.37
+      "X": 3.57,
+      "2": 4.47
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.94,
-      "X": 3.65,
-      "2": 4.35
+      "1": 1.87,
+      "X": 3.7,
+      "2": 4.6
      },
      {
       "bolag": "betsson",
-      "1": 1.92,
-      "X": 3.47,
-      "2": 4.11
+      "1": 1.88,
+      "X": 3.48,
+      "2": 4.32
      },
      {
       "bolag": "nordicbet",
-      "1": 1.9,
+      "1": 1.88,
       "X": 3.45,
-      "2": 4.2
+      "2": 4.3
      },
      {
       "bolag": "betfair_ex_eu",
@@ -1802,8 +2534,8 @@
      {
       "bolag": "coolbet",
       "1": 1.9,
-      "X": 3.52,
-      "2": 4.37
+      "X": 3.62,
+      "2": 4.55
      },
      {
       "bolag": "marathonbet",
@@ -1815,25 +2547,25 @@
       "bolag": "sport888",
       "1": 1.85,
       "X": 3.4,
-      "2": 3.9
+      "2": 4.0
      },
      {
       "bolag": "betano_uk",
       "1": 1.8,
-      "X": 3.4,
-      "2": 3.6
+      "X": 3.5,
+      "2": 3.7
      },
      {
       "bolag": "betanysports",
-      "1": 1.89,
-      "X": 3.61,
-      "2": 4.35
+      "1": 1.88,
+      "X": 3.6,
+      "2": 4.41
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.84,
-      "X": 3.48,
-      "2": 4.0
+      "1": 1.83,
+      "X": 3.45,
+      "2": 4.1
      }
     ]
    },
@@ -1848,34 +2580,171 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "1",
-     "text": "Nottingham Forest har vunnit tre av sina fyra senaste hemmamatcher och visade moral mot Newcastle. Fulham är ur form med fyra raka förluster i ligan.",
+     "text": "Nottingham Forest har visat fin form och spelade 2-2 mot Newcastle senast, medan Fulham har förlorat sina fyra sista ligamatcher.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "X2",
+     "text": "Fulham har tagit åtta av sina 13 poäng på bortaplan och bara förlorat en av de sex senaste bortamatcherna. Forest har släppt in två mål i tre av sina fyra senaste matcher totalt.",
+     "system": "1X2",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1X",
-     "text": "Nottingham stod för en läcker andra halvlek och 2-2 borta mot Newcastle senast. Fulham har stora problem och har bara vunnit två av 18 ligamatcher i år.",
-     "system": null,
-     "system_rader": null
+     "text": "Nottingham visade klass mot Newcastle och är på gång. Fulham är ett bottenlag som har svårt att vinna.",
+     "system": "1X",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1",
-     "text": "Nottingham gjorde en stark upphämtning till 2-2 borta mot Newcastle och har vind i seglen. Fulham hade det svårt mot Arsenal och har svårt att hitta ljuspunkter.",
+     "text": "Nottingham stod för en stark upphämtning till 2-2 borta mot Newcastle. Fulham hade det svårt mot Arsenal och saknar ljuspunkter.",
+     "system": "1",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Nottingham Forest är obesegrade i fyra raka hemmamatcher. Fulham har förlorat sina fyra senaste matcher och är utan vinst i tio matcher.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1X",
-     "text": "Nottingham förlorar inte här hemma mot Fulham. De vinner dock inte många matcher och krysset tas med.",
-     "system": null,
-     "system_rader": null
+     "text": "Nottingham förlorar sällan på hemmaplan men vinner inte heller särskilt ofta. Krysset är därför ett måste.",
+     "system": "1X",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Nottingham är favoriter, men svenska folket streckar dem 5 % för högt. Tipsarna ser värde i att gardera med krysset.",
-   "lagkoll": null,
+   "kommentar": "Nottingham är favoriter mot Fulham och spelas till 56 %. Bortalaget är något underspelat på strecken och ger fint värde, men tipsarna lutar åt 1X.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.56,
+     "X": 0.25,
+     "2": 0.19
+    },
+    "skrallrisk": "låg",
+    "motivering": "Nottingham visar stabil hemmaform och stark moral, medan Fulham befinner sig i en djup kris med tränaroro. Marknadens odds undervärderar hemmaplansfördelen och den stora formskillnaden mellan lagen.",
+    "faktorer": [
+     "Nottingham är obesegrade i fyra raka hemmamatcher",
+     "Fulham har förlorat fyra matcher i rad",
+     "Fulham saknar seger på tio matcher",
+     "Flera tunga skador i Nottingham"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 13,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 4,
+      "oavgjorda": 7,
+      "forlorade": 7,
+      "gjorda": 19,
+      "inslappta": 25,
+      "poang": 19
+     },
+     "form": "DLWDDD",
+     "franvaro": [
+      {
+       "spelare": "Ousmane Diomande",
+       "orsak": "Illness",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Daniel Munoz",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Dan Ndoye",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Nicolo Savona",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "footballpredictions.com",
+      "tipsmedoss.com",
+      "bettingstugan.se",
+      "rekatochklart.com"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 18,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 2,
+      "oavgjorda": 7,
+      "forlorade": 9,
+      "gjorda": 16,
+      "inslappta": 29,
+      "poang": 13
+     },
+     "form": "LLLLDD",
+     "franvaro": [
+      {
+       "spelare": "Joshua King",
+       "orsak": "Ankle",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ryan Sessegnon",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Oscar Bobb",
+       "orsak": "Groin",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Benjamin Lecomte",
+       "orsak": "Calf",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 13,
@@ -1990,56 +2859,56 @@
       {
        "nyckelspelare": false,
        "orsak": "Illness",
-       "spelare": "O. Diomande",
+       "spelare": "Ousmane Diomande",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Knee Injury",
-       "spelare": "D. Munoz",
+       "orsak": "Knee",
+       "spelare": "Daniel Munoz",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Hip Injury",
-       "spelare": "D. Ndoye",
+       "orsak": "Thigh",
+       "spelare": "Dan Ndoye",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Knee Injury",
-       "spelare": "N. Savona",
+       "orsak": "Knee",
+       "spelare": "Nicolo Savona",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Nöjda med rättvis upphämtning från 0-2 till 2-2 borta mot Newcastle.",
+       "text": "Hämtade upp 0-2 till 2-2 borta mot Newcastle.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Framgångsrika hemma på City Ground.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Forest är obesegrade i sina fyra senaste hemmamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har vunnit tre av sina fyra senaste hemmamatcher.",
+       "text": "Har vunnit tre av fyra hemma.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har vunnit tre av sina fyra senaste hemmamatcher på The City Ground.",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Visade prov på moral som vände till 2-2 mot Newcastle senast.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -2048,63 +2917,82 @@
      "franvaro": [
       {
        "nyckelspelare": false,
-       "orsak": "Groin Injury",
-       "spelare": "O. Bobb",
+       "orsak": "Ankle",
+       "spelare": "Joshua King",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Ankle Injury",
-       "spelare": "J. King",
+       "orsak": "Thigh",
+       "spelare": "Ryan Sessegnon",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Achilles Tendon Injury",
-       "spelare": "B. Lecomte",
+       "orsak": "Groin",
+       "spelare": "Oscar Bobb",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Hamstring Injury",
-       "spelare": "R. Sessegnon",
+       "orsak": "Calf",
+       "spelare": "Benjamin Lecomte",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tränaren Arbeloa har det svårt och prestationen mot Arsenal var svag.",
+       "text": "Tränaren Arbeloa är hårt ansatt efter svaga prestationer.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Formen är helt under isen och tränaren sitter löst.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Fulham har inte vunnit på tio matcher och har förlorat sina fyra senaste.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Förlorat fyra raka ligamatcher och släpper in i snitt 1,80 mål per match.",
+       "text": "Tagit åtta av sina 13 poäng på bortaplan.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har förlorat var och en av sina fyra senaste ligamatcher.",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Befinner sig som ett botten 3-gäng efter två vinster på 18 ligamatcher.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
     }
    },
-   "ai_marken": [],
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "upp",
+     "fore": 0.5084,
+     "efter": 0.56,
+     "skal": [
+      "form"
+     ]
+    },
+    {
+     "lag": "borta",
+     "riktning": "ner",
+     "fore": 0.2229,
+     "efter": 0.19,
+     "skal": [
+      "form"
+     ]
+    }
+   ],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -2117,113 +3005,113 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.4759,
-    "X": 0.2853,
-    "2": 0.2388
+    "1": 0.472,
+    "X": 0.2934,
+    "2": 0.2346
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 44.0,
+    "1": 45.0,
     "X": 29.0,
-    "2": 27.0
+    "2": 26.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0359,
-    "X": -0.0047,
-    "2": -0.0312
+    "1": 0.022,
+    "X": 0.0034,
+    "2": -0.0254
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4938,
-    "X": 0.2741,
-    "2": 0.2321
+    "1": 0.5495,
+    "X": 0.2566,
+    "2": 0.1939
    },
    "varde_tips": {
-    "1": 0.0538,
-    "X": -0.0159,
-    "2": -0.0379
+    "1": 0.0995,
+    "X": -0.0334,
+    "2": -0.0661
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.99,
-     "X": 3.32,
-     "2": 3.95
+     "1": 2.01,
+     "X": 3.24,
+     "2": 4.03
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.02,
-      "X": 3.4,
-      "2": 4.11
+      "1": 2.05,
+      "X": 3.23,
+      "2": 4.26
      },
      {
       "bolag": "svenskaspel",
       "1": 2.02,
-      "X": 3.45,
+      "X": 3.4,
       "2": 4.2
      },
      {
       "bolag": "betsson",
-      "1": 2.15,
-      "X": 3.2,
-      "2": 3.64
+      "1": 2.02,
+      "X": 3.19,
+      "2": 4.11
      },
      {
       "bolag": "nordicbet",
       "1": 2.02,
-      "X": 3.3,
-      "2": 4.0
+      "X": 3.2,
+      "2": 4.1
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.04,
-      "X": 3.45,
-      "2": 4.3
+      "1": 2.08,
+      "X": 3.35,
+      "2": 4.4
      },
      {
       "bolag": "williamhill",
       "1": 2.0,
-      "X": 3.25,
-      "2": 3.75
+      "X": 3.1,
+      "2": 4.0
      },
      {
       "bolag": "coolbet",
-      "1": 2.0,
-      "X": 3.38,
-      "2": 4.1
-     },
-     {
-      "bolag": "marathonbet",
-      "1": 2.0,
-      "X": 3.42,
-      "2": 3.98
-     },
-     {
-      "bolag": "sport888",
-      "1": 2.0,
-      "X": 3.25,
-      "2": 3.75
-     },
-     {
-      "bolag": "betano_uk",
-      "1": 1.91,
-      "X": 3.25,
-      "2": 3.5
-     },
-     {
-      "bolag": "betanysports",
-      "1": 2.01,
+      "1": 2.06,
       "X": 3.35,
       "2": 4.2
      },
      {
+      "bolag": "marathonbet",
+      "1": 2.02,
+      "X": 3.28,
+      "2": 4.1
+     },
+     {
+      "bolag": "sport888",
+      "1": 2.0,
+      "X": 3.1,
+      "2": 3.9
+     },
+     {
+      "bolag": "betano_uk",
+      "1": 1.93,
+      "X": 3.2,
+      "2": 3.6
+     },
+     {
+      "bolag": "betanysports",
+      "1": 2.05,
+      "X": 3.31,
+      "2": 4.08
+     },
+     {
       "bolag": "betclic_fr",
-      "1": 1.94,
-      "X": 3.25,
-      "2": 3.88
+      "1": 1.96,
+      "X": 3.2,
+      "2": 3.9
      }
     ]
    },
@@ -2238,34 +3126,176 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "1",
-     "text": "Sunderland visar tecken på förbättring och får tillbaka Nilson Angulo från avstängning. Hull City har svag form och saknar defensiv skärpa efter stora förluster.",
+     "text": "Sunderland har visat förbättring på slutet och får tillbaka Nilson Angulo. Hull har en svag form med tre raka matcher utan vinst.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "1X",
+     "text": "Hull föll tungt senast men har skrällt borta mot starkt motstånd. Sunderland har bara gjort sex ligamål hemma och saknar tunga pjäser.",
+     "system": "1X",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1X",
-     "text": "Hull har kommit ner på jorden efter tre raka utan seger och en färsk storförlust. Sunderland har en del skador men visar stort hjärta och har publiken i ryggen.",
-     "system": null,
-     "system_rader": null
+     "text": "Hull har kommit ner på jorden efter en svag period. Sunderland viker sig inte och har hemmapubliken i ryggen.",
+     "system": "1X",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1",
-     "text": "Hull åkte på en storförlust med 0-5 mot Leeds med en reservbetonad elva. Sunderland har skadeproblem men har fördel av hemmaplan på Stadium of Light.",
+     "text": "Hull åkte på en storförlust mot Leeds med en reservbetonad elva. Sunderland har skadeproblem men spelar hemma på Stadium of Light.",
+     "system": "1",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "X2",
+     "text": "Hull har undvikit förlust i 13 av 18 ligamatcher och har ett starkt inbördes facit. Sunderland har haft svårt att vinna på hemmaplan under en längre tid.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1X2",
-     "text": "Hull åkte på en storförlust senast och sviter bryts. Det är ett omöjligt möte att ta ställning i så 1X2 gäller.",
-     "system": null,
-     "system_rader": null
+     "text": "Ett ovisst möte där Hull kan ha påverkats av storförlusten mot Leeds. Sunderland är inget höjdargäng, så gardering krävs.",
+     "system": "1X2",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Jämn match där oddsen svagt favoriserar Sunderland. Hemmalaget är understreckat till 44 %, vilket ger visst spelvärde.",
-   "lagkoll": null,
+   "kommentar": "Sunderland är knappa favoriter och streckas till 45 %. Det är en öppen match där flera experter rekommenderar garderingar som X2.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.45,
+     "X": 0.3,
+     "2": 0.25
+    },
+    "skrallrisk": "medel",
+    "motivering": "Sunderland har tunga avbräck centralt och offensivt i Xhaka och Brobbey, samtidigt som hemmaformen varit svag. Hull har också avbräck och en storförlust i ryggen, vilket balanserar upp och gör krysset mer troligt.",
+    "faktorer": [
+     "Sunderland saknar nyckelspelarna Brian Brobbey och Granit Xhaka",
+     "Sunderland utan seger på de tre senaste hemmamatcherna",
+     "Hull saknar nyckelspelaren Oli McBurnie",
+     "Hull kommer från en tung 0–5-förlust"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 16,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 4,
+      "oavgjorda": 5,
+      "forlorade": 9,
+      "gjorda": 16,
+      "inslappta": 27,
+      "poang": 17
+     },
+     "form": "LWDDWL",
+     "franvaro": [
+      {
+       "spelare": "Brian Brobbey",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Granit Xhaka",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Nilson Angulo",
+       "orsak": "Yellow cards",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Chris Rigg",
+       "orsak": "Physical discom",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "footballpredictions.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 11,
+      "antal_lag": 20,
+      "spelade": 18,
+      "vunna": 6,
+      "oavgjorda": 7,
+      "forlorade": 5,
+      "gjorda": 23,
+      "inslappta": 22,
+      "poang": 25
+     },
+     "form": "LDLWWD",
+     "franvaro": [
+      {
+       "spelare": "Oli McBurnie",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Gourna-Douath",
+       "orsak": "avstängning",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Norton-Cuffy",
+       "orsak": "avstängning",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Lewie Coyle",
+       "orsak": "Head",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Nobel Mendy",
+       "orsak": "Hamstring Injury",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "footballpredictions.com",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 16,
@@ -2378,96 +3408,58 @@
     "hemma": {
      "franvaro": [
       {
-       "nyckelspelare": false,
-       "orsak": "Personal Reasons",
-       "spelare": "O. Alderete",
+       "nyckelspelare": true,
+       "orsak": "Thigh",
+       "spelare": "Brian Brobbey",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": true,
+       "orsak": "skada",
+       "spelare": "Granit Xhaka",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Thigh Injury",
-       "spelare": "B. Brobbey",
+       "orsak": "Yellow cards",
+       "spelare": "Nilson Angulo",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Ankle Injury",
-       "spelare": "A. Browne",
+       "orsak": "Physical discom",
+       "spelare": "Chris Rigg",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Injury",
-       "spelare": "H. Diarra",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Muscle Injury",
-       "spelare": "T. Meunier",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Knee Injury",
-       "spelare": "R. Mundle",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Injury",
-       "spelare": "C. Rigg",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Muscle Injury",
-       "spelare": "C. Talbi",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Calf Injury",
-       "spelare": "G. Xhaka",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Injury",
-       "spelare": "D. Methalie",
-       "status": "osaker",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Saknade vassa forceringsalternativ på bänken i förlusten mot Manchester United men har hemmaplan nu.",
+       "text": "Föll mot Manchester United men har fördel av hemmaplan här.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har många frånvaron men målskyttet har börjat fungera igen.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Har inte vunnit någon av sina tre senaste hemmamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har två kryss och en förlust på de tre senaste hemma.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Nilson Angulo är tillbaka från avstängning och förväntas förbättra offensiven.",
+       "kalla": "footballpredictions.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -2476,11 +3468,11 @@
      "franvaro": [
       {
        "nyckelspelare": true,
-       "orsak": "saknas",
-       "spelare": "Oliver McBurnie",
+       "orsak": "Thigh",
+       "spelare": "Oli McBurnie",
        "status": "borta",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2488,7 +3480,7 @@
        "spelare": "Gourna-Douath",
        "status": "borta",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2496,85 +3488,45 @@
        "spelare": "Norton-Cuffy",
        "status": "borta",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "Concussion",
-       "spelare": "L. Coyle",
+       "orsak": "Head",
+       "spelare": "Lewie Coyle",
        "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Hamstring Injury",
-       "spelare": "T. Iroegbunam",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Knee Injury",
-       "spelare": "E. Matazo",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "Hamstring Injury",
-       "spelare": "N. Mendy",
+       "spelare": "Nobel Mendy",
        "status": "borta",
        "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Muscle Injury",
-       "spelare": "H. Morita",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Calf Injury",
-       "spelare": "E. Stroud",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "Ankle Injury",
-       "spelare": "M. Targett",
-       "status": "borta",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Kommer från en kraftig 0-5-förlust mot Leeds med en reservbetonad elva, men får tillbaka avstängda spelare.",
+       "text": "Kommer från en svår storförlust borta mot Leeds.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Får tillbaka Brooke Norton-Cuffy och Lucas Gourna-Douath från avstängningar.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Har undvikit förlust i 6 av sina 8 senaste matcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Kommit ner på jorden efter tre raka utan seger och en färsk 0-5-torsk.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Fick stryk med 0-5 hemma mot Leeds.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Åkte på en storförlust mot Leeds, sin första förlust på hemmaplan.",
-       "kalla": "tipsmedoss.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Laget har en svag form med tre matcher i rad utan vinst.",
+       "kalla": "footballpredictions.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -2593,46 +3545,46 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.2691,
-    "X": 0.243,
-    "2": 0.4879
+    "1": 0.2656,
+    "X": 0.2432,
+    "2": 0.4913
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 29.0,
-    "X": 26.0,
-    "2": 45.0
+    "1": 25.0,
+    "X": 25.0,
+    "2": 50.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.0209,
-    "X": -0.017,
-    "2": 0.0379
+    "1": 0.0156,
+    "X": -0.0068,
+    "2": -0.0087
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.2433,
-    "X": 0.2177,
-    "2": 0.539
+    "1": 0.191,
+    "X": 0.1989,
+    "2": 0.6101
    },
    "varde_tips": {
-    "1": -0.0467,
-    "X": -0.0423,
-    "2": 0.089
+    "1": -0.059,
+    "X": -0.0511,
+    "2": 0.1101
    },
    "odds": {
-    "antal_bolag": 33,
+    "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 3.46,
-     "X": 3.8,
-     "2": 1.91
+     "1": 3.52,
+     "X": 3.82,
+     "2": 1.9
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 3.35,
-      "X": 4.17,
+      "1": 3.49,
+      "X": 4.16,
       "2": 1.93
      },
      {
@@ -2642,28 +3594,34 @@
       "2": 1.89
      },
      {
-      "bolag": "nordicbet",
-      "1": 3.55,
+      "bolag": "betsson",
+      "1": 3.7,
       "X": 3.6,
-      "2": 1.92
+      "2": 1.88
+     },
+     {
+      "bolag": "nordicbet",
+      "1": 3.7,
+      "X": 3.6,
+      "2": 1.88
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 3.7,
       "X": 4.1,
-      "2": 1.99
+      "2": 2.0
      },
      {
       "bolag": "williamhill",
-      "1": 3.4,
+      "1": 3.5,
       "X": 3.6,
-      "2": 1.95
+      "2": 1.91
      },
      {
       "bolag": "coolbet",
       "1": 3.5,
-      "X": 3.85,
-      "2": 1.9
+      "X": 3.75,
+      "2": 1.93
      },
      {
       "bolag": "marathonbet",
@@ -2673,9 +3631,9 @@
      },
      {
       "bolag": "sport888",
-      "1": 3.4,
+      "1": 3.5,
       "X": 3.6,
-      "2": 1.95
+      "2": 1.91
      },
      {
       "bolag": "betano_uk",
@@ -2687,19 +3645,13 @@
       "bolag": "betfair_ex_uk",
       "1": 3.7,
       "X": 4.1,
-      "2": 1.99
+      "2": 2.0
      },
      {
-      "bolag": "betfred_uk",
-      "1": 3.4,
-      "X": 3.75,
-      "2": 1.9
-     },
-     {
-      "bolag": "betonlineag",
-      "1": 3.3,
-      "X": 3.9,
-      "2": 1.93
+      "bolag": "betfair_sb_uk",
+      "1": 3.6,
+      "X": 4.0,
+      "2": 1.91
      }
     ]
    },
@@ -2712,39 +3664,206 @@
      "system_rader": 2304
     },
     {
+     "kalla": "hurbra.se",
+     "tecken": "2",
+     "text": "Nahki Wells har gjort fem mål på två matcher och Luton har fem poäng upp till direktuppflyttning. Plymouth har det tufft hemma och dras med tunga skador.",
+     "system": "2",
+     "system_rader": 216
+    },
+    {
      "kalla": "rekatochklart.com",
      "tecken": "X2",
-     "text": "Luton har fått igång spelet ordentligt med Nahki Wells i målform. Plymouth har visat brister i hemmaspelet den senaste tiden.",
-     "system": null,
-     "system_rader": null
+     "text": "Luton har fått igång spelet och Wells öser in mål. Plymouths hemmaspel har visat brister.",
+     "system": "X2",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "X2",
-     "text": "Plymouth har haft tränarstrul och blandar resultaten. Luton mår prima under Jack Wilshere med tre raka segrar och formstarka spelare.",
+     "text": "Plymouth har tränarfrågor efter att Cleverley lämnat. Luton mår prima under sin ledning med tre raka segrar och målspottaren Wells i form.",
+     "system": "X2",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "2",
+     "text": "Luton är i god form och är obesegrade i sex raka bortamatcher. Plymouth har haft svårt att vinna på hemmaplan och har inte segrat i sina sex senaste hemmamatcher.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "2",
-     "text": "Luton är fyllda av självförtroende efter två dominanta segrar och jagar toppen. Plymouth befinner sig i en osäker situation med en tillfällig tränarlösning.",
+     "text": "Luton är i god form och är ligans målgladaste lag. Plymouth brottas med en interimtränare och söker stabilitet.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "2",
+     "text": "Skribenten har valt bortalaget som tecken.",
+     "system": "2",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "2",
-     "text": "Luton är bättre än Plymouth på exakt allt och är inne i en bra period. Det är dags att testa spiken.",
-     "system": null,
-     "system_rader": null
+     "text": "Luton är bättre än Plymouth på allt och är inne i en bra period. Det är läge att spika tvåan.",
+     "system": "2",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Luton är klara favoriter till 49 % vinstchans. Tipsarna är eniga om att tvåan är det starkaste tecknet här.",
-   "lagkoll": null,
+   "kommentar": "Luton är tydliga favoriter med 49 % chans och streckas korrekt till 50 %. Tipsarna spikar i regel tvåan med anledning av gästernas fina form.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.25,
+     "X": 0.23,
+     "2": 0.52
+    },
+    "skrallrisk": "låg",
+    "motivering": "Luton är i strålande form och jagar topplaceringar samtidigt som Plymouth saknar permanent tränare och har svag hemmaform. Bortalagets fina målskytte talar för en liten förskjutning till Lutons fördel.",
+    "faktorer": [
+     "Plymouth leds av interimtränare efter att Cleverley lämnat",
+     "Plymouth har sex raka hemmamatcher utan seger",
+     "Luton jagar direktuppflyttning och har tre raka segrar",
+     "Nahki Wells i storform för Luton med 18 mål på 21 matcher"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 13,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 8,
+      "oavgjorda": 5,
+      "forlorade": 9,
+      "gjorda": 29,
+      "inslappta": 32,
+      "poang": 29
+     },
+     "form": "LWDLDD",
+     "franvaro": [
+      {
+       "spelare": "Julio Pleguezuelo",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Michael Baidoo",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Alex Mitchell",
+       "orsak": "okänd",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Joe Edwards",
+       "orsak": "okänd",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ronan Curtis",
+       "orsak": "okänd",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": {
+      "lag": "Plymouth Argyle",
+      "avgaende": "Tom Cleverley",
+      "satt": "Signed by Rosenborg",
+      "ledigt": "20 December 2026",
+      "tilltradande": "",
+      "tilltradde": ""
+     },
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 4,
+      "antal_lag": 24,
+      "spelade": 21,
+      "vunna": 11,
+      "oavgjorda": 5,
+      "forlorade": 5,
+      "gjorda": 43,
+      "inslappta": 29,
+      "poang": 38
+     },
+     "form": "WWDLWD",
+     "franvaro": [
+      {
+       "spelare": "Liam Walsh",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Josh Keeley",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Kal Naismith",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Gideon Kodua",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Teden Mengi",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Shandon Baptiste",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Benedict Benagr",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
-     "plats": 12,
+     "plats": 13,
      "antal_lag": 24,
      "spelade": 22,
      "vunna": 8,
@@ -2858,57 +3977,62 @@
        "orsak": "skada",
        "spelare": "Julio Pleguezuelo",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "skada",
        "spelare": "Michael Baidoo",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "okänd",
        "spelare": "Alex Mitchell",
        "status": "osaker",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "okänd",
        "spelare": "Joe Edwards",
        "status": "osaker",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "okänd",
        "spelare": "Ronan Curtis",
        "status": "osaker",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tränaren Cleverley har lämnat för Trondheim och klubben söker ny huvudansvarig.",
+       "text": "Tränare Cleverley har lämnat klubben för nya äventyr.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Laget leds av en tillförordnad tränare efter att Tom Cleverley lämnat klubben.",
+       "text": "Har inte vunnit någon av sina sex senaste hemmamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har inte vunnit hemma på Home Park sedan mitten av oktober.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Söker permanent tränare och leds för tillfället av en interimlösning.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Ligger som ett mittenlag men har stora bekymmer med att hålla tätt hemma.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": {
@@ -2923,20 +4047,20 @@
     "borta": {
      "franvaro": [
       {
-       "nyckelspelare": true,
+       "nyckelspelare": false,
        "orsak": "skada",
        "spelare": "Liam Walsh",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "skada",
        "spelare": "Josh Keeley",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2944,7 +4068,7 @@
        "spelare": "Kal Naismith",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2952,7 +4076,7 @@
        "spelare": "Gideon Kodua",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2960,7 +4084,7 @@
        "spelare": "Teden Mengi",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2968,7 +4092,7 @@
        "spelare": "Shandon Baptiste",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -2976,29 +4100,29 @@
        "spelare": "Benedict Benagr",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Mår prima under Jack Wilshere med tre raka segrar och målspottaren Wells i spetsen.",
+       "text": "Mår prima under Jack Wilshere med tre raka segrar.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Laget har seriens starkaste offensiv med 43 gjorda mål.",
+       "text": "Luton är obesegrade i sina sex senaste bortamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har fem poäng upp till direktuppflyttning.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Ligans målgladaste lag som siktar på att knappa in på toppen.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Formen är helt på plats med en enorm målskörd.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Nahki Wells levererar på topp med 18 baljor på 21 matcher.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -3017,53 +4141,59 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.4223,
-    "X": 0.278,
-    "2": 0.2997
+    "1": 0.4239,
+    "X": 0.2769,
+    "2": 0.2992
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 56.0,
+    "1": 57.0,
     "X": 26.0,
-    "2": 18.0
+    "2": 17.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.1377,
-    "X": 0.018,
-    "2": 0.1197
+    "1": -0.1461,
+    "X": 0.0169,
+    "2": 0.1292
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4775,
-    "X": 0.251,
-    "2": 0.2715
+    "1": 0.5137,
+    "X": 0.2333,
+    "2": 0.253
    },
    "varde_tips": {
-    "1": -0.0825,
-    "X": -0.009,
-    "2": 0.0915
+    "1": -0.0563,
+    "X": -0.0267,
+    "2": 0.083
    },
    "odds": {
-    "antal_bolag": 33,
+    "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.19,
-     "X": 3.35,
-     "2": 3.09
+     "1": 2.2,
+     "X": 3.38,
+     "2": 3.11
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.26,
-      "X": 3.4,
-      "2": 3.17
+      "1": 2.28,
+      "X": 3.44,
+      "2": 3.2
      },
      {
       "bolag": "svenskaspel",
       "1": 2.25,
       "X": 3.4,
       "2": 3.05
+     },
+     {
+      "bolag": "betsson",
+      "1": 2.15,
+      "X": 3.3,
+      "2": 3.15
      },
      {
       "bolag": "nordicbet",
@@ -3073,9 +4203,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.32,
-      "X": 3.4,
-      "2": 3.3
+      "1": 2.34,
+      "X": 3.45,
+      "2": 3.35
      },
      {
       "bolag": "williamhill",
@@ -3104,26 +4234,20 @@
      {
       "bolag": "betano_uk",
       "1": 2.05,
-      "X": 3.3,
+      "X": 3.4,
       "2": 2.88
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.32,
-      "X": 3.4,
-      "2": 3.3
+      "1": 2.34,
+      "X": 3.45,
+      "2": 3.35
      },
      {
-      "bolag": "betfred_uk",
+      "bolag": "betfair_sb_uk",
       "1": 2.2,
-      "X": 3.3,
-      "2": 3.1
-     },
-     {
-      "bolag": "betonlineag",
-      "1": 2.22,
-      "X": 3.25,
-      "2": 3.1
+      "X": 3.4,
+      "2": 3.2
      }
     ]
    },
@@ -3136,39 +4260,168 @@
      "system_rader": 2304
     },
     {
+     "kalla": "hurbra.se",
+     "tecken": "1X2",
+     "text": "Cambridge är starka som nykomlingar men har visst avbräckshot. Mansfield har tio raka ligamatcher utan vinst men har historiskt svårt att förlora på bortaplan mot dem.",
+     "system": "1X2",
+     "system_rader": 216
+    },
+    {
      "kalla": "rekatochklart.com",
      "tecken": "1X2",
-     "text": "Cambridge har gjort det bättre poängmässigt men gästande Mansfield har bättre underliggande xPTS än tabelläget visar. Skenet bedrar och garderingen är given.",
-     "system": null,
-     "system_rader": null
+     "text": "Cambridge har överpresterat poängmässigt. Mansfield är bättre än tabellen visar och är undervärderade.",
+     "system": "1X2",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "X2",
-     "text": "Cambridge har fyra raka hemmasegrar utan insläppta mål men har svårt att räcka till på sikt. Mansfield har tio raka ligamatcher utan vinst men har mer kunnande att ge.",
+     "text": "Cambridge är starka på hemmaplan men har svårt att nå samma stabilitet överlag. Mansfield har mer att ge trots en svag period.",
+     "system": "X2",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Cambridge har vunnit tre raka hemmamatcher och är i god form. Mansfield har haft en tung period och har inte vunnit på tio matcher.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "1",
-     "text": "Cambridge har hittat formen och har tre raka nollor på hemmaplan. Mansfield är i usel form med tio raka matcher utan seger.",
+     "text": "Cambridge har hittat formen och vunnit fyra av de senaste sex matcherna. Mansfield är i djup kris utan vinst på tio matcher och ligger nära nedflyttningsstrecket.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1",
-     "text": "Cambridge har tre raka vinster på hemmaplan och ligger klart före Mansfield i tabellen. Mansfield har inte vunnit sedan oktober.",
-     "system": null,
-     "system_rader": null
+     "text": "Cambridge är starka på hemmaplan med tre raka vinster. Mansfield har inte vunnit en match sedan 24 oktober.",
+     "system": "1",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Oddsen håller matchen oviss, men Cambridge är hårt streckade till 56 %. Tvåan är kraftigt understreckad och bjuder på spelvärde.",
-   "lagkoll": null,
+   "kommentar": "Oddsen ger Cambridge 42 % chans men svenska folket streckar hemmalaget högt till 57 %, vilket gör bortalaget Mansfield till ett intressant rensartecken.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.45,
+     "X": 0.28,
+     "2": 0.27
+    },
+    "skrallrisk": "låg",
+    "motivering": "Cambridge har stark hemmaform med flera raka hållna nollor, samtidigt som Mansfield är i djup kris med tio raka matcher utan seger. Oddsen undervärderar hemmalagets fördel något givet bortalagets svaga form och skadeproblem.",
+    "faktorer": [
+     "Cambridge har tre raka hemmasegrar utan insläppt mål",
+     "Mansfield har tio raka ligamatcher utan seger",
+     "Mansfield saknar Maris och Hewitt samt har flera osäkra spelare"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 10,
+      "antal_lag": 24,
+      "spelade": 21,
+      "vunna": 9,
+      "oavgjorda": 6,
+      "forlorade": 6,
+      "gjorda": 29,
+      "inslappta": 31,
+      "poang": 33
+     },
+     "form": "WLWLWW",
+     "franvaro": [
+      {
+       "spelare": "Shane McLoughlin",
+       "orsak": "skada",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Sullay Kaikai",
+       "orsak": "skada",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 20,
+      "antal_lag": 24,
+      "spelade": 21,
+      "vunna": 5,
+      "oavgjorda": 7,
+      "forlorade": 9,
+      "gjorda": 25,
+      "inslappta": 34,
+      "poang": 22
+     },
+     "form": "LLDDLL",
+     "franvaro": [
+      {
+       "spelare": "George Maris",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Elliott Hewitt",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Rhys Oates",
+       "orsak": "osäker",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "George Abbott",
+       "orsak": "osäker",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Kyle Knoyle",
+       "orsak": "ankelskada",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
-     "plats": 9,
+     "plats": 10,
      "antal_lag": 24,
      "spelade": 21,
      "vunna": 9,
@@ -3180,7 +4433,7 @@
      "form": "WLWLWW"
     },
     "borta": {
-     "plats": 19,
+     "plats": 20,
      "antal_lag": 24,
      "spelade": 21,
      "vunna": 5,
@@ -3279,41 +4532,41 @@
      "franvaro": [
       {
        "nyckelspelare": false,
-       "orsak": "känning/smäll",
+       "orsak": "skada",
        "spelare": "Shane McLoughlin",
        "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "känning/smäll",
+       "orsak": "skada",
        "spelare": "Sullay Kaikai",
        "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Pigga nykomlingar med fyra raka hemmasegrar utan insläppta mål.",
+       "text": "Fyra raka hemmasegrar utan insläppta mål.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har tre raka hemmasegrar utan att släppa in mål.",
+       "text": "Har vunnit tre raka hemmamatcher på Abbey Stadium.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Nykomlingen är nia, en poäng från kvalplats.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har förbättrat defensiven avsevärt på hemmaplan och hållit nollan i tre raka hemmamatcher.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Spelet på hemmaplan har stämt utmärkt med tre raka nollor.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har tre raka vinster på hemmaplan och ligger före Mansfield i tabellen.",
-       "kalla": "tipsmedoss.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -3322,65 +4575,65 @@
      "franvaro": [
       {
        "nyckelspelare": false,
-       "orsak": "vadskada",
+       "orsak": "skada",
        "spelare": "George Maris",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "baksida lår-skada",
-       "spelare": "Elliott Hewitt",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "skada",
+       "spelare": "Elliott Hewitt",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "osäker",
        "spelare": "Rhys Oates",
        "status": "osaker",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "osäker",
        "spelare": "George Abbott",
        "status": "osaker",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "fotledsskada",
+       "orsak": "ankelskada",
        "spelare": "Kyle Knoyle",
        "status": "osaker",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tio raka ligamatcher utan vinst och pressade efter svaga resultat under coach Clough.",
+       "text": "Tio ligamatcher i rad utan vinst under coach Clough.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har inte vunnit på sina tio senaste matcher och har svårt med målskyttet.",
+       "text": "Har inte vunnit på tio matcher och kommer senast från en storförlust.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Tio raka ligamatcher utan vinst.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har haft stora problem med målskyttet under hösten och är inne i en tung period utan vinst på tio matcher.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har tappat självförtroendet helt efter tunga förluster och problem i båda straffområdena.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har inte vunnit en match i seriespelet sedan den 24 oktober.",
-       "kalla": "tipsmedoss.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -3399,53 +4652,59 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.7487,
-    "X": 0.1567,
-    "2": 0.0946
+    "1": 0.7513,
+    "X": 0.1556,
+    "2": 0.0932
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 75.0,
+    "1": 77.0,
     "X": 14.0,
-    "2": 11.0
+    "2": 9.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.0013,
-    "X": 0.0167,
-    "2": -0.0154
+    "1": -0.0187,
+    "X": 0.0156,
+    "2": 0.0032
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.7456,
-    "X": 0.1618,
-    "2": 0.0926
+    "1": 0.7571,
+    "X": 0.1626,
+    "2": 0.0804
    },
    "varde_tips": {
-    "1": -0.0044,
-    "X": 0.0218,
-    "2": -0.0174
+    "1": -0.0129,
+    "X": 0.0226,
+    "2": -0.0096
    },
    "odds": {
-    "antal_bolag": 33,
+    "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 1.24,
-     "X": 5.91,
-     "2": 9.81
+     "X": 5.98,
+     "2": 9.96
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.24,
-      "X": 6.25,
-      "2": 9.83
+      "1": 1.25,
+      "X": 6.38,
+      "2": 10.17
      },
      {
       "bolag": "svenskaspel",
       "1": 1.24,
       "X": 6.1,
       "2": 11.0
+     },
+     {
+      "bolag": "betsson",
+      "1": 1.23,
+      "X": 5.7,
+      "2": 10.5
      },
      {
       "bolag": "nordicbet",
@@ -3455,19 +4714,19 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.29,
+      "1": 1.28,
       "X": 6.4,
-      "2": 11.5
+      "2": 12.0
      },
      {
       "bolag": "williamhill",
       "1": 1.25,
-      "X": 5.5,
+      "X": 5.8,
       "2": 9.5
      },
      {
       "bolag": "coolbet",
-      "1": 1.25,
+      "1": 1.24,
       "X": 6.0,
       "2": 10.0
      },
@@ -3480,7 +4739,7 @@
      {
       "bolag": "sport888",
       "1": 1.25,
-      "X": 5.5,
+      "X": 5.75,
       "2": 9.5
      },
      {
@@ -3491,21 +4750,15 @@
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.29,
+      "1": 1.28,
       "X": 6.4,
-      "2": 11.5
+      "2": 12.0
      },
      {
-      "bolag": "betfred_uk",
+      "bolag": "betfair_sb_uk",
       "1": 1.25,
-      "X": 5.5,
+      "X": 6.0,
       "2": 9.5
-     },
-     {
-      "bolag": "betonlineag",
-      "1": 1.23,
-      "X": 5.9,
-      "2": 8.8
      }
     ]
    },
@@ -3518,39 +4771,199 @@
      "system_rader": 2304
     },
     {
+     "kalla": "hurbra.se",
+     "tecken": "1",
+     "text": "Stockport leder ligan på målskillnad och har starka pjäser tillgängliga trots avstängningar. Burton har skador och förlorade stort senast mot Barnsley.",
+     "system": "1",
+     "system_rader": 216
+    },
+    {
      "kalla": "rekatochklart.com",
      "tecken": "1X",
-     "text": "Stockport toppar League One och är urstarka både hemma och borta. Burton saknar avstängda spelare och kommer från en rejäl förlust mot Barnsley.",
-     "system": null,
-     "system_rader": null
+     "text": "Serieledande Stockport är extremt starka. Burton har avstängningar på viktiga spelare.",
+     "system": "1X",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1X2",
-     "text": "Stockport slåss i toppen och är favoriter på hemmaplan. Burton är kontringsskickliga och trivs med att motståndaren för spelet.",
+     "text": "Stockport slåss i toppen och blir favoriter här. Burton trivs med att ligga lågt i kontringsspelet och ska inte räknas bort.",
+     "system": "1X2",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Stockport är obesegrade i sina senaste fem matcher och har ett starkt inbördes facit mot Burton. Gästerna har haft stora defensiva problem på bortaplan den senaste tiden.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "1",
-     "text": "Stockport leder ligan och har stark form trots avstängningar. Burton kämpar i botten av tabellen och har stora skadeproblem.",
+     "text": "Trots avstängningar och ett oavgjort resultat senast bedöms serieledarna Stockport vara för starka för Burton på hemmaplan.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1X",
-     "text": "Stockport är stora favoriter men har lirat en hel del oavgjort. Krysset åker med som en no-brainer i ligan.",
-     "system": null,
-     "system_rader": null
+     "text": "Stockport är en stor favorit men har tappat poäng i tre av sex senaste. Krysset är en försäkring i en jämn serie.",
+     "system": "1X",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Stockport är omgångens största favorit. Streckprocenten ligger i paritet med oddsen, och de flesta experter lutar åt hemmaseger.",
-   "lagkoll": null,
+   "kommentar": "Serieledande Stockport är omgångens näst största favorit med 75 % i chans. Majoriteten av tipsarna spikar ettan mot formsvaga Burton.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.77,
+     "X": 0.15,
+     "2": 0.08
+    },
+    "skrallrisk": "låg",
+    "motivering": "Stockport är i strålande form i toppen av tabellen medan Burton dras med extremt omfattande frånvaro och uselt försvarsspel. Vi höjer därför hemmachansen marginellt.",
+    "faktorer": [
+     "Burton saknar en lång rad spelare inklusive målvakten Addai",
+     "Stockport leder ligan på målskillnad och är obesegrade i fem raka",
+     "Burton har släppt in näst flest mål och kommer från storförlust",
+     "Stockport har ett par egna avbräck i truppen"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 2,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 13,
+      "oavgjorda": 4,
+      "forlorade": 5,
+      "gjorda": 41,
+      "inslappta": 19,
+      "poang": 43
+     },
+     "form": "DWWDWL",
+     "franvaro": [
+      {
+       "spelare": "Kyron Gordon",
+       "orsak": "avstängning",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Ryan Glover",
+       "orsak": "avstängning",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Adama Sidibeh",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Brad Hills",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "bettingstugan.se",
+      "tipsmedoss.com"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 18,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 6,
+      "oavgjorda": 7,
+      "forlorade": 9,
+      "gjorda": 30,
+      "inslappta": 40,
+      "poang": 25
+     },
+     "form": "LDWLDW",
+     "franvaro": [
+      {
+       "spelare": "Collar",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Jack Armer",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Charlie Webster",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Finn Delap",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Joe Lewis",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Jason Sraha",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Kegs Chauke",
+       "orsak": "okänd",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Corey Addai",
+       "orsak": "ej tillgänglig (utlånad från motståndarlaget)",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "rekatochklart.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
-     "plats": 1,
+     "plats": 2,
      "antal_lag": 24,
      "spelade": 22,
      "vunna": 13,
@@ -3562,7 +4975,7 @@
      "form": "DWWDWL"
     },
     "borta": {
-     "plats": 16,
+     "plats": 18,
      "antal_lag": 24,
      "spelade": 22,
      "vunna": 6,
@@ -3664,16 +5077,16 @@
        "orsak": "avstängning",
        "spelare": "Kyron Gordon",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "avstängning",
        "spelare": "Ryan Glover",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -3681,7 +5094,7 @@
        "spelare": "Adama Sidibeh",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -3689,29 +5102,29 @@
        "spelare": "Brad Hills",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Har nosat på uppflyttning och tagit kliv under Jimmy McNulty.",
+       "text": "Har tagit kliv under Jimmy McNulty och nosar på uppflyttning.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Topplag i ligan som leder på målskillnad.",
+       "text": "Stockport är obesegrade i sina senaste fem matcher och är mycket starka på hemmaplan.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Leder League One på målskillnad.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Leder ligan på målskillnad och är inne i en obesegrad svit.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Serieledare och megafavoriter som sitter i förarsätet.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har tappat poäng i tre av sina sex senaste matcher.",
-       "kalla": "tipsmedoss.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -3721,26 +5134,26 @@
       {
        "nyckelspelare": false,
        "orsak": "skada",
-       "spelare": "Charlie Webster",
+       "spelare": "Collar",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "skada",
        "spelare": "Jack Armer",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "skada",
-       "spelare": "Will Collar",
+       "spelare": "Charlie Webster",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -3748,7 +5161,7 @@
        "spelare": "Finn Delap",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -3756,7 +5169,7 @@
        "spelare": "Joe Lewis",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
@@ -3764,61 +5177,61 @@
        "spelare": "Jason Sraha",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "skada",
+       "orsak": "okänd",
        "spelare": "Kegs Chauke",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "ej behörig mot sin orkesterklubb",
+       "orsak": "ej tillgänglig (utlånad från motståndarlaget)",
        "spelare": "Corey Addai",
        "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "avstängning",
+       "orsak": "avstängd",
        "spelare": "Gordon",
        "status": "borta",
        "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "avstängning",
+       "orsak": "avstängd",
        "spelare": "Glover",
        "status": "borta",
        "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tränas av Bowyer, är kontringsskickliga och trivs med att ligga lågt.",
+       "text": "Tränas av Bowyer och trivs med att spela kontringsfotboll.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har haft stora problem i försvarsspel och är hårt skadedrabbat.",
+       "text": "Burton har haft stora problem med defensiven och förlorat majoriteten av sina senaste bortamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Förlorade med 1-4 mot Barnsley.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har stora defensiva problem och har släppt in näst flest mål i ligan.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Kommer från en storförlust mot Barnsley.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Fick smaka 1-4-kaka mot Barnsley i tisdags.",
-       "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -3837,47 +5250,47 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.3524,
-    "X": 0.2987,
-    "2": 0.3489
+    "1": 0.3542,
+    "X": 0.2978,
+    "2": 0.3481
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 41.0,
-    "X": 29.0,
-    "2": 30.0
+    "1": 39.0,
+    "X": 30.0,
+    "2": 31.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.0576,
-    "X": 0.0087,
-    "2": 0.0489
+    "1": -0.0358,
+    "X": -0.0022,
+    "2": 0.0381
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3631,
-    "X": 0.3055,
-    "2": 0.3314
+    "1": 0.3477,
+    "X": 0.2903,
+    "2": 0.3619
    },
    "varde_tips": {
-    "1": -0.0469,
-    "X": 0.0155,
-    "2": 0.0314
+    "1": -0.0423,
+    "X": -0.0097,
+    "2": 0.0519
    },
    "odds": {
-    "antal_bolag": 34,
+    "antal_bolag": 36,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.63,
-     "X": 3.11,
-     "2": 2.63
+     "1": 2.62,
+     "X": 3.13,
+     "2": 2.65
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 2.71,
-      "X": 3.05,
-      "2": 2.76
+      "X": 3.08,
+      "2": 2.81
      },
      {
       "bolag": "svenskaspel",
@@ -3886,22 +5299,28 @@
       "2": 2.45
      },
      {
-      "bolag": "nordicbet",
-      "1": 2.62,
+      "bolag": "betsson",
+      "1": 2.55,
       "X": 3.1,
-      "2": 2.65
+      "2": 2.72
+     },
+     {
+      "bolag": "nordicbet",
+      "1": 2.55,
+      "X": 3.1,
+      "2": 2.72
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.72,
-      "X": 3.2,
-      "2": 2.9
+      "1": 2.76,
+      "X": 3.25,
+      "2": 2.92
      },
      {
       "bolag": "williamhill",
-      "1": 2.62,
+      "1": 2.6,
       "X": 3.0,
-      "2": 2.62
+      "2": 2.7
      },
      {
       "bolag": "coolbet",
@@ -3917,33 +5336,27 @@
      },
      {
       "bolag": "sport888",
-      "1": 2.62,
+      "1": 2.6,
       "X": 3.0,
-      "2": 2.62
+      "2": 2.7
      },
      {
       "bolag": "betano_uk",
-      "1": 2.5,
+      "1": 2.45,
       "X": 3.1,
       "2": 2.5
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.72,
-      "X": 3.2,
-      "2": 2.9
+      "1": 2.76,
+      "X": 3.25,
+      "2": 2.92
      },
      {
-      "bolag": "betfred_uk",
-      "1": 2.62,
+      "bolag": "betfair_sb_uk",
+      "1": 2.7,
       "X": 3.1,
-      "2": 2.6
-     },
-     {
-      "bolag": "betonlineag",
-      "1": 2.68,
-      "X": 2.98,
-      "2": 2.66
+      "2": 2.7
      }
     ]
    },
@@ -3956,29 +5369,160 @@
      "system_rader": 2304
     },
     {
+     "kalla": "hurbra.se",
+     "tecken": "1",
+     "text": "Northampton har en nyligen tagen seger i bagaget, även om skador begränsar alternativen. Bristol Rovers har sex förluster och ett kryss på sju tävlingsmatcher.",
+     "system": "1",
+     "system_rader": 216
+    },
+    {
      "kalla": "rekatochklart.com",
      "tecken": "1X2",
-     "text": "Bristol Rovers har sju raka tävlingsmatcher utan seger och hotas av nedflyttning. Northampton tog en blytung seger senast men saknar skadade Matt Warhurst.",
-     "system": null,
-     "system_rader": null
+     "text": "Bristol Rovers är i en djup svacka. Hemmalaget Northampton har skadeproblem på nyckelspelare och matchen känns oviss.",
+     "system": "1X2",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "2",
-     "text": "Northampton tog in Stuart Maynard som säkrade sin första seger senast. Bristol Rovers är klart bättre än vad tabellen och formdippen visar.",
+     "text": "Northampton har inlett en nystart under Maynard men behövde numerärt överläge för att slå Cheltenham. Bristol Rovers är bättre än sin tabellposition.",
+     "system": "2",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": null,
+     "text": "Skribenten tror på en målsnål match och rekommenderar unders 2,5 mål samt föreslår ett 1-1-resultat.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "1X",
-     "text": "Bristol Rovers har bara tagit en poäng på de sex senaste omgångarna. Northampton lirar hemma och ettan är rimlig, men krysset är hälsosamt.",
-     "system": null,
-     "system_rader": null
+     "text": "Bristol Rovers har bara tagit en poäng på de senaste sex matcherna. Northampton bör vinna hemma, men krysset tas med.",
+     "system": "1X",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Helt öppen match där oddsen ger nästan samma chans för alla tecken. Northampton är överstreckade till 41 %, vilket gör 2 ett intressant värdedrag.",
-   "lagkoll": null,
+   "kommentar": "Oddsbolagen ser matchen som helt visst med 35 % på båda sidor. Svenska folket streckar Northampton något högre, medan tipsen spretar över alla tecken.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.41,
+     "X": 0.3,
+     "2": 0.29
+    },
+    "skrallrisk": "låg",
+    "motivering": "Northampton har fått en positiv effekt av tränarbytet med en seger senast, medan Bristol Rovers är i en djup formsvacka utan vinst på sju matcher. Hemmalaget bör vara knappa favoriter här givet formkurvorna.",
+    "faktorer": [
+     "Northampton tog viktig seger under nya tränaren Maynard",
+     "Bristol Rovers har fyra raka förluster",
+     "Gästerna har bara tagit en poäng på sex matcher",
+     "Båda lagen har viktiga skadebekymmer"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 20,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 5,
+      "oavgjorda": 8,
+      "forlorade": 9,
+      "gjorda": 17,
+      "inslappta": 24,
+      "poang": 23
+     },
+     "form": "WLDLLL",
+     "franvaro": [
+      {
+       "spelare": "Burroughs",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Shaw",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Matt Warhurst",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": {
+      "lag": "Northampton Town",
+      "avgaende": "Chris Hogg",
+      "satt": "Sacked",
+      "ledigt": "2 December 2026",
+      "tilltradande": "Stuart Maynard",
+      "tilltradde": "8 December 2026"
+     },
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "rekatochklart.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 22,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 6,
+      "oavgjorda": 2,
+      "forlorade": 14,
+      "gjorda": 22,
+      "inslappta": 34,
+      "poang": 20
+     },
+     "form": "LLLLDL",
+     "franvaro": [
+      {
+       "spelare": "Kilgour",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Harbottle",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": {
+      "lag": "Bristol Rovers",
+      "avgaende": "Steve Evans",
+      "satt": "Mutual consent",
+      "ledigt": "29 November 2026",
+      "tilltradande": "Ian Evatt",
+      "tilltradde": "4 December 2026"
+     },
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "rekatochklart.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 20,
@@ -4093,26 +5637,47 @@
       {
        "nyckelspelare": false,
        "orsak": "skada",
+       "spelare": "Burroughs",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Shaw",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
        "spelare": "Matt Warhurst",
        "status": "borta",
        "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Har bytt tränare till Stuart Maynard efter tunga säsonger.",
+       "text": "Stuart Maynard har tagit över som tränare och tog sin första seger senast.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Northampton vann sin senaste match mot Cheltenham Town med 1-0.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Indragna i bottenstriden.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "text": "Tog en efterlängtad seger senast och klättrade över strecket.",
        "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Tog en blytung skalp med 1-0 mot Cheltenham senast.",
-       "kalla": "rekatochklart.com",
        "tid": "2026-12-31T18:01:37Z"
       }
      ],
@@ -4126,27 +5691,44 @@
      }
     },
     "borta": {
-     "franvaro": [],
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Kilgour",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Harbottle",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      }
+     ],
      "sammanhang": [
       {
-       "text": "Piraterna bedöms vara klart bättre än tabellplacering och formdipp.",
+       "text": "Besitter högre kvalitet än vad tabell och formdipp visar.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har fyra raka förluster och kniven mot strupen.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Bristol Rovers har förlorat sina fyra senaste matcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Gått sju raka tävlingsmatcher utan seger och hotas av nedflyttning.",
+       "text": "Sex förluster och ett kryss på sju tävlingsmatcher.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Sju raka tävlingsmatcher utan seger.",
        "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har tagit ett poäng på de sex senaste omgångarna.",
-       "kalla": "tipsmedoss.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": {
@@ -4159,7 +5741,22 @@
      }
     }
    },
-   "ai_marken": [],
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "upp",
+     "fore": 0.3542,
+     "efter": 0.41,
+     "skal": []
+    },
+    {
+     "lag": "borta",
+     "riktning": "ner",
+     "fore": 0.3481,
+     "efter": 0.29,
+     "skal": []
+    }
+   ],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -4172,47 +5769,47 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.4182,
-    "X": 0.2831,
-    "2": 0.2987
+    "1": 0.4195,
+    "X": 0.2849,
+    "2": 0.2956
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 48.0,
-    "X": 29.0,
+    "1": 49.0,
+    "X": 28.0,
     "2": 23.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": -0.0618,
-    "X": -0.0069,
-    "2": 0.0687
+    "1": -0.0705,
+    "X": 0.0049,
+    "2": 0.0656
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3996,
-    "X": 0.2916,
-    "2": 0.3089
+    "1": 0.3843,
+    "X": 0.3015,
+    "2": 0.3142
    },
    "varde_tips": {
-    "1": -0.0804,
-    "X": 0.0016,
-    "2": 0.0789
+    "1": -0.1057,
+    "X": 0.0215,
+    "2": 0.0842
    },
    "odds": {
-    "antal_bolag": 34,
+    "antal_bolag": 36,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 2.22,
      "X": 3.27,
-     "2": 3.08
+     "2": 3.12
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.23,
-      "X": 3.36,
-      "2": 3.19
+      "1": 2.25,
+      "X": 3.34,
+      "2": 3.27
      },
      {
       "bolag": "svenskaspel",
@@ -4221,20 +5818,26 @@
       "2": 2.9
      },
      {
+      "bolag": "betsson",
+      "1": 2.15,
+      "X": 3.2,
+      "2": 3.25
+     },
+     {
       "bolag": "nordicbet",
       "1": 2.15,
-      "X": 3.3,
-      "2": 3.2
+      "X": 3.2,
+      "2": 3.25
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 2.3,
       "X": 3.35,
-      "2": 3.4
+      "2": 3.45
      },
      {
       "bolag": "williamhill",
-      "1": 2.25,
+      "1": 2.2,
       "X": 3.2,
       "2": 3.1
      },
@@ -4242,7 +5845,7 @@
       "bolag": "coolbet",
       "1": 2.2,
       "X": 3.3,
-      "2": 3.15
+      "2": 3.2
      },
      {
       "bolag": "marathonbet",
@@ -4252,33 +5855,27 @@
      },
      {
       "bolag": "sport888",
-      "1": 2.25,
+      "1": 2.2,
       "X": 3.2,
       "2": 3.1
      },
      {
       "bolag": "betano_uk",
-      "1": 2.1,
-      "X": 3.2,
+      "1": 2.15,
+      "X": 3.12,
       "2": 2.9
      },
      {
       "bolag": "betfair_ex_uk",
       "1": 2.3,
       "X": 3.35,
-      "2": 3.4
+      "2": 3.45
      },
      {
-      "bolag": "betfred_uk",
-      "1": 2.2,
-      "X": 3.25,
-      "2": 3.1
-     },
-     {
-      "bolag": "betonlineag",
-      "1": 2.22,
-      "X": 3.25,
-      "2": 3.0
+      "bolag": "betfair_sb_uk",
+      "1": 2.25,
+      "X": 3.3,
+      "2": 3.2
      }
     ]
    },
@@ -4291,32 +5888,147 @@
      "system_rader": 2304
     },
     {
+     "kalla": "hurbra.se",
+     "tecken": "1",
+     "text": "Gillingham vände senast och har bara en förlust på sju ligamatcher. Exeter tog en knapp seger borta mot Swindon.",
+     "system": "1",
+     "system_rader": 216
+    },
+    {
      "kalla": "rekatochklart.com",
      "tecken": "1X2",
-     "text": "Gillingham har tagit sju poäng på tre matcher men tappar skadade målskytten McManus. Exeter är ett lurt motstånd med flera unga förmågor som sticker ut.",
-     "system": null,
-     "system_rader": null
+     "text": "Gillingham har hittat formen men har skador. Exeter är luriga och har unga talanger som tar för sig.",
+     "system": "1X2",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1X2",
-     "text": "Gillingham slog tabellettan Barnet med 3-1 senast trots en tidigare utvisning. Exeter kommer från en stark 1-0-seger borta mot Swindon och har ett stabilt försvar.",
+     "text": "Gillingham slog tabellettan Barnet senast men Exeter har ett starkt försvarsspel och kommer från en stabil seger mot Swindon.",
+     "system": "1X2",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1",
+     "text": "Gillingham har tre raka hemmasegrar i ligan och är starka på eget gräs. Gästande Exeter har haft stora problem på bortaplan under säsongen.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "X2",
-     "text": "Gillingham ser ut att nå 50% streckning vilket gör att vi jobbar X2. Exeter väntas spela en öppen match.",
-     "system": null,
-     "system_rader": null
+     "text": "Gillingham streckas hårt och värdet finns i att gå emot dem. X2 är ett bra drag i en öppen match.",
+     "system": "X2",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Gillingham är knapp favorit, men folket har streckat dem 6 % för högt. Tvåan ger bäst värde i denna jämna match.",
-   "lagkoll": null,
+   "kommentar": "Gillingham är knappa favoriter men överstreckas av svenska folket till 49 %. Värdet finns därmed på bortalaget Exeter, vilket flera experter förespråkar.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.46,
+     "X": 0.27,
+     "2": 0.27
+    },
+    "skrallrisk": "låg",
+    "motivering": "Gillingham visar utmärkt hemmaform med tre raka segrar och hög moral efter vinsten mot serieledarna. Exeters bortaspel är inkonsekvent trots ett ramstarkt försvar, vilket motiverar en liten förskjutning mot hemmaseger.",
+    "faktorer": [
+     "Gillingham har tre raka segrar på hemmaplan",
+     "Gillingham besegrade serieledande Barnet senast",
+     "Gillingham har viktiga avbräck (Little avstängd, McManus skadad)",
+     "Exeter har ligans starkaste försvar"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 9,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 9,
+      "oavgjorda": 7,
+      "forlorade": 6,
+      "gjorda": 33,
+      "inslappta": 31,
+      "poang": 34
+     },
+     "form": "WDWLWW",
+     "franvaro": [
+      {
+       "spelare": "Little",
+       "orsak": "utvisning",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "McManus",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Harris",
+       "orsak": "skada",
+       "status": "osaker",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "King",
+       "orsak": "skada",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "rekatochklart.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 14,
+      "antal_lag": 24,
+      "spelade": 22,
+      "vunna": 8,
+      "oavgjorda": 7,
+      "forlorade": 7,
+      "gjorda": 19,
+      "inslappta": 17,
+      "poang": 31
+     },
+     "form": "WLDWLD",
+     "franvaro": [
+      {
+       "spelare": "Fitzwater",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
-     "plats": 8,
+     "plats": 9,
      "antal_lag": 24,
      "spelade": 22,
      "vunna": 9,
@@ -4328,7 +6040,7 @@
      "form": "WDWLWW"
     },
     "borta": {
-     "plats": 12,
+     "plats": 14,
      "antal_lag": 24,
      "spelade": 22,
      "vunna": 8,
@@ -4426,40 +6138,88 @@
     "hemma": {
      "franvaro": [
       {
-       "nyckelspelare": true,
+       "nyckelspelare": false,
+       "orsak": "utvisning",
+       "spelare": "Little",
+       "status": "borta",
+       "kalla": "speltips.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
        "orsak": "skada",
        "spelare": "McManus",
        "status": "borta",
        "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Harris",
+       "status": "osaker",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "King",
+       "status": "osaker",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Besegrade tabellettan Barnet med 3-1 under coach Ainsworth trots tidigare rött kort.",
+       "text": "Besegrade tabellettan Barnet senast under Ainsworth.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Har självförtroendet på plats och nätar en massa mål.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "text": "Gillingham har visat stark hemmabom och tagit tre raka segrar på MEMS Priestfield.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Sju poäng på tre matcher har fått Gillingham att jaga lagen ovanför.",
+       "text": "Vände till 3-1 mot serieledande Barnet.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Sju poäng på tre matcher.",
        "kalla": "rekatochklart.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
     },
     "borta": {
-     "franvaro": [],
+     "franvaro": [
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Fitzwater",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      }
+     ],
      "sammanhang": [
       {
-       "text": "Kommer från 1-0 mot Swindon och har höjs i försvarsspelet på bortaplan.",
+       "text": "Starkt försvarsspel och starka på bortaplan.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Exeter har haft mycket svårt på bortaplan och förlorat en stor del av sina bortamatcher.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Vann borta mot Swindon.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "text": "Har ett ramstarkt försvar som är bäst i ligan.",
@@ -4470,7 +6230,17 @@
      "tranarbyte": null
     }
    },
-   "ai_marken": [],
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "upp",
+     "fore": 0.4195,
+     "efter": 0.46,
+     "skal": [
+      "form"
+     ]
+    }
+   ],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -4483,77 +6253,77 @@
    "land": "Spanien",
    "avspark": "2027-01-02T15:15:00Z",
    "chans": {
-    "1": 0.3636,
-    "X": 0.2865,
-    "2": 0.3498
+    "1": 0.3665,
+    "X": 0.2892,
+    "2": 0.3443
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 30.0,
-    "X": 29.0,
-    "2": 41.0
+    "1": 27.0,
+    "X": 30.0,
+    "2": 43.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0636,
-    "X": -0.0035,
-    "2": -0.0602
+    "1": 0.0965,
+    "X": -0.0108,
+    "2": -0.0857
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3476,
-    "X": 0.2938,
-    "2": 0.3586
+    "1": 0.343,
+    "X": 0.3112,
+    "2": 0.3458
    },
    "varde_tips": {
-    "1": 0.0476,
-    "X": 0.0038,
-    "2": -0.0514
+    "1": 0.073,
+    "X": 0.0112,
+    "2": -0.0842
    },
    "odds": {
     "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.59,
-     "X": 3.3,
-     "2": 2.7
+     "1": 2.58,
+     "X": 3.28,
+     "2": 2.74
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.69,
-      "X": 3.33,
-      "2": 2.8
+      "1": 2.65,
+      "X": 3.26,
+      "2": 2.9
      },
      {
       "bolag": "svenskaspel",
-      "1": 2.7,
+      "1": 2.63,
       "X": 3.45,
       "2": 2.75
      },
      {
       "bolag": "betsson",
-      "1": 2.52,
-      "X": 3.3,
-      "2": 2.8
+      "1": 2.55,
+      "X": 3.2,
+      "2": 2.82
      },
      {
       "bolag": "nordicbet",
-      "1": 2.62,
+      "1": 2.55,
       "X": 3.2,
-      "2": 2.75
+      "2": 2.82
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.72,
-      "X": 3.45,
-      "2": 2.8
+      "1": 2.7,
+      "X": 3.4,
+      "2": 2.92
      },
      {
       "bolag": "williamhill",
-      "1": 2.62,
-      "X": 3.2,
-      "2": 2.62
+      "1": 2.6,
+      "X": 3.1,
+      "2": 2.7
      },
      {
       "bolag": "coolbet",
@@ -4563,33 +6333,33 @@
      },
      {
       "bolag": "marathonbet",
-      "1": 2.67,
-      "X": 3.34,
-      "2": 2.71
+      "1": 2.68,
+      "X": 3.3,
+      "2": 2.73
      },
      {
       "bolag": "betano_uk",
-      "1": 2.4,
-      "X": 3.25,
+      "1": 2.45,
+      "X": 3.2,
       "2": 2.45
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.5,
-      "X": 3.25,
-      "2": 2.68
+      "1": 2.47,
+      "X": 3.23,
+      "2": 2.73
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.72,
-      "X": 3.45,
-      "2": 2.82
+      "1": 2.7,
+      "X": 3.4,
+      "2": 2.92
      },
      {
       "bolag": "betfair_sb_uk",
       "1": 2.63,
       "X": 3.3,
-      "2": 2.75
+      "2": 2.8
      }
     ]
    },
@@ -4602,36 +6372,188 @@
      "system_rader": 2304
     },
     {
+     "kalla": "hurbra.se",
+     "tecken": "1X",
+     "text": "Valencia har problem med målskyttet och saknar flera spelare. Levante har tagit nio av sina 13 poäng på hemmaplan.",
+     "system": "1X",
+     "system_rader": 216
+    },
+    {
      "kalla": "rekatochklart.com",
      "tecken": "1X2",
-     "text": "Valencia har underpresterat hela säsongen och har bara fyra poäng ner till Levante under strecket. Derbymatcher lever alltid sitt eget liv och hela brädan rensas.",
-     "system": null,
-     "system_rader": null
+     "text": "Valencia har varit under isen hela säsongen. Derbymatcher lever sitt eget liv och kräver alla tecken.",
+     "system": "1X2",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1X",
-     "text": "Levante saknar avstängde högerbacken Pérez men har kvalitet framåt. Valencia har lyft sig något men förlorade senast mot Espanyol och har Pepelu ur form.",
+     "text": "Valencia har haft det svårt på bortaplan och Pepelu har inlett på bänken. Levante förlorade mot Getafe men har kvalitet i offensiven med Ratkov och Brugué.",
+     "system": "1X",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "X2",
+     "text": "Valencia har varit starka på bortaplan och har ett starkt inbördes facit mot Levante, som har haft det mycket tufft formmässigt.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "2",
-     "text": "Valencia har dominerat detta derby historiskt sett och gästar Levante som har haft det tufft med formen och placerar sig i botten av tabellen.",
+     "text": "Valencia har historiskt dominerat derbyt och har ett starkt bortafaktr. Levante har haft det svårt och inte vunnit i ligan sedan oktober.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "1",
+     "text": "Hemmalaget är det valda tecknet på kupongen.",
+     "system": "1",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "X2",
-     "text": "Valencia trivs bra på bortaplan och har kommit igång överlag. Det är ett derby och ett kryss är inte omöjligt.",
-     "system": null,
-     "system_rader": null
+     "text": "Valencia trivs bra på bortaplan och är det bättre laget. Derbykaraktären gör dock att krysset bör inkluderas.",
+     "system": "X2",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Derby där oddsen pekar på en jämn historia, men Valencia är överstreckade till 41 %. Levante är ett tydligt understreckat värdetecken.",
-   "lagkoll": null,
+   "kommentar": "Valencia är knappa favoriter hos oddsen men streckas högt som bortalag till 43 %. Levante är därmed understreckade och bjuder på fint värde till 10 %.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.33,
+     "X": 0.3,
+     "2": 0.37
+    },
+    "skrallrisk": "låg",
+    "motivering": "Valencia har rest sig under Aguirre och har ett klart övertag i inbördes möten mot ett formsvagt Levante. Levantes tunga avbräck, särskilt avstängningen på Pérez, gör hemmalaget ännu mer sårbart.",
+    "faktorer": [
+     "Levante saknar nyckelspelaren Pérez",
+     "Valencias form lyft efter tränarbyte till Aguirre",
+     "Levante har usel form och vinner sällan",
+     "Valencia har stark historik mot Levante"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 18,
+      "antal_lag": 20,
+      "spelade": 17,
+      "vunna": 2,
+      "oavgjorda": 7,
+      "forlorade": 8,
+      "gjorda": 22,
+      "inslappta": 31,
+      "poang": 13
+     },
+     "form": "LDLLDD",
+     "franvaro": [
+      {
+       "spelare": "Pérez",
+       "orsak": "avstängning",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Oriol Rey",
+       "orsak": "Other",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Jeremy Toljan",
+       "orsak": "Hamstring",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Manu Sánchez",
+       "orsak": "skada",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 15,
+      "antal_lag": 20,
+      "spelade": 17,
+      "vunna": 4,
+      "oavgjorda": 5,
+      "forlorade": 8,
+      "gjorda": 15,
+      "inslappta": 25,
+      "poang": 17
+     },
+     "form": "LDWDWL",
+     "franvaro": [
+      {
+       "spelare": "Arnaut Danjuma",
+       "orsak": "Foot",
+       "status": "borta",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Hugo Duro",
+       "orsak": "Red card",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Diego Lopez",
+       "orsak": "Knee",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "David Otorbi",
+       "orsak": "Thigh",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Aliou Dieng",
+       "orsak": "Hamstring",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Jesus Vazquez",
+       "orsak": "Muscle",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Sergi Canos",
+       "orsak": "Cruciate ligament",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 18,
@@ -4749,48 +6671,53 @@
        "spelare": "Pérez",
        "status": "borta",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "injury",
-       "spelare": "Manu Sanchez",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "osäker",
-       "spelare": "Jeremy Toljan",
-       "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "osäker",
+       "orsak": "Other",
        "spelare": "Oriol Rey",
-       "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Hamstring",
+       "spelare": "Jeremy Toljan",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "skada",
+       "spelare": "Manu Sánchez",
+       "status": "borta",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Spelar derby efter svidande förlust mot Getafe, men har kvalitet med Ratkov och Brugué.",
+       "text": "Förlorade mot Getafe senast men har spets med Ratkov och Brugué.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Levante har bara vunnit två matcher i ligan den här säsongen.",
+       "text": "Levante har haft stora problem med formen och har inte vunnit på länge.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har bara vunnit ett av de tolv senaste mötena mot Valencia.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Ligger på nedflyttningsplats och har haft det svårt med målskyttet och segrarna under säsongen.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har oerhört svårt att navigera sig till trepoängare.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -4799,58 +6726,98 @@
      "franvaro": [
       {
        "nyckelspelare": true,
-       "orsak": "tillbaka efter utvisning",
+       "orsak": "Foot",
+       "spelare": "Arnaut Danjuma",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Red card",
        "spelare": "Hugo Duro",
        "status": "borta",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
-       "orsak": "injury",
-       "spelare": "Aliou Dieng",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "injury",
-       "spelare": "Jesus Vazquez",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "injury",
+       "orsak": "Knee",
        "spelare": "Diego Lopez",
        "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Thigh",
+       "spelare": "David Otorbi",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Hamstring",
+       "spelare": "Aliou Dieng",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Muscle",
+       "spelare": "Jesus Vazquez",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Cruciate ligament",
+       "spelare": "Sergi Canos",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tränas av Aguirre och har lämnat värsta bottenträsket, men förlorade nyligen mot Espanyol.",
+       "text": "Tränas av Aguirre och har lyft sig från bottenstriden trots förlust senast.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Valencia har haft problem med målskyttet men har gjort klart med Ilias Akhomach på lån.",
+       "text": "Valencia är i bra form på bortaplan och har fin historik mot Levante.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Femton mål på 17 ligamatcher ger små marginaler.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har haft problem med målskyttet men har ett starkt bortafacit denna säsong.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Har rest sig sedan Javier Aguirres ankomst och spelat riktigt bra under hösten.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
     }
    },
-   "ai_marken": [],
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "ner",
+     "fore": 0.3665,
+     "efter": 0.33,
+     "skal": [
+      "nyckelspelare_borta",
+      "tranarbyte"
+     ]
+    }
+   ],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -4863,45 +6830,45 @@
    "land": "Frankrike",
    "avspark": "2027-01-02T16:00:00Z",
    "chans": {
-    "1": 0.3519,
-    "X": 0.2653,
-    "2": 0.3828
+    "1": 0.3511,
+    "X": 0.2663,
+    "2": 0.3826
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 31.0,
-    "X": 27.0,
+    "1": 30.0,
+    "X": 28.0,
     "2": 42.0
    },
-   "streck_tid": "2026-12-31T18:01:29Z",
+   "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0419,
-    "X": -0.0047,
-    "2": -0.0372
+    "1": 0.0511,
+    "X": -0.0137,
+    "2": -0.0374
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.353,
-    "X": 0.2666,
-    "2": 0.3804
+    "1": 0.4078,
+    "X": 0.2347,
+    "2": 0.3575
    },
    "varde_tips": {
-    "1": 0.043,
-    "X": -0.0034,
-    "2": -0.0396
+    "1": 0.1078,
+    "X": -0.0453,
+    "2": -0.0625
    },
    "odds": {
     "antal_bolag": 41,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.66,
-     "X": 3.53,
-     "2": 2.45
+     "1": 2.67,
+     "X": 3.52,
+     "2": 2.46
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.8,
+      "1": 2.79,
       "X": 3.67,
       "2": 2.5
      },
@@ -4913,21 +6880,21 @@
      },
      {
       "bolag": "betsson",
-      "1": 2.62,
-      "X": 3.5,
-      "2": 2.5
+      "1": 2.72,
+      "X": 3.45,
+      "2": 2.45
      },
      {
       "bolag": "nordicbet",
-      "1": 2.72,
-      "X": 3.5,
+      "1": 2.75,
+      "X": 3.45,
       "2": 2.45
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 2.82,
       "X": 3.7,
-      "2": 2.56
+      "2": 2.58
      },
      {
       "bolag": "williamhill",
@@ -4937,8 +6904,8 @@
      },
      {
       "bolag": "coolbet",
-      "1": 2.7,
-      "X": 3.6,
+      "1": 2.75,
+      "X": 3.5,
       "2": 2.5
      },
      {
@@ -4962,14 +6929,14 @@
      {
       "bolag": "betclic_fr",
       "1": 2.68,
-      "X": 3.53,
-      "2": 2.35
+      "X": 3.5,
+      "2": 2.37
      },
      {
       "bolag": "betfair_ex_uk",
       "1": 2.82,
       "X": 3.7,
-      "2": 2.56
+      "2": 2.58
      }
     ]
    },
@@ -4984,41 +6951,178 @@
     {
      "kalla": "footballpredictions.com",
      "tecken": "X",
-     "text": "Brest är svårslagna hemma och har kapacitet att matcha Marseille, trots att Marseille är i fin form. Skribenten förutspår ett oavgjort resultat.",
+     "text": "Brest är svårslagna på hemmaplan och har god målsnitt på hemmaplan. Marseille har fin form med tre raka vinster i ligan.",
      "system": null,
      "system_rader": null
+    },
+    {
+     "kalla": "hurbra.se",
+     "tecken": "12",
+     "text": "Marseille har gjort mål i fem raka bortamatcher i alla tävlingar tack vare formstarka spelare. Brest är starka hemma trots en svag avslutning på december.",
+     "system": "12",
+     "system_rader": 216
     },
     {
      "kalla": "rekatochklart.com",
      "tecken": "1X2",
-     "text": "Brest har tappat fart efter en stark period men har nu fått tid att återhämta truppen. Marseille fick sin fina rytm störd av uppehållet och värdet viktar åt vänster.",
-     "system": null,
-     "system_rader": null
+     "text": "Brest hoppas på en omstart efter vila. Marseille tappade momentum innan uppehållet och värdet ligger till vänster.",
+     "system": "1X2",
+     "system_rader": 15552
     },
     {
      "kalla": "speltips.se",
      "tecken": "1",
-     "text": "Brest har högre höjder än sin mittenplacering och farligt anfall med Ajorque. Marseille har haft marginalerna med sig och svaga defensiva siffror.",
+     "text": "Brest har högre kapacitet än sin mittenplacering och anförs av Ajorque. Marseille har haft marginalerna med sig och svaga defensiva siffror.",
+     "system": "1",
+     "system_rader": 432
+    },
+    {
+     "kalla": "sportsgambler.com",
+     "tecken": "1X",
+     "text": "Brest har spelat upp sig och har god chans att undvika förlust mot Marseille på hemmaplan. Skribenten rekommenderar spelet på asiatiskt handikapp +0.25 för hemmalaget.",
      "system": null,
      "system_rader": null
     },
     {
      "kalla": "sportsmole.co.uk",
      "tecken": "2",
-     "text": "Brest har förlorat sina två sista ligamatcher i december men är starka på fasta situationer. Marseille är serietvåa och har varit ett av ligans bästa bortalag.",
+     "text": "Brest har förlorat sina två sista ligamatcher i december och droppat i tabellen, medan Marseille är starka på bortaplan och har varit mer potenta och konsistenta.",
      "system": null,
      "system_rader": null
     },
     {
+     "kalla": "tippat.se",
+     "tecken": "2",
+     "text": "Skribenten har valt bortalaget som tecken.",
+     "system": "2",
+     "system_rader": 288
+    },
+    {
      "kalla": "tipsmedoss.com",
      "tecken": "12",
-     "text": "Marseille har noll kryss efter 14 omgångar. Matchen slutar i antingen hemma- eller bortavinst.",
-     "system": null,
-     "system_rader": null
+     "text": "Marseille har noll kryss i år och det är en vidöppen match. En gaffel känns som det mest logiska tipset.",
+     "system": "12",
+     "system_rader": 768
     }
    ],
-   "kommentar": "Marseille är favoriter, men Brest är understreckade till 31 %. Tipsarna är splittrade, vilket öppnar för att gardera med hela teckenbrädan.",
-   "lagkoll": null,
+   "kommentar": "Marseille är knappa favoriter men streckas till 42 %. Flera experter väljer att gå emot strecken och spela 12 eller helgardera denna ovissa tillställning.",
+   "lagkoll": {
+    "chans": {
+     "1": 0.33,
+     "X": 0.27,
+     "2": 0.4
+    },
+    "skrallrisk": "låg",
+    "motivering": "Marseilles imponerande bortastatistik och stabilitet uppväger Brests hemmastyrka trots deras formsvacka. Marknadens odds är välbalanserade och kräver endast en minimal justering för gästernas bortaförmåga.",
+    "faktorer": [
+     "Marseille har fem raka bortasegrar i ligan",
+     "Brest kommer från två raka förluster",
+     "Marseille har inte kryssat på 14 omgångar",
+     "Osäkerhet kring nyckelspelare i båda läger"
+    ],
+    "tid": "2027-01-01T18:08:16Z",
+    "hemma": {
+     "tabell": {
+      "plats": 9,
+      "antal_lag": 18,
+      "spelade": 14,
+      "vunna": 6,
+      "oavgjorda": 3,
+      "forlorade": 5,
+      "gjorda": 23,
+      "inslappta": 17,
+      "poang": 21
+     },
+     "form": "LLWWWW",
+     "franvaro": [
+      {
+       "spelare": "Kamory Doumbia",
+       "orsak": "Other",
+       "status": "osaker",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Pathe Mboup",
+       "orsak": "Red card",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Mamady Diambou",
+       "orsak": "Lower leg",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Mama Balde",
+       "orsak": "Other",
+       "status": "osaker",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "bettingstugan.se"
+     ]
+    },
+    "borta": {
+     "tabell": {
+      "plats": 2,
+      "antal_lag": 18,
+      "spelade": 14,
+      "vunna": 9,
+      "oavgjorda": 0,
+      "forlorade": 5,
+      "gjorda": 29,
+      "inslappta": 18,
+      "poang": 26
+     },
+     "form": "WWWLWW",
+     "franvaro": [
+      {
+       "spelare": "Emerson",
+       "orsak": "Knee",
+       "status": "osaker",
+       "nyckelspelare": true
+      },
+      {
+       "spelare": "Ulisses Garcia",
+       "orsak": "Other",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Derek Cornelius",
+       "orsak": "Hip",
+       "status": "borta",
+       "nyckelspelare": false
+      },
+      {
+       "spelare": "Emerson Palmieri",
+       "orsak": "knee issue",
+       "status": "borta",
+       "nyckelspelare": false
+      }
+     ],
+     "tranarbyte": null,
+     "kallor": [
+      "BBC Sport",
+      "speltips.se",
+      "sportsgambler.com",
+      "hurbra.se",
+      "sportsmole.co.uk",
+      "footballpredictions.com",
+      "tipsmedoss.com",
+      "bettingstugan.se"
+     ]
+    }
+   },
    "tabell": {
     "hemma": {
      "plats": 9,
@@ -5131,58 +7235,58 @@
     "hemma": {
      "franvaro": [
       {
-       "nyckelspelare": false,
-       "orsak": "suspension",
-       "spelare": "Pathe Mboup",
-       "status": "borta",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "leg issue",
-       "spelare": "Mamady Diambou",
-       "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "knock",
-       "spelare": "Mama Balde",
-       "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "knock",
+       "nyckelspelare": true,
+       "orsak": "Other",
        "spelare": "Kamory Doumbia",
        "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Red card",
+       "spelare": "Pathe Mboup",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Lower leg",
+       "spelare": "Mamady Diambou",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Other",
+       "spelare": "Mama Balde",
+       "status": "osaker",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Har högre höjder än sin mittenplacering och drar nytta av ett välbehövligt uppehåll.",
+       "text": "Har högre höjder än sin mittenplacering och anförs av Ajorque.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Ligger nia i ligan efter en 1-0-förlust mot Troyes.",
+       "text": "Brest förlorade sin senaste ligamatch mot Troyes.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Avslutade december med två ligaförluster men har vunnit två av sina tre senaste hemmamatcher.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Kommer från två raka förluster i ligan.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Inledde december med två raka förluster efter en framgångsrik november.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Brest är svårslagna på hemmaplan och snittar 1,80 mål per match.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -5190,50 +7294,58 @@
     "borta": {
      "franvaro": [
       {
-       "nyckelspelare": false,
-       "orsak": "hip injury",
-       "spelare": "Derek Cornelius",
+       "nyckelspelare": true,
+       "orsak": "Knee",
+       "spelare": "Emerson",
        "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Other",
+       "spelare": "Ulisses Garcia",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "nyckelspelare": false,
+       "orsak": "Hip",
+       "spelare": "Derek Cornelius",
+       "status": "borta",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
        "nyckelspelare": false,
        "orsak": "knee issue",
        "spelare": "Emerson Palmieri",
-       "status": "osaker",
+       "status": "borta",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "nyckelspelare": false,
-       "orsak": "knock",
-       "spelare": "Ulisses Garcia",
-       "status": "osaker",
-       "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "sammanhang": [
       {
-       "text": "Tränas av Génésio, har haft marginalerna med sig men beskedliga defensiva siffror.",
+       "text": "Har haft marginalerna med sig och svaga defensiva siffror.",
        "kalla": "speltips.se",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       },
       {
-       "text": "Tvåa i ligan och starka på bortaplan.",
+       "text": "Marseille har fem raka bortasegrar i ligan.",
+       "kalla": "sportsgambler.com",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Har gjort mål i fem raka bortamatcher i alla tävlingar.",
+       "kalla": "hurbra.se",
+       "tid": "2027-01-01T18:01:31Z"
+      },
+      {
+       "text": "Är ligans näst bästa bortalag.",
        "kalla": "sportsmole.co.uk",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Tränas av Bruno Genesio och är ensamma om att ännu inte ha kryssat.",
-       "kalla": "bettingstugan.se",
-       "tid": "2026-12-31T18:01:37Z"
-      },
-      {
-       "text": "Laget har vunnit tre raka matcher och vill sätta press på serieledaren PSG.",
-       "kalla": "footballpredictions.com",
-       "tid": "2026-12-31T18:01:37Z"
+       "tid": "2027-01-01T18:01:31Z"
       }
      ],
      "tranarbyte": null
@@ -10029,53 +12141,63 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 20,
+   "lyckade": 47,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.5-flash-lite": 9,
-    "gemini-3.1-flash-lite": 10,
-    "gemini-3.6-flash": 1
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 24,
+    "gemini-3.6-flash": 4,
+    "gemini-3.8-flash": 4
    },
    "tokens": {
     "gemini-3.5-flash-lite": {
-     "in": 39067,
-     "ut": 16603
+     "in": 95656,
+     "ut": 16884
     },
     "gemini-3.1-flash-lite": {
-     "in": 42132,
-     "ut": 13121
+     "in": 127403,
+     "ut": 32513
     },
     "gemini-3.6-flash": {
-     "in": 2468,
-     "ut": 624
+     "in": 31253,
+     "ut": 2873
+    },
+    "gemini-3.8-flash": {
+     "in": 4845,
+     "ut": 1157
     }
    },
    "stoppad": null,
-   "tid": "2026-12-31T18:07:36Z"
+   "tid": "2027-01-01T18:10:06Z"
   },
   "ai_dygn": {
-   "datum": "2026-12-31",
+   "datum": "2027-01-01",
    "modeller": {
     "gemini-3.5-flash-lite": {
-     "anrop": 9,
-     "in": 39067,
-     "ut": 16603
+     "anrop": 15,
+     "in": 95656,
+     "ut": 16884
     },
     "gemini-3.1-flash-lite": {
-     "anrop": 10,
-     "in": 42132,
-     "ut": 13121
+     "anrop": 24,
+     "in": 127403,
+     "ut": 32513
     },
     "gemini-3.6-flash": {
-     "anrop": 1,
-     "in": 2468,
-     "ut": 624
+     "anrop": 4,
+     "in": 31253,
+     "ut": 2873
+    },
+    "gemini-3.8-flash": {
+     "anrop": 4,
+     "in": 4845,
+     "ut": 1157
     }
    }
   },
   "odds": {
-   "kvar": 248,
-   "tid": "2026-12-31T18:01:36Z"
+   "kvar": 490,
+   "tid": "2027-01-01T18:01:30Z"
   }
  },
  "tipsare_form": [
