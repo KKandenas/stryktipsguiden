@@ -1,6 +1,6 @@
 {
  "formatversion": 1,
- "genererad": "2027-01-02T10:31:27Z",
+ "genererad": "2027-01-02T11:31:24Z",
  "modell": {
   "version": "odds-v2",
   "beskrivning": "Bookmakerodds med marginalen borträknad, skarpa bolag som Pinnacle väger tyngst"
@@ -11,7 +11,7 @@
   "spelstopp": "2027-01-02T14:59:00Z",
   "status": "oppen",
   "frusen": null,
-  "omsattning": 8784821.0,
+  "omsattning": 10591499.0,
   "radpris": 1,
   "utdelning": null,
   "vinnare": null
@@ -26,9 +26,9 @@
    "land": "England",
    "avspark": "2027-01-02T17:30:00Z",
    "chans": {
-    "1": 0.4473,
-    "X": 0.2615,
-    "2": 0.2913
+    "1": 0.4467,
+    "X": 0.2611,
+    "2": 0.2921
    },
    "chans_kalla": "modell",
    "streck": {
@@ -38,27 +38,27 @@
    },
    "streck_tid": "2027-01-02T09:30:54Z",
    "varde": {
-    "1": 0.0973,
-    "X": -0.0185,
-    "2": -0.0787
+    "1": 0.0967,
+    "X": -0.0189,
+    "2": -0.0779
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4301,
-    "X": 0.2692,
-    "2": 0.3007
+    "1": 0.4296,
+    "X": 0.2689,
+    "2": 0.3015
    },
    "varde_tips": {
-    "1": 0.0801,
-    "X": -0.0108,
-    "2": -0.0693
+    "1": 0.0796,
+    "X": -0.0111,
+    "2": -0.0685
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.12,
-     "X": 3.63,
+     "1": 2.13,
+     "X": 3.64,
      "2": 3.25
     },
     "bolag": [
@@ -131,8 +131,8 @@
      {
       "bolag": "betclic_fr",
       "1": 2.1,
-      "X": 3.6,
-      "2": 3.27
+      "X": 3.65,
+      "2": 3.25
      }
     ]
    },
@@ -648,9 +648,9 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.8289,
-    "X": 0.1201,
-    "2": 0.051
+    "1": 0.8334,
+    "X": 0.1169,
+    "2": 0.0497
    },
    "chans_kalla": "modell",
    "streck": {
@@ -660,64 +660,64 @@
    },
    "streck_tid": "2027-01-02T10:30:56Z",
    "varde": {
-    "1": -0.0511,
-    "X": 0.0401,
-    "2": 0.011
+    "1": -0.0466,
+    "X": 0.0369,
+    "2": 0.0097
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.8844,
-    "X": 0.0804,
-    "2": 0.0353
+    "1": 0.8875,
+    "X": 0.0782,
+    "2": 0.0343
    },
    "varde_tips": {
-    "1": 0.0044,
-    "X": 0.0004,
-    "2": -0.0047
+    "1": 0.0075,
+    "X": -0.0018,
+    "2": -0.0057
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.16,
-     "X": 7.92,
-     "2": 18.71
+     "1": 1.15,
+     "X": 8.13,
+     "2": 19.19
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.16,
-      "X": 8.16,
-      "2": 19.93
+      "1": 1.15,
+      "X": 8.4,
+      "2": 21.01
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.18,
-      "X": 8.0,
+      "1": 1.17,
+      "X": 8.5,
       "2": 21.0
      },
      {
       "bolag": "betsson",
-      "1": 1.15,
-      "X": 7.64,
-      "2": 20.54
+      "1": 1.14,
+      "X": 7.83,
+      "2": 22.37
      },
      {
       "bolag": "nordicbet",
-      "1": 1.15,
-      "X": 7.7,
-      "2": 21.0
+      "1": 1.14,
+      "X": 7.9,
+      "2": 22.0
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.17,
-      "X": 9.2,
+      "1": 1.16,
+      "X": 9.4,
       "2": 26.0
      },
      {
       "bolag": "williamhill",
-      "1": 1.17,
-      "X": 7.0,
+      "1": 1.15,
+      "X": 7.5,
       "2": 17.0
      },
      {
@@ -740,7 +740,7 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 1.12,
+      "1": 1.11,
       "X": 7.5,
       "2": 15.0
      },
@@ -754,7 +754,7 @@
       "bolag": "betclic_fr",
       "1": 1.15,
       "X": 7.5,
-      "2": 17.0
+      "2": 17.75
      }
     ]
    },
@@ -831,14 +831,12 @@
      "2": 0.06
     },
     "skrallrisk": "låg",
-    "motivering": "Trots Arsenal-avbräck är Ipswich i ett totalt fritt fall utan tränare och med en måltorka som gör en skräll extremt osannolik.",
+    "motivering": "Ligaledarna Arsenal har stora skadefunderingar och söker rotation, men ställs mot ett formsvagt Ipswich utan tränare.",
     "faktorer": [
-     "Ipswich utan permanent tränare och nollade i 540 minuter",
-     "Arsenal saknar Gyökeres och har Saka osäker",
-     "Ipswich har fyra raka bortaförluster",
-     "Arsenal obesegrade hemma senaste tio matcherna"
+     "Arsenal saknar Viktor Gyökeres och har osäkra spelare.",
+     "Ipswich ligger sist i tabellen och saknar permanent tränare."
     ],
-    "tid": "2027-01-02T09:40:06Z",
+    "tid": "2027-01-02T11:31:20Z",
     "hemma": {
      "tabell": {
       "plats": 1,
@@ -1155,9 +1153,9 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.6135,
+    "1": 0.6139,
     "X": 0.2204,
-    "2": 0.1661
+    "2": 0.1657
    },
    "chans_kalla": "modell",
    "streck": {
@@ -1167,20 +1165,20 @@
    },
    "streck_tid": "2027-01-02T10:30:56Z",
    "varde": {
-    "1": -0.0065,
+    "1": -0.0061,
     "X": -0.0196,
-    "2": 0.0261
+    "2": 0.0257
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.6868,
+    "1": 0.6871,
     "X": 0.1885,
-    "2": 0.1248
+    "2": 0.1244
    },
    "varde_tips": {
-    "1": 0.0668,
+    "1": 0.0671,
     "X": -0.0515,
-    "2": -0.0152
+    "2": -0.0156
    },
    "odds": {
     "antal_bolag": 44,
@@ -1188,14 +1186,14 @@
     "snitt": {
      "1": 1.55,
      "X": 4.31,
-     "2": 5.68
+     "2": 5.7
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.56,
-      "X": 4.42,
-      "2": 6.04
+      "X": 4.44,
+      "2": 6.1
      },
      {
       "bolag": "svenskaspel",
@@ -1206,14 +1204,14 @@
      {
       "bolag": "betsson",
       "1": 1.53,
-      "X": 4.35,
-      "2": 5.94
+      "X": 4.31,
+      "2": 6.03
      },
      {
       "bolag": "nordicbet",
       "1": 1.52,
-      "X": 4.35,
-      "2": 6.0
+      "X": 4.3,
+      "2": 6.1
      },
      {
       "bolag": "betfair_ex_eu",
@@ -1792,47 +1790,47 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.7798,
-    "X": 0.1359,
-    "2": 0.0843
+    "1": 0.7706,
+    "X": 0.139,
+    "2": 0.0904
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 86.0,
+    "1": 87.0,
     "X": 9.0,
-    "2": 5.0
+    "2": 4.0
    },
-   "streck_tid": "2027-01-02T09:30:54Z",
+   "streck_tid": "2027-01-02T11:30:55Z",
    "varde": {
-    "1": -0.0802,
-    "X": 0.0459,
-    "2": 0.0343
+    "1": -0.0994,
+    "X": 0.049,
+    "2": 0.0504
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.8493,
-    "X": 0.0923,
-    "2": 0.0584
+    "1": 0.8426,
+    "X": 0.0947,
+    "2": 0.0627
    },
    "varde_tips": {
-    "1": -0.0107,
-    "X": 0.0023,
-    "2": 0.0084
+    "1": -0.0274,
+    "X": 0.0047,
+    "2": 0.0227
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.22,
-     "X": 7.0,
-     "2": 11.37
+     "1": 1.24,
+     "X": 6.85,
+     "2": 10.65
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.24,
-      "X": 7.03,
-      "2": 11.64
+      "1": 1.26,
+      "X": 6.66,
+      "2": 10.55
      },
      {
       "bolag": "svenskaspel",
@@ -1842,27 +1840,27 @@
      },
      {
       "bolag": "betsson",
-      "1": 1.21,
-      "X": 6.75,
-      "2": 12.41
+      "1": 1.23,
+      "X": 6.58,
+      "2": 11.05
      },
      {
       "bolag": "nordicbet",
-      "1": 1.22,
-      "X": 6.8,
-      "2": 12.5
+      "1": 1.24,
+      "X": 6.6,
+      "2": 11.0
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.25,
-      "X": 7.6,
-      "2": 14.0
+      "1": 1.26,
+      "X": 7.4,
+      "2": 12.5
      },
      {
       "bolag": "williamhill",
-      "1": 1.22,
-      "X": 6.5,
-      "2": 11.0
+      "1": 1.25,
+      "X": 6.0,
+      "2": 9.5
      },
      {
       "bolag": "coolbet",
@@ -1872,33 +1870,33 @@
      },
      {
       "bolag": "marathonbet",
-      "1": 1.23,
-      "X": 7.3,
-      "2": 12.25
+      "1": 1.26,
+      "X": 6.8,
+      "2": 11.0
      },
      {
       "bolag": "sport888",
-      "1": 1.22,
-      "X": 6.5,
-      "2": 10.0
+      "1": 1.25,
+      "X": 6.0,
+      "2": 9.5
      },
      {
       "bolag": "betano_uk",
-      "1": 1.18,
+      "1": 1.2,
       "X": 6.5,
-      "2": 9.0
+      "2": 8.0
      },
      {
       "bolag": "betanysports",
-      "1": 1.23,
-      "X": 7.17,
-      "2": 11.75
+      "1": 1.24,
+      "X": 7.0,
+      "2": 11.3
      },
      {
       "bolag": "betclic_fr",
-      "1": 1.22,
-      "X": 7.0,
-      "2": 10.25
+      "1": 1.23,
+      "X": 6.9,
+      "2": 9.75
      }
     ]
    },
@@ -1960,21 +1958,21 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Liverpool är klara favoriter med 78 % vinstchans. Folket streckar dem hårt till 86 %, vilket gör dem överstreckade. Värdet ligger hos X och 2 för den som vågar gå emot, även om tipsarna lutar åt 1.",
+   "kommentar": "Liverpool är stora favoriter med 77 % chans mot Coventry och streckas ännu högre på 87 %. Tipsarna litar på hemmalaget trots vissa skador.",
    "lagkoll": {
     "chans": {
-     "1": 0.81,
-     "X": 0.12,
-     "2": 0.07
+     "1": 0.79,
+     "X": 0.13,
+     "2": 0.08
     },
     "skrallrisk": "låg",
-    "motivering": "Liverpool kommer med en stark offensiv i ryggen medan Coventry har stora defensiva problem och saknar avstängde Onyeka.",
+    "motivering": "Liverpool är i stark offensiv form och ställs mot ett svagt och formlöst Coventry med tung defensiv.",
     "faktorer": [
-     "Liverpool vann övertygande senast mot Aston Villa",
-     "Coventry har släppt in mycket mål på sistone",
+     "Liverpool vann nyligen med 5-2 mot Aston Villa",
+     "Coventry har enorma defensiva problem med många insläppta mål",
      "Coventry saknar avstängde nyckelspelaren Frank Onyeka"
     ],
-    "tid": "2027-01-02T09:40:06Z",
+    "tid": "2027-01-02T11:31:20Z",
     "hemma": {
      "tabell": {
       "plats": 5,
@@ -2370,18 +2368,7 @@
      "tranarbyte": null
     }
    },
-   "ai_marken": [
-    {
-     "lag": "hemma",
-     "riktning": "upp",
-     "fore": 0.7787,
-     "efter": 0.81,
-     "skal": [
-      "form",
-      "nyckelspelare_borta"
-     ]
-    }
-   ],
+   "ai_marken": [],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -2394,9 +2381,9 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.5074,
-    "X": 0.273,
-    "2": 0.2195
+    "1": 0.5081,
+    "X": 0.2728,
+    "2": 0.2191
    },
    "chans_kalla": "modell",
    "streck": {
@@ -2406,20 +2393,20 @@
    },
    "streck_tid": "2027-01-02T09:30:54Z",
    "varde": {
-    "1": -0.0526,
-    "X": -0.007,
-    "2": 0.0595
+    "1": -0.0519,
+    "X": -0.0072,
+    "2": 0.0591
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5399,
-    "X": 0.2699,
-    "2": 0.1902
+    "1": 0.5406,
+    "X": 0.2696,
+    "2": 0.1898
    },
    "varde_tips": {
-    "1": -0.0201,
-    "X": -0.0101,
-    "2": 0.0302
+    "1": -0.0194,
+    "X": -0.0104,
+    "2": 0.0298
    },
    "odds": {
     "antal_bolag": 44,
@@ -2432,9 +2419,9 @@
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 1.92,
+      "1": 1.91,
       "X": 3.54,
-      "2": 4.58
+      "2": 4.59
      },
      {
       "bolag": "svenskaspel",
@@ -2486,14 +2473,14 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 1.8,
+      "1": 1.77,
       "X": 3.4,
-      "2": 3.7
+      "2": 3.75
      },
      {
       "bolag": "betanysports",
-      "1": 1.88,
-      "X": 3.53,
+      "1": 1.89,
+      "X": 3.5,
       "2": 4.53
      },
      {
@@ -2938,9 +2925,9 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.4691,
-    "X": 0.2999,
-    "2": 0.231
+    "1": 0.4675,
+    "X": 0.3017,
+    "2": 0.2309
    },
    "chans_kalla": "modell",
    "streck": {
@@ -2950,58 +2937,58 @@
    },
    "streck_tid": "2027-01-02T09:30:54Z",
    "varde": {
-    "1": 0.0191,
-    "X": -0.0001,
-    "2": -0.019
+    "1": 0.0175,
+    "X": 0.0017,
+    "2": -0.0191
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.4873,
-    "X": 0.2878,
-    "2": 0.2249
+    "1": 0.4857,
+    "X": 0.2896,
+    "2": 0.2247
    },
    "varde_tips": {
-    "1": 0.0373,
-    "X": -0.0122,
-    "2": -0.0251
+    "1": 0.0357,
+    "X": -0.0104,
+    "2": -0.0253
    },
    "odds": {
     "antal_bolag": 44,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.02,
-     "X": 3.17,
+     "1": 2.03,
+     "X": 3.16,
      "2": 4.11
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 2.1,
-      "X": 3.23,
-      "2": 4.23
+      "X": 3.19,
+      "2": 4.3
      },
      {
       "bolag": "svenskaspel",
-      "1": 1.98,
-      "X": 3.4,
-      "2": 4.4
+      "1": 2.02,
+      "X": 3.35,
+      "2": 4.35
      },
      {
       "bolag": "betsson",
-      "1": 2.02,
-      "X": 3.15,
-      "2": 4.17
+      "1": 2.03,
+      "X": 3.11,
+      "2": 4.23
      },
      {
       "bolag": "nordicbet",
       "1": 2.02,
-      "X": 3.15,
-      "2": 4.15
+      "X": 3.1,
+      "2": 4.2
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 2.12,
-      "X": 3.25,
+      "X": 3.2,
       "2": 4.4
      },
      {
@@ -3012,9 +2999,9 @@
      },
      {
       "bolag": "coolbet",
-      "1": 2.06,
+      "1": 2.08,
       "X": 3.24,
-      "2": 4.42
+      "2": 4.32
      },
      {
       "bolag": "marathonbet",
@@ -3031,8 +3018,8 @@
      {
       "bolag": "betano_uk",
       "1": 1.95,
-      "X": 3.12,
-      "2": 3.6
+      "X": 3.1,
+      "2": 3.7
      },
      {
       "bolag": "betanysports",
@@ -3620,38 +3607,38 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.2594,
-    "X": 0.2418,
-    "2": 0.4988
+    "1": 0.2599,
+    "X": 0.2416,
+    "2": 0.4986
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 21.0,
+    "1": 20.0,
     "X": 23.0,
-    "2": 56.0
+    "2": 57.0
    },
-   "streck_tid": "2027-01-02T10:30:56Z",
+   "streck_tid": "2027-01-02T11:30:55Z",
    "varde": {
-    "1": 0.0494,
-    "X": 0.0118,
-    "2": -0.0612
+    "1": 0.0599,
+    "X": 0.0116,
+    "2": -0.0714
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.2079,
-    "X": 0.1918,
-    "2": 0.6003
+    "1": 0.2083,
+    "X": 0.1917,
+    "2": 0.6001
    },
    "varde_tips": {
-    "1": -0.0021,
-    "X": -0.0382,
-    "2": 0.0403
+    "1": 0.0083,
+    "X": -0.0383,
+    "2": 0.0301
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 3.6,
+     "1": 3.59,
      "X": 3.85,
      "2": 1.87
     },
@@ -3672,13 +3659,13 @@
       "bolag": "betsson",
       "1": 3.7,
       "X": 3.6,
-      "2": 1.85
+      "2": 1.88
      },
      {
       "bolag": "nordicbet",
       "1": 3.7,
       "X": 3.6,
-      "2": 1.85
+      "2": 1.88
      },
      {
       "bolag": "betfair_ex_eu",
@@ -3712,7 +3699,7 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 3.25,
+      "1": 3.2,
       "X": 3.75,
       "2": 1.75
      },
@@ -3725,8 +3712,8 @@
      {
       "bolag": "betfair_sb_uk",
       "1": 3.6,
-      "X": 3.9,
-      "2": 1.91
+      "X": 4.0,
+      "2": 1.9
      }
     ]
    },
@@ -3788,7 +3775,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Luton är oddsfavorit med 50 % chans och ser ut att ha värde då de endast är streckade till 56 % jämfört med Plymouths 21 %. Majoriteten av tipsarna spikar bortalaget.",
+   "kommentar": "Luton är knappa favoriter med 50 % chans och spelas av de flesta tipsare. Svenska folket överstreckar tvåan till 57 %.",
    "lagkoll": {
     "chans": {
      "1": 0.22,
@@ -4237,47 +4224,47 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.4207,
-    "X": 0.2875,
-    "2": 0.2918
+    "1": 0.4216,
+    "X": 0.2864,
+    "2": 0.2921
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 58.0,
+    "1": 57.0,
     "X": 26.0,
-    "2": 16.0
+    "2": 17.0
    },
-   "streck_tid": "2027-01-02T09:30:54Z",
+   "streck_tid": "2027-01-02T11:30:55Z",
    "varde": {
-    "1": -0.1593,
-    "X": 0.0275,
-    "2": 0.1318
+    "1": -0.1484,
+    "X": 0.0264,
+    "2": 0.1221
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.5279,
-    "X": 0.2337,
-    "2": 0.2384
+    "1": 0.5287,
+    "X": 0.2327,
+    "2": 0.2386
    },
    "varde_tips": {
-    "1": -0.0521,
-    "X": -0.0263,
-    "2": 0.0784
+    "1": -0.0413,
+    "X": -0.0273,
+    "2": 0.0686
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.22,
-     "X": 3.25,
-     "2": 3.19
+     "1": 2.21,
+     "X": 3.26,
+     "2": 3.18
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.29,
-      "X": 3.3,
-      "2": 3.37
+      "1": 2.27,
+      "X": 3.37,
+      "2": 3.34
      },
      {
       "bolag": "svenskaspel",
@@ -4287,20 +4274,20 @@
      },
      {
       "bolag": "betsson",
-      "1": 2.22,
+      "1": 2.15,
       "X": 3.2,
-      "2": 3.15
+      "2": 3.25
      },
      {
       "bolag": "nordicbet",
-      "1": 2.22,
+      "1": 2.15,
       "X": 3.2,
-      "2": 3.15
+      "2": 3.25
      },
      {
       "bolag": "betfair_ex_eu",
       "1": 2.34,
-      "X": 3.45,
+      "X": 3.4,
       "2": 3.45
      },
      {
@@ -4312,8 +4299,8 @@
      {
       "bolag": "coolbet",
       "1": 2.2,
-      "X": 3.25,
-      "2": 3.25
+      "X": 3.3,
+      "2": 3.15
      },
      {
       "bolag": "marathonbet",
@@ -4330,18 +4317,18 @@
      {
       "bolag": "betano_uk",
       "1": 2.1,
-      "X": 3.2,
+      "X": 3.25,
       "2": 3.0
      },
      {
       "bolag": "betfair_ex_uk",
       "1": 2.34,
-      "X": 3.45,
+      "X": 3.4,
       "2": 3.45
      },
      {
       "bolag": "betfair_sb_uk",
-      "1": 2.25,
+      "1": 2.2,
       "X": 3.3,
       "2": 3.25
      }
@@ -4405,7 +4392,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Cambridge är favoriter men streckas till hela 58 %, trots att oddsen bara ger dem 42 % chans. Detta gör Mansfield till ett intressant värdetecken. Tipsarna är delade i sin syn.",
+   "kommentar": "Cambridge är knappa favoriter med 42 % chans men streckas högt på 57 %, vilket gör tvåan till ett intressant värdetecken.",
    "lagkoll": {
     "chans": {
      "1": 0.52,
@@ -4768,9 +4755,9 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.7446,
-    "X": 0.1629,
-    "2": 0.0925
+    "1": 0.7457,
+    "X": 0.1617,
+    "2": 0.0926
    },
    "chans_kalla": "modell",
    "streck": {
@@ -4780,35 +4767,35 @@
    },
    "streck_tid": "2027-01-02T09:30:54Z",
    "varde": {
-    "1": -0.0454,
-    "X": 0.0329,
-    "2": 0.0125
+    "1": -0.0443,
+    "X": 0.0317,
+    "2": 0.0126
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.746,
-    "X": 0.169,
-    "2": 0.085
+    "1": 0.7471,
+    "X": 0.1678,
+    "2": 0.0851
    },
    "varde_tips": {
-    "1": -0.044,
-    "X": 0.039,
-    "2": 0.005
+    "1": -0.0429,
+    "X": 0.0378,
+    "2": 0.0051
    },
    "odds": {
     "antal_bolag": 35,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 1.26,
-     "X": 5.68,
+     "1": 1.25,
+     "X": 5.72,
      "2": 9.97
     },
     "bolag": [
      {
       "bolag": "pinnacle",
       "1": 1.26,
-      "X": 6.23,
-      "2": 10.5
+      "X": 6.36,
+      "2": 10.63
      },
      {
       "bolag": "svenskaspel",
@@ -4830,9 +4817,9 @@
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 1.28,
+      "1": 1.29,
       "X": 6.4,
-      "2": 12.5
+      "2": 12.0
      },
      {
       "bolag": "williamhill",
@@ -4842,15 +4829,15 @@
      },
      {
       "bolag": "coolbet",
-      "1": 1.26,
-      "X": 5.75,
+      "1": 1.25,
+      "X": 6.0,
       "2": 10.0
      },
      {
       "bolag": "marathonbet",
-      "1": 1.26,
-      "X": 5.5,
-      "2": 10.0
+      "1": 1.24,
+      "X": 5.75,
+      "2": 10.5
      },
      {
       "bolag": "sport888",
@@ -4860,15 +4847,15 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 1.22,
-      "X": 5.25,
+      "1": 1.2,
+      "X": 5.5,
       "2": 9.0
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 1.28,
+      "1": 1.29,
       "X": 6.4,
-      "2": 12.5
+      "2": 12.0
      },
      {
       "bolag": "betfair_sb_uk",
@@ -4936,7 +4923,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Stockport är stora favoriter och streckas därefter. Tipsarna är i huvudsak eniga om ettan, men några varnar för krysset som försäkring.",
+   "kommentar": "Stockport är klara favoriter med 75 % chans och spikas av de flesta tipsare i mötet med Burton. Svenska folket streckar 1 till 79 %.",
    "lagkoll": {
     "chans": {
      "1": 0.76,
@@ -5367,8 +5354,8 @@
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
     "1": 0.3575,
-    "X": 0.3039,
-    "2": 0.3387
+    "X": 0.3031,
+    "2": 0.3394
    },
    "chans_kalla": "modell",
    "streck": {
@@ -5379,27 +5366,27 @@
    "streck_tid": "2027-01-02T10:30:56Z",
    "varde": {
     "1": -0.0025,
-    "X": -0.0161,
-    "2": 0.0187
+    "X": -0.0169,
+    "2": 0.0194
    },
    "osaker": false,
    "chans_tips": {
     "1": 0.376,
-    "X": 0.3173,
-    "2": 0.3068
+    "X": 0.3166,
+    "2": 0.3074
    },
    "varde_tips": {
     "1": 0.016,
-    "X": -0.0027,
-    "2": -0.0132
+    "X": -0.0034,
+    "2": -0.0126
    },
    "odds": {
     "antal_bolag": 36,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.59,
-     "X": 3.08,
-     "2": 2.75
+     "1": 2.6,
+     "X": 3.09,
+     "2": 2.74
     },
     "bolag": [
      {
@@ -5429,7 +5416,7 @@
      {
       "bolag": "betfair_ex_eu",
       "1": 2.82,
-      "X": 3.15,
+      "X": 3.2,
       "2": 2.92
      },
      {
@@ -5465,7 +5452,7 @@
      {
       "bolag": "betfair_ex_uk",
       "1": 2.82,
-      "X": 3.15,
+      "X": 3.2,
       "2": 2.92
      },
      {
@@ -5878,40 +5865,40 @@
    "land": "England",
    "avspark": "2027-01-02T15:00:00Z",
    "chans": {
-    "1": 0.4303,
-    "X": 0.2755,
-    "2": 0.2942
+    "1": 0.43,
+    "X": 0.2768,
+    "2": 0.2933
    },
    "chans_kalla": "modell",
    "streck": {
-    "1": 52.0,
-    "X": 27.0,
+    "1": 53.0,
+    "X": 26.0,
     "2": 21.0
    },
-   "streck_tid": "2027-01-02T09:30:54Z",
+   "streck_tid": "2027-01-02T11:30:55Z",
    "varde": {
-    "1": -0.0897,
-    "X": 0.0055,
-    "2": 0.0842
+    "1": -0.1,
+    "X": 0.0168,
+    "2": 0.0833
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3945,
-    "X": 0.2922,
-    "2": 0.3133
+    "1": 0.3942,
+    "X": 0.2936,
+    "2": 0.3123
    },
    "varde_tips": {
-    "1": -0.1255,
-    "X": 0.0222,
-    "2": 0.1033
+    "1": -0.1358,
+    "X": 0.0336,
+    "2": 0.1023
    },
    "odds": {
     "antal_bolag": 36,
     "bara_svenskaspel": false,
     "snitt": {
      "1": 2.17,
-     "X": 3.37,
-     "2": 3.15
+     "X": 3.36,
+     "2": 3.16
     },
     "bolag": [
      {
@@ -5941,8 +5928,8 @@
      {
       "bolag": "betfair_ex_eu",
       "1": 2.24,
-      "X": 3.65,
-      "2": 3.45
+      "X": 3.55,
+      "2": 3.5
      },
      {
       "bolag": "williamhill",
@@ -5972,13 +5959,13 @@
       "bolag": "betano_uk",
       "1": 2.05,
       "X": 3.25,
-      "2": 2.9
+      "2": 3.0
      },
      {
       "bolag": "betfair_ex_uk",
       "1": 2.24,
-      "X": 3.65,
-      "2": 3.45
+      "X": 3.55,
+      "2": 3.5
      },
      {
       "bolag": "betfair_sb_uk",
@@ -6039,22 +6026,20 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Gillingham är oddsfavorit med 43 %, men streckas upp till 52 %. Det finns fint värde i att gå emot favoriten och testa X2, vilket även några av tipsarna föreslår i en oviss match.",
+   "kommentar": "Oddsen visar en vidöppen match där Gillingham är knappa favoriter med 43 % chans. Tipsarna varnar för hårt streckade hemmalag.",
    "lagkoll": {
     "chans": {
-     "1": 0.46,
-     "X": 0.28,
-     "2": 0.26
+     "1": 0.48,
+     "X": 0.27,
+     "2": 0.25
     },
     "skrallrisk": "låg",
-    "motivering": "Gillingham har hittat en imponerande form med starka hemmesegrar och självförtroende medan Exeter har haft stora bekymmer på bortaplan.",
+    "motivering": "Gillingham har stark form och tre raka hemmasegrar, medan Exeter haft svårt på bortaplan.",
     "faktorer": [
      "Gillingham har tre raka hemmasegrar i ligan",
-     "Gillingham obesegrade i sex av senaste sju ligamatcherna",
-     "Exeter har förtvivlat svårt på bortaplan",
-     "Gillingham saknar avstängda Little samt har flera osäkra spelare"
+     "Exeter har haft förtvivlat svårt på bortaplan"
     ],
-    "tid": "2027-01-02T10:31:24Z",
+    "tid": "2027-01-02T11:31:20Z",
     "hemma": {
      "tabell": {
       "plats": 9,
@@ -6342,10 +6327,19 @@
    },
    "ai_marken": [
     {
+     "lag": "hemma",
+     "riktning": "upp",
+     "fore": 0.43,
+     "efter": 0.48,
+     "skal": [
+      "form"
+     ]
+    },
+    {
      "lag": "borta",
      "riktning": "ner",
-     "fore": 0.2942,
-     "efter": 0.26,
+     "fore": 0.2933,
+     "efter": 0.25,
      "skal": [
       "form"
      ]
@@ -6363,9 +6357,9 @@
    "land": "Spanien",
    "avspark": "2027-01-02T15:15:00Z",
    "chans": {
-    "1": 0.3474,
+    "1": 0.3541,
     "X": 0.2957,
-    "2": 0.3569
+    "2": 0.3501
    },
    "chans_kalla": "modell",
    "streck": {
@@ -6375,35 +6369,35 @@
    },
    "streck_tid": "2027-01-02T09:30:54Z",
    "varde": {
-    "1": 0.1074,
+    "1": 0.1141,
     "X": -0.0143,
-    "2": -0.0931
+    "2": -0.0999
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.317,
-    "X": 0.3095,
-    "2": 0.3735
+    "1": 0.3232,
+    "X": 0.3098,
+    "2": 0.367
    },
    "varde_tips": {
-    "1": 0.077,
-    "X": -0.0005,
-    "2": -0.0765
+    "1": 0.0832,
+    "X": -0.0002,
+    "2": -0.083
    },
    "odds": {
     "antal_bolag": 40,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.72,
+     "1": 2.67,
      "X": 3.21,
-     "2": 2.66
+     "2": 2.7
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.86,
+      "1": 2.77,
       "X": 3.24,
-      "2": 2.72
+      "2": 2.82
      },
      {
       "bolag": "svenskaspel",
@@ -6413,21 +6407,21 @@
      },
      {
       "bolag": "betsson",
-      "1": 2.75,
+      "1": 2.7,
       "X": 3.15,
-      "2": 2.65
+      "2": 2.7
      },
      {
       "bolag": "nordicbet",
-      "1": 2.75,
+      "1": 2.68,
       "X": 3.15,
-      "2": 2.65
+      "2": 2.68
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.92,
+      "1": 2.82,
       "X": 3.3,
-      "2": 2.78
+      "2": 2.88
      },
      {
       "bolag": "williamhill",
@@ -6449,27 +6443,27 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 2.5,
-      "X": 3.12,
-      "2": 2.4
+      "1": 2.45,
+      "X": 3.2,
+      "2": 2.45
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.75,
+      "1": 2.62,
       "X": 3.22,
-      "2": 2.6
+      "2": 2.72
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.92,
+      "1": 2.82,
       "X": 3.3,
-      "2": 2.78
+      "2": 2.88
      },
      {
       "bolag": "betfair_sb_uk",
-      "1": 2.8,
+      "1": 2.7,
       "X": 3.1,
-      "2": 2.7
+      "2": 2.8
      }
     ]
    },
@@ -6531,7 +6525,7 @@
      "system_rader": 768
     }
    ],
-   "kommentar": "Valencia är streckfavorit trots jämna odds, vilket ger fint värde på 1:an. Tipsarna är oeniga och många lutar åt att gardera med X2.",
+   "kommentar": "Mötet mellan Levante och Valencia är helt jämnt på oddsen med 35 % chans för båda. Valencia streckas dock upp till 45 %.",
    "lagkoll": {
     "chans": {
      "1": 0.32,
@@ -6539,13 +6533,14 @@
      "2": 0.37
     },
     "skrallrisk": "låg",
-    "motivering": "Valencia har stabiliserat sig under Aguirre och är starka på bortaplan, medan formsvaga Levante saknar avstängde nyckelspelaren Pérez.",
+    "motivering": "Valencia visar en tydlig uppåtgående formkurva under Aguirre, särskilt på bortaplan, medan Levante befinner sig i en djup kris med svårigheter att vinna matcher. Hemmalagets avbräck på nyckelspelaren Pérez förstärker bilden av en svår uppgift för Levante.",
     "faktorer": [
-     "Levante saknar avstängde nyckelspelaren Pérez",
-     "Valencia är obesegrade i sina senaste sex bortamatcher",
-     "Levante har inte vunnit på åtta matcher"
+     "Levante vinstlösa i åtta raka ligamatcher",
+     "Valencia obesegrade i sex raka bortamatcher",
+     "Levante saknar avstängda nyckelspelaren Pérez",
+     "Valencia har lyft under tränare Aguirre"
     ],
-    "tid": "2027-01-02T09:40:06Z",
+    "tid": "2027-01-02T11:31:20Z",
     "hemma": {
      "tabell": {
       "plats": 18,
@@ -6888,7 +6883,15 @@
      "tranarbyte": null
     }
    },
-   "ai_marken": [],
+   "ai_marken": [
+    {
+     "lag": "hemma",
+     "riktning": "ner",
+     "fore": 0.3541,
+     "efter": 0.32,
+     "skal": []
+    }
+   ],
    "matchfakta": null,
    "resultat": null,
    "mal": null
@@ -6901,9 +6904,9 @@
    "land": "Frankrike",
    "avspark": "2027-01-02T16:00:00Z",
    "chans": {
-    "1": 0.3436,
-    "X": 0.2657,
-    "2": 0.3907
+    "1": 0.3413,
+    "X": 0.2659,
+    "2": 0.3928
    },
    "chans_kalla": "modell",
    "streck": {
@@ -6913,35 +6916,35 @@
    },
    "streck_tid": "2027-01-01T18:01:09Z",
    "varde": {
-    "1": 0.0436,
-    "X": -0.0143,
-    "2": -0.0293
+    "1": 0.0413,
+    "X": -0.0141,
+    "2": -0.0272
    },
    "osaker": false,
    "chans_tips": {
-    "1": 0.3512,
-    "X": 0.2537,
-    "2": 0.3952
+    "1": 0.349,
+    "X": 0.2538,
+    "2": 0.3972
    },
    "varde_tips": {
-    "1": 0.0512,
-    "X": -0.0263,
-    "2": -0.0248
+    "1": 0.049,
+    "X": -0.0262,
+    "2": -0.0228
    },
    "odds": {
     "antal_bolag": 41,
     "bara_svenskaspel": false,
     "snitt": {
-     "1": 2.73,
-     "X": 3.54,
-     "2": 2.41
+     "1": 2.75,
+     "X": 3.55,
+     "2": 2.4
     },
     "bolag": [
      {
       "bolag": "pinnacle",
-      "1": 2.85,
-      "X": 3.66,
-      "2": 2.49
+      "1": 2.9,
+      "X": 3.67,
+      "2": 2.45
      },
      {
       "bolag": "svenskaspel",
@@ -6951,21 +6954,21 @@
      },
      {
       "bolag": "betsson",
-      "1": 2.75,
+      "1": 2.82,
       "X": 3.5,
-      "2": 2.4
+      "2": 2.35
      },
      {
       "bolag": "nordicbet",
-      "1": 2.75,
+      "1": 2.85,
       "X": 3.5,
-      "2": 2.42
+      "2": 2.35
      },
      {
       "bolag": "betfair_ex_eu",
-      "1": 2.92,
+      "1": 2.96,
       "X": 3.7,
-      "2": 2.54
+      "2": 2.52
      },
      {
       "bolag": "williamhill",
@@ -6993,21 +6996,21 @@
      },
      {
       "bolag": "betano_uk",
-      "1": 2.45,
+      "1": 2.5,
       "X": 3.5,
       "2": 2.2
      },
      {
       "bolag": "betclic_fr",
-      "1": 2.75,
+      "1": 2.78,
       "X": 3.58,
-      "2": 2.4
+      "2": 2.38
      },
      {
       "bolag": "betfair_ex_uk",
-      "1": 2.92,
+      "1": 2.96,
       "X": 3.7,
-      "2": 2.54
+      "2": 2.52
      }
     ]
    },
@@ -12212,38 +12215,43 @@
  "drift": {
   "ai": {
    "konfigurerad": true,
-   "lyckade": 3,
+   "lyckade": 5,
    "misslyckade": 0,
    "modeller": {
-    "gemini-3.1-flash-lite": 3
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.1-flash-lite": 1
    },
    "tokens": {
+    "gemini-3.5-flash-lite": {
+     "in": 7952,
+     "ut": 958
+    },
     "gemini-3.1-flash-lite": {
-     "in": 8319,
-     "ut": 1574
+     "in": 1160,
+     "ut": 460
     }
    },
    "stoppad": null,
-   "tid": "2027-01-02T10:31:26Z"
+   "tid": "2027-01-02T11:31:24Z"
   },
   "ai_dygn": {
    "datum": "2027-01-02",
    "modeller": {
     "gemini-3.5-flash-lite": {
-     "anrop": 14,
-     "in": 63817,
-     "ut": 9072
+     "anrop": 18,
+     "in": 71769,
+     "ut": 10030
     },
     "gemini-3.1-flash-lite": {
-     "anrop": 34,
-     "in": 197455,
-     "ut": 46349
+     "anrop": 35,
+     "in": 198615,
+     "ut": 46809
     }
    }
   },
   "odds": {
-   "kvar": 470,
-   "tid": "2027-01-02T10:31:17Z"
+   "kvar": 460,
+   "tid": "2027-01-02T11:31:15Z"
   }
  },
  "tipsare_form": [
